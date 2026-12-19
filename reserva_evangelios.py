@@ -2,6 +2,7 @@
 import argparse
 import datetime as dt
 import json
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from zoneinfo import ZoneInfo
 from evangelio_referencias import resolve
@@ -21,7 +22,8 @@ def save(rows,path=STORE):
 def verified(row,day):
     if row.get('date')!=day.isoformat() or row.get('verified_by',0)<2: return False
     ref=row.get('reference')
-    return bool(ref) and sum(x.get('reference')==ref for x in row.get('sources',{}).values())>=2
+    sources=row.get('sources',{})
+    return bool(ref) and isinstance(sources,dict) and len(sources)>=2 and all(x.get('reference')==ref for x in sources.values())
 
 def preview(row,day):
     if not verified(row,day): raise ValueError('Reserva no validada para esa fecha')
@@ -34,14 +36,27 @@ def refresh(start,horizon,batch,path=STORE):
     rows=load(path)
     end=start+dt.timedelta(days=horizon)
     missing=[start+dt.timedelta(days=i) for i in range(horizon) if not verified(rows.get((start+dt.timedelta(days=i)).isoformat(),{}),start+dt.timedelta(days=i))]
-    for day in missing[:batch]:
+    # Revisit today's and tomorrow's metadata even when already cached,
+    # because the principal source publishes its photos only near the date.
+    near=[start+dt.timedelta(days=i) for i in range(min(2,horizon))]
+    work=list(dict.fromkeys(near+missing))[:batch]
+    def check(day):
         try:
             row=resolve(day)
             if not verified(row,day): raise ValueError('Sin verificación')
+            return day,row,None
+        except Exception as e: return day,None,str(e)
+    # A bounded pool advances the reserve without excessive simultaneous requests.
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        for day,row,error in pool.map(check,work):
+            if error:
+                print('PENDIENTE',day,error,flush=True)
+                continue
+            old=rows.get(day.isoformat(),{})
+            if old.get('reference')==row['reference'] and old.get('image') and not row.get('image'):
+                row['image']=old['image']
             rows[day.isoformat()]=row
             save(rows,path)
-        except Exception as e:
-            print('PENDIENTE',day,str(e),flush=True)
     # Preserve valid cache during external outages; never overwrite with failure.
     rows={k:v for k,v in rows.items() if start-dt.timedelta(days=30)<=dt.date.fromisoformat(k)<end}
     save(rows,path)
