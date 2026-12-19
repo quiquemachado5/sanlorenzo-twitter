@@ -18,6 +18,16 @@ jobs:
       - name: Extraer y contrastar calendario anual
         run: |
           command -v pdftotext || (sudo apt-get update -qq && sudo apt-get install -y poppler-utils)
+          curl -fL --retry 2 --max-time 90 'https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf' -o calendario.pdf
+          pdftotext -layout calendario.pdf calendario.txt
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+          for n,p in enumerate(Path('calendario.txt').read_text(encoding='utf-8').split('\f')[:45],1):
+              for line in p.splitlines():
+                  if re.search(r'29.{0,30}(?:DOMINGO|ADVIENTO)|^\s*\d{1,2}.{0,12}(?:LUNES|DOMINGO|MARTES)|(?:NOVIEMBRE|DICIEMBRE).{0,6}\d',line,re.I):
+                      print(n,repr(line[:130]))
+          PY
           python3 cee_calendario.py --year 2026 --output diagnostico-cee.json
       - name: Conservar diagnóstico sin modificar la reserva
         if: always()
