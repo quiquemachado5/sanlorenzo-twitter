@@ -3,6 +3,8 @@ import datetime as dt
 import json
 import re
 import sys
+from concurrent.futures import ThreadPoolExecutor
+from urllib.error import HTTPError
 import time
 import urllib.request
 import urllib.parse
@@ -44,6 +46,9 @@ def fetch(url):
                 p=Page()
                 p.feed(r.read(3000000).decode('utf-8','replace'))
                 return p
+        except HTTPError as e:
+            if e.code in (400,401,403,404,410) or attempt: raise
+            time.sleep(1)
         except Exception:
             if attempt: raise
             time.sleep(1)
@@ -54,39 +59,87 @@ def citation(text):
     if not m:
         m=re.search(r'evangelio\s+según\s+(?:san\s+)?(Mateo|Marcos|Lucas|Juan)\s*[\n\r ]*(?:\(\s*)?(\d+\s*[,:\u002c]\s*\d+[a-z]?(?:\s*[-–.,]\s*\d+[a-z]?)*)(?:\s*\))?',text,re.I)
     if not m: raise ValueError('No se encontró referencia')
-    return BOOKS[m[1].lower()]+' '+re.sub(r'\s+','',m[2]).replace('–','-').replace(',',', ',1)
+    return normalize(BOOKS[m[1].lower()],m[2])
+
+def normalize(book,ref):
+    ref=re.sub(r'\s+','',ref).replace('–','-').replace(':',',')
+    if not re.fullmatch(r'\d+,\d+[a-z]?(?:[-.,;]\d+[a-z]?)*',ref):
+        raise ValueError('Referencia no reconocida')
+    return book+' '+ref.replace(',',', ',1)
 
 def urls(day):
     return {
         'Sevilla': 'https://www.archisevillasiempreadelante.org/palabraviva-'+day.strftime('%d-%m-%y')+'/',
         'Dominicos':'https://www.dominicos.org/predicacion/evangelio-del-dia/'+day.strftime('%d-%m-%Y')+'/',
-        'Lecturas del Día':'https://lecturasdeldia.org/'+day.strftime('%Y/%m/%d')+'/'
+        'Lecturas del Día':'https://lecturasdeldia.org/'+day.strftime('%Y/%m/%d')+'/',
+        'Vatican News':'https://www.vaticannews.va/es/evangelio-de-hoy/'+day.strftime('%Y/%m/%d')+'.html',
+        'Opus Dei':'https://opusdei.org/es-es/gospel/'+day.isoformat()+'/'
     }
+
+# Calendar-specific decisions documented in the CEE lectionary.
+# 24 December: morning Mass, not Christmas vigil or midnight Mass.
+# 7 January: only on weekdays after Epiphany, not the Baptism of the Lord.
+def official_reference(day):
+    if (day.month,day.day)==(12,24):
+        return 'Lc 1, 67-79','https://www.conferenciaepiscopal.es/evangelio/24-de-diciembre-misa-de-la-manana/'
+    if (day.month,day.day)==(1,7) and day.weekday()!=6:
+        return 'Mt 4, 12-17.23-25','https://www.conferenciaepiscopal.es/evangelio/7-de-enero/'
+    return None
+
+def source_record(name,url,day):
+    p=fetch(url)
+    body=' '.join(''.join(p.parts).split())
+    if name=='Lecturas del Día':
+        stamp=re.search(r'(?<!\d)0?'+str(day.day)+r'/0?'+str(day.month)+r'/'+str(day.year)+r'(?!\d)',body)
+        if not stamp: raise ValueError('Fecha no confirmada')
+        m=re.search(r'\bEvangelio\s+(Mt|Mc|Lc|Jn)\s+(\d+\s*,\s*\d+[a-z]?(?:\s*[-–.,]\s*\d+[a-z]?)*)(?=\s|▼|$)',body)
+        if not m: raise ValueError('Sección Evangelio no encontrada')
+        ref=normalize(m[1],m[2])
+    elif name=='Vatican News':
+        # Only the heading and immediately following reading, never the commentary.
+        m=re.search(r'Evangelio del Día\s+(?:Lectura del santo evangelio según san\s+)?(Mateo|Marcos|Lucas|Juan)\s*\(?\s*(\d+\s*,\s*\d+[a-z]?(?:\s*[-–.,]\s*\d+[a-z]?)*)(?=\s|\)|$)',body,re.I)
+        if not m: raise ValueError('Encabezado de Evangelio no encontrado')
+        ref=normalize(BOOKS[m[1].lower()],m[2])
+    elif name=='Opus Dei':
+        if not re.search(r'(?<!\d)0?'+str(day.day)+r'/0?'+str(day.month)+r'/'+str(day.year)+r'(?!\d)',body):
+            raise ValueError('Fecha no confirmada')
+        m=re.search(r'\bEvangelio\s*\(\s*(Mt|Mc|Lc|Jn)\s+(\d+\s*,\s*\d+[a-z]?(?:\s*[-–.,]\s*\d+[a-z]?)*?)\s*\)',body)
+        if not m: raise ValueError('Sección Evangelio no encontrada')
+        ref=normalize(m[1],m[2])
+    else:
+        ref=citation(p.meta.get('og:description','')+'\n'+''.join(p.parts))
+    return {'reference':ref,'url':url,'image':p.meta.get('og:image') if name=='Sevilla' else None}
 
 def resolve(day):
     found={}
-    for name,url in urls(day).items():
-        try:
-            p=fetch(url)
-            if name=='Lecturas del Día':
-                body=' '.join(''.join(p.parts).split())
-                stamp=re.search(r'(?<!\d)'+str(day.day)+r'/0?'+str(day.month)+r'/'+str(day.year)+r'(?!\d)',body)
-                if not stamp: raise ValueError('Fecha no confirmada')
-                m=re.search(r'\bEvangelio\s+(Mt|Mc|Lc|Jn)\s+(\d+\s*,\s*\d+[a-z]?(?:\s*[-–.,]\s*\d+[a-z]?)*)(?=\s|▼|$)',body)
-                if not m: raise ValueError('Sección Evangelio no encontrada')
-                ref=m[1]+' '+re.sub(r'\s+','',m[2]).replace('–','-').replace(',',', ',1)
-            else:
-                ref=citation(p.meta.get('og:description','')+'\n'+''.join(p.parts))
-            found[name]={'reference':ref,'url':url,'image':p.meta.get('og:image') if name=='Sevilla' else None}
-        except Exception as e:
-            print(name,day,type(e).__name__,str(e),file=sys.stderr)
+    today=dt.datetime.now(ZoneInfo('Europe/Madrid')).date()
+    candidates=urls(day)
+    # Avoid requesting the daily site far in advance when articles are not yet published.
+    if day>today+dt.timedelta(days=1): candidates.pop('Sevilla')
+    def collect(items):
+        with ThreadPoolExecutor(max_workers=3) as pool:
+            jobs={name:pool.submit(source_record,name,url,day) for name,url in items}
+            for name,job in jobs.items():
+                try: found[name]=job.result()
+                except Exception as e: print(name,day,type(e).__name__,str(e),file=sys.stderr)
+    collect([(k,v) for k,v in candidates.items() if k in ('Sevilla','Dominicos','Lecturas del Día')])
+    decision=official_reference(day)
+    if decision:
+        ref,url=decision
+        found['CEE (regla fija)']={'reference':ref,'url':url,'image':None}
     votes=Counter(v['reference'] for v in found.values())
-    if not votes: raise ValueError('No hay fuentes')
-    ref,n=votes.most_common(1)[0]
-    if n<2 or len(votes)>1:
+    if len(votes)!=1 or not votes or max(votes.values())<2:
+        collect([(k,v) for k,v in candidates.items() if k in ('Vatican News','Opus Dei')])
+        votes=Counter(v['reference'] for v in found.values())
+    if decision:
+        ref=decision[0]
+        if votes[ref]<2: raise ValueError('No se pudo contrastar la regla CEE: '+str(found))
+    elif not votes or len(votes)!=1 or max(votes.values())<2:
+        # Never settle a discrepancy between local/universal calendars by majority.
         raise ValueError('Sin consenso: '+str(found))
-    selected=next(v for v in found.values() if v['reference']==ref)
-    return {'date':day.isoformat(),'reference':ref,'sources':found,'image':selected['image'],'verified_by':n}
+    else: ref=next(iter(votes))
+    selected={k:v for k,v in found.items() if v['reference']==ref}
+    return {'date':day.isoformat(),'reference':ref,'sources':selected,'disagreements':{k:v for k,v in found.items() if v['reference']!=ref},'image':selected.get('Sevilla',{}).get('image'),'verified_by':len(selected)}
 
 def main():
     start=dt.date.fromisoformat(sys.argv[1]) if len(sys.argv)>1 else dt.datetime.now(ZoneInfo('Europe/Madrid')).date()
