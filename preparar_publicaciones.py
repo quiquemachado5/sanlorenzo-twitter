@@ -20,6 +20,19 @@ BIBLE=ROOT/'reserva'/'biblia'
 POSTS=ROOT/'reserva'/'publicaciones.json'
 API='https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/'
 CREDIT='Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)'
+LOCAL_CREDIT='Sevilla Siempre Adelante · Palabra Viva'
+
+def credit_line(translation):
+    if translation==CREDIT: return 'Biblia Torres Amat'
+    if translation==LOCAL_CREDIT: return LOCAL_CREDIT
+    raise ValueError('Procedencia no reconocida')
+
+def local_quote(row):
+    source=row.get('sources',{}).get('Sevilla',{})
+    quote=source.get('quote')
+    if source.get('reference')!=row.get('reference') or not isinstance(quote,str): return None
+    if not 20<=len(quote)<=110 or not 4<=len(quote.split())<=20 or any(x in quote for x in ('http','#','<','>','\n')): return None
+    return quote
 BOOKS={'Mt':'MAT','Mc':'MRK','Lc':'LUK','Jn':'JHN'}
 COUNTS={'MAT':28,'MRK':16,'LUK':24,'JHN':21}
 
@@ -98,8 +111,8 @@ def quote_for(ref,cache=BIBLE,offline=False):
     return {'quote':text,'verse':f'{ref.split()[0]} {num}, {n}','translation':CREDIT}
 
 def stable_id(day): return 'evangelio-'+day.isoformat()
-def format_post(day,ref,quote):
-    text=f"📖 EVANGELIO DEL DÍA | {day:%d/%m/%Y}\n\n«{quote}»\n\n{ref}\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva"
+def format_post(day,ref,quote,translation=CREDIT):
+    text=f"📖 EVANGELIO DEL DÍA | {day:%d/%m/%Y}\n\n«{quote}»\n\n{ref}\n\n{credit_line(translation)}\n#EvangelioDelDía #PalabraViva"
     # Conservative limit: all non-Latin characters count twice.
     if sum(1 if ord(c)<=0x10ff else 2 for c in text)>280:
         raise ValueError('Longitud excedida')
@@ -107,8 +120,9 @@ def format_post(day,ref,quote):
 
 def gospel_post(day,row,cache=BIBLE,offline=False):
     if not verified(row,day): raise ValueError('Referencia no contrastada')
-    q=quote_for(row['reference'],cache,offline)
-    text=format_post(day,row['reference'],q['quote'])
+    local=local_quote(row)
+    q={'quote':local,'verse':None,'translation':LOCAL_CREDIT} if local else quote_for(row['reference'],cache,offline)
+    text=format_post(day,row['reference'],q['quote'],q['translation'])
     return {'id':stable_id(day),'fecha':day.isoformat(),
             'hora':dt.datetime.combine(day,dt.time(8),ZoneInfo('Europe/Madrid')).isoformat(),
             'texto':text,'reference':row['reference'],'quote':q['quote'],'verse':q['verse'],
@@ -127,9 +141,11 @@ def build(start,horizon,offline=False,store=POSTS,cache=BIBLE):
             row=refs.get(key,{})
             if not verified(row,day): raise ValueError('Sin referencia confirmada')
             old=existing.get(key,{})
-            if old.get('reference')==row['reference'] and old.get('translation')==CREDIT:
-                # A cached complete post survives network outages; re-check exact text.
-                if old.get('texto')==format_post(day,row['reference'],old.get('quote','')) and old.get('quote'):
+            wanted=local_quote(row)
+            target=LOCAL_CREDIT if wanted else CREDIT
+            if old.get('reference')==row['reference'] and old.get('translation')==target:
+                # A cached complete post survives network outages; re-check exact text and provenance.
+                if (not wanted or old.get('quote')==wanted) and old.get('texto')==format_post(day,row['reference'],old.get('quote',''),target) and old.get('quote') and old.get('sha256')==hashlib.sha256(old['texto'].encode()).hexdigest():
                     old['sources']=row['sources']
                     if row.get('image'): old['image_candidate']=row['image']
                     continue
