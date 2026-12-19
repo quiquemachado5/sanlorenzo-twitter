@@ -94,6 +94,41 @@
     },
     "verified_by": 2
   },
+  "2026-12-24": {
+    "date": "2026-12-24",
+    "disagreements": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Lc 2, 1-14",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/24-12-2026/"
+      }
+    },
+    "image": null,
+    "reference": "Lc 1, 67-79",
+    "sources": {
+      "CEE (regla fija)": {
+        "image": null,
+        "reference": "Lc 1, 67-79",
+        "url": "https://www.conferenciaepiscopal.es/evangelio/24-de-diciembre-misa-de-la-manana/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Lc 1, 67-79",
+        "url": "https://lecturasdeldia.org/2026/12/24/"
+      },
+      "Opus Dei": {
+        "image": null,
+        "reference": "Lc 1, 67-79",
+        "url": "https://opusdei.org/es-es/gospel/2026-12-24/"
+      },
+      "Vatican News": {
+        "image": null,
+        "reference": "Lc 1, 67-79",
+        "url": "https://www.vaticannews.va/es/evangelio-de-hoy/2026/12/24.html"
+      }
+    },
+    "verified_by": 4
+  },
   "2026-12-25": {
     "date": "2026-12-25",
     "image": null,
@@ -328,6 +363,41 @@
     },
     "verified_by": 2
   },
+  "2027-01-07": {
+    "date": "2027-01-07",
+    "disagreements": {
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 2, 1-11",
+        "url": "https://lecturasdeldia.org/2027/01/07/"
+      }
+    },
+    "image": null,
+    "reference": "Mt 4, 12-17.23-25",
+    "sources": {
+      "CEE (regla fija)": {
+        "image": null,
+        "reference": "Mt 4, 12-17.23-25",
+        "url": "https://www.conferenciaepiscopal.es/evangelio/7-de-enero/"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 4, 12-17.23-25",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/07-01-2027/"
+      },
+      "Opus Dei": {
+        "image": null,
+        "reference": "Mt 4, 12-17.23-25",
+        "url": "https://opusdei.org/es-es/gospel/2027-01-07/"
+      },
+      "Vatican News": {
+        "image": null,
+        "reference": "Mt 4, 12-17.23-25",
+        "url": "https://www.vaticannews.va/es/evangelio-de-hoy/2027/01/07.html"
+      }
+    },
+    "verified_by": 4
+  },
   "2027-01-08": {
     "date": "2027-01-08",
     "image": null,
@@ -378,6 +448,215 @@
         "image": null,
         "reference": "Mc 1, 7-11",
         "url": "https://lecturasdeldia.org/2027/01/10/"
+      }
+    },
+    "verified_by": 2
+  },
+  "2027-01-11": {
+    "date": "2027-01-11",
+    "disagreements": {},
+    "image": null,
+    "reference": "Mc 1, 14-20",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mc 1, 14-20",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/11-01-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 1, 14-20",
+        "url": "https://lecturasdeldia.org/2027/01/11/"
+      }
+    },
+    "verified_by": 2
+  },
+  "2027-01-13": {
+    "date": "2027-01-13",
+    "disagreements": {},
+    "image": null,
+    "reference": "Mc 1, 29-39",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mc 1, 29-39",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/13-01-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 1, 29-39",
+        "url": "https://lecturasdeldia.org/2027/01/13/"
+      }
+    },
+    "verified_by": 2
+  },
+  "2027-01-14": {
+    "date": "2027-01-14",
+    "disagreements": {},
+    "image": null,
+    "reference": "Mc 1, 40-45",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mc 1, 40-45",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/14-01-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 1, 40-45",
+        "url": "https://lecturasdeldia.org/2027/01/14/"
+      }
+    },
+    "verified_by": 2
+  },
+  "2027-01-15": {
+    "date": "2027-01-15",
+    "disagreements": {},
+    "image": null,
+    "reference": "Mc 2, 1-12",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mc 2, 1-12",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/15-01-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 2, 1-12",
+        "url": "https://lecturasdeldia.org/2027/01/15/"
+      }
+    },
+    "verified_by": 2
+  },
+  "2027-01-16": {
+    "date": "2027-01-16",
+    "disagreements": {},
+    "image": null,
+    "reference": "Mc 2, 13-17",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mc 2, 13-17",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/16-01-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 2, 13-17",
+        "url": "https://lecturasdeldia.org/2027/01/16/"
+      }
+    },
+    "verified_by": 2
+  },
+  "2027-01-17": {
+    "date": "2027-01-17",
+    "disagreements": {},
+    "image": null,
+    "reference": "Jn 1, 35-42",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 1, 35-42",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/17-01-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 1, 35-42",
+        "url": "https://lecturasdeldia.org/2027/01/17/"
+      }
+    },
+    "verified_by": 2
+  },
+  "2027-01-18": {
+    "date": "2027-01-18",
+    "disagreements": {},
+    "image": null,
+    "reference": "Mc 2, 18-22",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mc 2, 18-22",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/18-01-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 2, 18-22",
+        "url": "https://lecturasdeldia.org/2027/01/18/"
+      }
+    },
+    "verified_by": 2
+  },
+  "2027-01-19": {
+    "date": "2027-01-19",
+    "disagreements": {},
+    "image": null,
+    "reference": "Mc 2, 23-28",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mc 2, 23-28",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/19-01-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 2, 23-28",
+        "url": "https://lecturasdeldia.org/2027/01/19/"
+      }
+    },
+    "verified_by": 2
+  },
+  "2027-01-20": {
+    "date": "2027-01-20",
+    "disagreements": {},
+    "image": null,
+    "reference": "Mc 3, 1-6",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mc 3, 1-6",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/20-01-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 3, 1-6",
+        "url": "https://lecturasdeldia.org/2027/01/20/"
+      }
+    },
+    "verified_by": 2
+  },
+  "2027-01-21": {
+    "date": "2027-01-21",
+    "disagreements": {},
+    "image": null,
+    "reference": "Mc 3, 7-12",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mc 3, 7-12",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/21-01-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 3, 7-12",
+        "url": "https://lecturasdeldia.org/2027/01/21/"
+      }
+    },
+    "verified_by": 2
+  },
+  "2027-01-22": {
+    "date": "2027-01-22",
+    "disagreements": {},
+    "image": null,
+    "reference": "Mc 3, 13-19",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mc 3, 13-19",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/22-01-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 3, 13-19",
+        "url": "https://lecturasdeldia.org/2027/01/22/"
       }
     },
     "verified_by": 2
