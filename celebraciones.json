@@ -1,0 +1,685 @@
+[
+  {
+    "id": "maria",
+    "regla": [
+      1,
+      1
+    ],
+    "nombre": "Santa María, Madre de Dios",
+    "reflexion": "Encomendamos a María el nuevo año y pedimos que nos conduzca siempre a su Hijo.",
+    "prioridad": 1
+  },
+  {
+    "id": "epifania",
+    "regla": [
+      1,
+      6
+    ],
+    "nombre": "Epifanía del Señor",
+    "reflexion": "Como los Magos, salgamos al encuentro de Cristo y ofrezcámosle nuestra vida.",
+    "prioridad": 1
+  },
+  {
+    "id": "spinola",
+    "regla": [
+      1,
+      19
+    ],
+    "nombre": "Beato Marcelo Spínola",
+    "reflexion": "Recordamos al cardenal de los pobres y su ejemplo de servicio a la Iglesia de Sevilla.",
+    "prioridad": 1
+  },
+  {
+    "id": "candelaria",
+    "regla": [
+      2,
+      2
+    ],
+    "nombre": "Presentación del Señor y Candelaria",
+    "reflexion": "Cristo es luz para las naciones. Que su luz ilumine nuestros hogares.",
+    "prioridad": 1
+  },
+  {
+    "id": "jose",
+    "regla": [
+      3,
+      19
+    ],
+    "nombre": "San José",
+    "reflexion": "Pedimos la intercesión del esposo de María, custodio de Jesús y ejemplo de fidelidad.",
+    "prioridad": 1
+  },
+  {
+    "id": "anunciacion",
+    "regla": [
+      3,
+      25
+    ],
+    "nombre": "Anunciación del Señor",
+    "reflexion": "El sí de María nos invita a acoger con confianza la voluntad de Dios.",
+    "prioridad": 1
+  },
+  {
+    "id": "mes_maria",
+    "regla": [
+      5,
+      1
+    ],
+    "nombre": "Mes de María",
+    "reflexion": "Comenzamos mayo poniendo nuestras familias bajo el amparo de la Virgen.",
+    "prioridad": 1
+  },
+  {
+    "id": "jose_obrero",
+    "regla": [
+      5,
+      1
+    ],
+    "nombre": "San José Obrero",
+    "reflexion": "Encomendamos a quienes trabajan y a quienes buscan empleo. Que el trabajo sea digno y fuente de servicio.",
+    "prioridad": 1
+  },
+  {
+    "id": "auxiliadora",
+    "regla": [
+      5,
+      24
+    ],
+    "nombre": "María Auxiliadora",
+    "reflexion": "Acudimos a María, auxilio de los cristianos, con confianza filial.",
+    "prioridad": 1
+  },
+  {
+    "id": "visitacion",
+    "regla": [
+      5,
+      31
+    ],
+    "nombre": "Visitación de la Virgen María",
+    "reflexion": "María sale al encuentro de Isabel. Aprendamos de ella a servir con alegría.",
+    "prioridad": 1
+  },
+  {
+    "id": "mes_corazon",
+    "regla": [
+      6,
+      1
+    ],
+    "nombre": "Mes del Sagrado Corazón de Jesús",
+    "reflexion": "Dediquemos este mes a contemplar el amor misericordioso de Cristo.",
+    "prioridad": 1
+  },
+  {
+    "id": "antonio",
+    "regla": [
+      6,
+      13
+    ],
+    "nombre": "San Antonio de Padua",
+    "reflexion": "Que su ejemplo de predicación y caridad nos acerque a los más necesitados.",
+    "prioridad": 1
+  },
+  {
+    "id": "juan_bautista",
+    "regla": [
+      6,
+      24
+    ],
+    "nombre": "Natividad de San Juan Bautista",
+    "reflexion": "Que sepamos preparar los caminos del Señor con humildad y conversión.",
+    "prioridad": 1
+  },
+  {
+    "id": "pedro_pablo",
+    "regla": [
+      6,
+      29
+    ],
+    "nombre": "Santos Pedro y Pablo",
+    "reflexion": "Damos gracias por el testimonio de los apóstoles y rezamos por la unidad de la Iglesia.",
+    "prioridad": 1
+  },
+  {
+    "id": "carmen",
+    "regla": [
+      7,
+      16
+    ],
+    "nombre": "Nuestra Señora del Carmen",
+    "reflexion": "Encomendamos a la Virgen del Carmen a las familias y a quienes viven del mar.",
+    "prioridad": 1
+  },
+  {
+    "id": "santiago",
+    "regla": [
+      7,
+      25
+    ],
+    "nombre": "Santiago Apóstol",
+    "reflexion": "Pedimos la intercesión del patrón de España para caminar con firmeza en la fe.",
+    "prioridad": 1
+  },
+  {
+    "id": "ana_joaquin",
+    "regla": [
+      7,
+      26
+    ],
+    "nombre": "San Joaquín y Santa Ana",
+    "reflexion": "Recordamos a los padres de María y rezamos especialmente por nuestros abuelos.",
+    "prioridad": 1
+  },
+  {
+    "id": "angeles",
+    "regla": [
+      8,
+      2
+    ],
+    "nombre": "Nuestra Señora de los Ángeles",
+    "reflexion": "Acudimos a María y pedimos la gracia de vivir en paz y reconciliación.",
+    "prioridad": 1
+  },
+  {
+    "id": "transfiguracion",
+    "regla": [
+      8,
+      6
+    ],
+    "nombre": "Transfiguración del Señor",
+    "reflexion": "Contemplemos la gloria de Cristo y escuchemos su palabra.",
+    "prioridad": 1
+  },
+  {
+    "id": "lorenzo",
+    "regla": [
+      8,
+      10
+    ],
+    "nombre": "San Lorenzo Mártir",
+    "reflexion": "Nuestro titular nos recuerda que la verdadera riqueza de la Iglesia está en los pobres. San Lorenzo, ruega por nosotros.",
+    "prioridad": 1
+  },
+  {
+    "id": "asuncion",
+    "regla": [
+      8,
+      15
+    ],
+    "nombre": "Asunción de la Virgen María",
+    "reflexion": "María elevada al cielo nos invita a vivir con esperanza en la resurrección.",
+    "prioridad": 1
+  },
+  {
+    "id": "reyes",
+    "regla": [
+      8,
+      15
+    ],
+    "nombre": "Nuestra Señora de los Reyes",
+    "reflexion": "Encomendamos Sevilla a nuestra patrona y pedimos su amparo maternal.",
+    "prioridad": 1
+  },
+  {
+    "id": "reina",
+    "regla": [
+      8,
+      22
+    ],
+    "nombre": "Santa María Reina",
+    "reflexion": "Que María nos enseñe a servir a Cristo con humildad y entrega.",
+    "prioridad": 1
+  },
+  {
+    "id": "natividad_maria",
+    "regla": [
+      9,
+      8
+    ],
+    "nombre": "Natividad de la Virgen María",
+    "reflexion": "Damos gracias por el nacimiento de aquella que sería Madre del Salvador.",
+    "prioridad": 1
+  },
+  {
+    "id": "dulce_nombre",
+    "regla": [
+      9,
+      12
+    ],
+    "nombre": "Dulce Nombre de María",
+    "reflexion": "Invocamos con cariño el nombre de nuestra Madre y pedimos su intercesión.",
+    "prioridad": 1
+  },
+  {
+    "id": "cruz",
+    "regla": [
+      9,
+      14
+    ],
+    "nombre": "Exaltación de la Santa Cruz",
+    "reflexion": "En la cruz de Cristo encontramos el signo de su amor y nuestra esperanza.",
+    "prioridad": 1
+  },
+  {
+    "id": "dolores",
+    "regla": [
+      9,
+      15
+    ],
+    "nombre": "Nuestra Señora de los Dolores",
+    "reflexion": "Acompañamos a María junto a la cruz y rezamos por quienes sufren.",
+    "prioridad": 1
+  },
+  {
+    "id": "arcangeles",
+    "regla": [
+      9,
+      29
+    ],
+    "nombre": "Santos Miguel, Gabriel y Rafael",
+    "reflexion": "Pedimos la protección de los santos arcángeles en nuestro camino de fe.",
+    "prioridad": 1
+  },
+  {
+    "id": "pilar",
+    "regla": [
+      10,
+      12
+    ],
+    "nombre": "Nuestra Señora del Pilar",
+    "reflexion": "Que la Virgen del Pilar sostenga nuestra fe y acompañe a los pueblos de España.",
+    "prioridad": 1
+  },
+  {
+    "id": "santos",
+    "regla": [
+      11,
+      1
+    ],
+    "nombre": "Todos los Santos",
+    "reflexion": "Damos gracias por quienes nos precedieron en la santidad y nos invitan a seguir a Cristo.",
+    "prioridad": 1
+  },
+  {
+    "id": "difuntos",
+    "regla": [
+      11,
+      2
+    ],
+    "nombre": "Fieles Difuntos",
+    "reflexion": "Elevamos nuestra oración por todos los difuntos, confiando en la misericordia del Señor.",
+    "prioridad": 1
+  },
+  {
+    "id": "presentacion_maria",
+    "regla": [
+      11,
+      21
+    ],
+    "nombre": "Presentación de la Virgen María",
+    "reflexion": "Aprendamos de María a entregar nuestra vida al Señor.",
+    "prioridad": 1
+  },
+  {
+    "id": "javier",
+    "regla": [
+      12,
+      3
+    ],
+    "nombre": "San Francisco Javier",
+    "reflexion": "Su entrega misionera nos invita a anunciar el Evangelio con alegría.",
+    "prioridad": 1
+  },
+  {
+    "id": "inmaculada",
+    "regla": [
+      12,
+      8
+    ],
+    "nombre": "Inmaculada Concepción",
+    "reflexion": "Damos gracias por María, llena de gracia, y pedimos que nos acerque a Jesús.",
+    "prioridad": 1
+  },
+  {
+    "id": "esperanza",
+    "regla": [
+      12,
+      18
+    ],
+    "nombre": "Nuestra Señora de la Esperanza",
+    "reflexion": "En la espera del nacimiento de Cristo, acudimos a María con esperanza.",
+    "prioridad": 1
+  },
+  {
+    "id": "nochebuena",
+    "regla": [
+      12,
+      24
+    ],
+    "nombre": "Nochebuena",
+    "reflexion": "Que esta noche nuestros hogares acojan con alegría al Señor que viene.",
+    "prioridad": 1
+  },
+  {
+    "id": "navidad",
+    "regla": [
+      12,
+      25
+    ],
+    "nombre": "Natividad del Señor",
+    "reflexion": "Cristo ha nacido. Que la paz y la alegría de Belén lleguen a todos los hogares.",
+    "prioridad": 1
+  },
+  {
+    "id": "evangelista",
+    "regla": [
+      12,
+      27
+    ],
+    "nombre": "San Juan Evangelista",
+    "reflexion": "Que el testimonio del discípulo amado nos enseñe a permanecer en el amor de Cristo.",
+    "prioridad": 1
+  },
+  {
+    "id": "inocentes",
+    "regla": [
+      12,
+      28
+    ],
+    "nombre": "Santos Inocentes",
+    "reflexion": "Rezamos por los niños que sufren violencia, abandono o injusticia.",
+    "prioridad": 1
+  },
+  {
+    "id": "bautismo",
+    "regla": "bautismo",
+    "nombre": "Bautismo del Señor",
+    "reflexion": "Recordamos nuestro bautismo y renovamos el compromiso de vivir como hijos de Dios.",
+    "prioridad": 1
+  },
+  {
+    "id": "palabra",
+    "regla": "palabra",
+    "nombre": "Domingo de la Palabra de Dios",
+    "reflexion": "Abramos el corazón a la Escritura y dejemos que ilumine nuestra vida.",
+    "prioridad": 1
+  },
+  {
+    "id": "ceniza",
+    "regla": -46,
+    "nombre": "Miércoles de Ceniza",
+    "reflexion": "Comenzamos la Cuaresma con una llamada a la conversión, la oración y la caridad.",
+    "prioridad": 1
+  },
+  {
+    "id": "cuaresma1",
+    "regla": -42,
+    "nombre": "I Domingo de Cuaresma",
+    "reflexion": "Iniciamos el camino cuaresmal confiando en Dios ante las tentaciones.",
+    "prioridad": 1
+  },
+  {
+    "id": "cuaresma2",
+    "regla": -35,
+    "nombre": "II Domingo de Cuaresma",
+    "reflexion": "Escuchemos al Señor y caminemos con esperanza hacia la Pascua.",
+    "prioridad": 1
+  },
+  {
+    "id": "cuaresma3",
+    "regla": -28,
+    "nombre": "III Domingo de Cuaresma",
+    "reflexion": "Renovemos nuestra conversión y nuestra entrega al prójimo.",
+    "prioridad": 1
+  },
+  {
+    "id": "cuaresma4",
+    "regla": -21,
+    "nombre": "IV Domingo de Cuaresma (Laetare)",
+    "reflexion": "La alegría de la Pascua que se acerca sostiene nuestro camino de conversión.",
+    "prioridad": 1
+  },
+  {
+    "id": "cuaresma5",
+    "regla": -14,
+    "nombre": "V Domingo de Cuaresma",
+    "reflexion": "Nos acercamos a la Pasión del Señor. Preparemos el corazón para acompañarlo.",
+    "prioridad": 1
+  },
+  {
+    "id": "viernes_dolores",
+    "regla": -9,
+    "nombre": "Viernes de Dolores",
+    "reflexion": "Acompañamos a María en su dolor y encomendamos a quienes atraviesan dificultades.",
+    "prioridad": 1
+  },
+  {
+    "id": "sabado_pasion",
+    "regla": -8,
+    "nombre": "Sábado de Pasión",
+    "reflexion": "En vísperas de Semana Santa, dispongamos el corazón para vivir los misterios de Cristo.",
+    "prioridad": 1
+  },
+  {
+    "id": "ramos",
+    "regla": -7,
+    "nombre": "Domingo de Ramos",
+    "reflexion": "Aclamamos a Cristo que entra en Jerusalén e iniciamos la Semana Santa.",
+    "prioridad": 1
+  },
+  {
+    "id": "lunes_santo",
+    "regla": -6,
+    "nombre": "Lunes Santo",
+    "reflexion": "Acompañemos al Señor en estos días de oración y recogimiento.",
+    "prioridad": 1
+  },
+  {
+    "id": "martes_santo",
+    "regla": -5,
+    "nombre": "Martes Santo",
+    "reflexion": "Caminamos con Cristo y encomendamos a la Hermandad del Dulce Nombre.",
+    "prioridad": 1
+  },
+  {
+    "id": "miercoles_santo",
+    "regla": -4,
+    "nombre": "Miércoles Santo",
+    "reflexion": "Preparemos el corazón para celebrar el misterio pascual con fe.",
+    "prioridad": 1
+  },
+  {
+    "id": "jueves_santo",
+    "regla": -3,
+    "nombre": "Jueves Santo",
+    "reflexion": "Damos gracias por la Eucaristía, el sacerdocio y el mandamiento del amor.",
+    "prioridad": 1
+  },
+  {
+    "id": "viernes_santo",
+    "regla": -2,
+    "nombre": "Viernes Santo",
+    "reflexion": "Contemplamos la cruz del Señor en silencio, oración y gratitud.",
+    "prioridad": 1
+  },
+  {
+    "id": "sabado_santo",
+    "regla": -1,
+    "nombre": "Sábado Santo",
+    "reflexion": "Acompañamos a María en la espera y confiamos en la promesa de la Resurrección.",
+    "prioridad": 1
+  },
+  {
+    "id": "pascua",
+    "regla": 0,
+    "nombre": "Domingo de Resurrección",
+    "reflexion": "¡Cristo ha resucitado! Aleluya. Su victoria sobre la muerte renueva nuestra esperanza.",
+    "prioridad": 1
+  },
+  {
+    "id": "misericordia",
+    "regla": 7,
+    "nombre": "Domingo de la Divina Misericordia",
+    "reflexion": "Confiemos en la misericordia de Cristo y practiquémosla con nuestros hermanos.",
+    "prioridad": 1
+  },
+  {
+    "id": "pastor",
+    "regla": 21,
+    "nombre": "Domingo del Buen Pastor",
+    "reflexion": "Cristo conoce a sus ovejas. Rezamos por las vocaciones y por quienes sirven a la Iglesia.",
+    "prioridad": 1
+  },
+  {
+    "id": "ascension",
+    "regla": 42,
+    "nombre": "Ascensión del Señor",
+    "reflexion": "Cristo asciende al Padre y nos envía a anunciar el Evangelio.",
+    "prioridad": 1
+  },
+  {
+    "id": "pentecostes",
+    "regla": 49,
+    "nombre": "Pentecostés",
+    "reflexion": "Ven, Espíritu Santo, y renueva los corazones de tu Iglesia.",
+    "prioridad": 1
+  },
+  {
+    "id": "madre_iglesia",
+    "regla": 50,
+    "nombre": "María, Madre de la Iglesia",
+    "reflexion": "Encomendamos a María toda la comunidad cristiana.",
+    "prioridad": 1
+  },
+  {
+    "id": "sacerdote",
+    "regla": 53,
+    "nombre": "Jesucristo, Sumo y Eterno Sacerdote",
+    "reflexion": "Damos gracias por el sacerdocio de Cristo y rezamos por nuestros sacerdotes.",
+    "prioridad": 1
+  },
+  {
+    "id": "trinidad",
+    "regla": 56,
+    "nombre": "Santísima Trinidad",
+    "reflexion": "Gloria al Padre, al Hijo y al Espíritu Santo, un solo Dios en tres personas.",
+    "prioridad": 1
+  },
+  {
+    "id": "corpus_sevilla",
+    "regla": 60,
+    "nombre": "Corpus Christi en Sevilla",
+    "reflexion": "Sevilla honra tradicionalmente a Jesús Sacramentado en este jueves. Adoremos al Señor.",
+    "prioridad": 1
+  },
+  {
+    "id": "corpus",
+    "regla": 63,
+    "nombre": "Corpus Christi",
+    "reflexion": "Damos gracias por el don de Cristo presente en la Eucaristía.",
+    "prioridad": 1
+  },
+  {
+    "id": "corazon",
+    "regla": 68,
+    "nombre": "Sagrado Corazón de Jesús",
+    "reflexion": "En el Corazón de Cristo encontramos amor, consuelo y misericordia.",
+    "prioridad": 1
+  },
+  {
+    "id": "corazon_maria",
+    "regla": 69,
+    "nombre": "Inmaculado Corazón de María",
+    "reflexion": "Que el corazón de María nos enseñe a guardar la palabra de Dios.",
+    "prioridad": 1
+  },
+  {
+    "id": "cristo_rey",
+    "regla": "cristo_rey",
+    "nombre": "Cristo Rey del Universo",
+    "reflexion": "Reconocemos a Cristo como Rey y pedimos que su reino de justicia y paz crezca entre nosotros.",
+    "prioridad": 1
+  },
+  {
+    "id": "adv1",
+    "regla": "adv1",
+    "nombre": "I Domingo de Adviento",
+    "reflexion": "Comenzamos el Adviento en vigilancia y esperanza. Ven, Señor Jesús.",
+    "prioridad": 1
+  },
+  {
+    "id": "adv2",
+    "regla": "adv2",
+    "nombre": "II Domingo de Adviento",
+    "reflexion": "Preparemos los caminos del Señor con gestos concretos de conversión.",
+    "prioridad": 1
+  },
+  {
+    "id": "adv3",
+    "regla": "adv3",
+    "nombre": "III Domingo de Adviento (Gaudete)",
+    "reflexion": "Alegraos: el Señor está cerca. Compartamos esa alegría con los demás.",
+    "prioridad": 1
+  },
+  {
+    "id": "adv4",
+    "regla": "adv4",
+    "nombre": "IV Domingo de Adviento",
+    "reflexion": "Con María, preparemos el corazón para acoger el nacimiento de Jesús.",
+    "prioridad": 1
+  },
+  {
+    "id": "familia",
+    "regla": "familia",
+    "nombre": "Sagrada Familia",
+    "reflexion": "Encomendamos a Jesús, María y José nuestras familias y nuestros hogares.",
+    "prioridad": 1
+  },
+  {
+    "id": "paz",
+    "regla": [
+      1,
+      1
+    ],
+    "nombre": "Jornada Mundial de la Paz",
+    "reflexion": "Oremos por la paz, especialmente allí donde la guerra y la violencia causan sufrimiento.",
+    "prioridad": 2
+  },
+  {
+    "id": "enfermo",
+    "regla": [
+      2,
+      11
+    ],
+    "nombre": "Jornada Mundial del Enfermo",
+    "reflexion": "Rezamos por los enfermos, sus familias y quienes los cuidan.",
+    "prioridad": 2
+  },
+  {
+    "id": "caridad",
+    "regla": 63,
+    "nombre": "Día de la Caridad",
+    "reflexion": "La Eucaristía nos compromete con los pobres. Vivamos la caridad con hechos concretos.",
+    "prioridad": 2
+  },
+  {
+    "id": "rocio",
+    "regla": 49,
+    "nombre": "Romería del Rocío",
+    "reflexion": "En Pentecostés encomendamos a la Virgen del Rocío a los peregrinos y a sus familias.",
+    "prioridad": 2
+  },
+  {
+    "id": "domund",
+    "regla": "domund",
+    "nombre": "DOMUND",
+    "reflexion": "Rezamos por los misioneros y por el anuncio del Evangelio en todos los pueblos.",
+    "prioridad": 2
+  },
+  {
+    "id": "diocesana",
+    "regla": "diocesana",
+    "nombre": "Día de la Iglesia Diocesana",
+    "reflexion": "Damos gracias por nuestra Iglesia de Sevilla y por quienes colaboran en su misión.",
+    "prioridad": 2
+  }
+]
