@@ -1,0 +1,52 @@
+name: Actualizar calendario anual CEE
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '15 2 * * 1'
+  push:
+    paths:
+      - '.github/workflows/calendario-cee.yml'
+permissions:
+  contents: write
+concurrency:
+  group: reserva-parroquial-escritura
+  cancel-in-progress: false
+jobs:
+  calendario:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Validar edición vigente
+        run: |
+          command -v pdftotext || (sudo apt-get update -qq && sudo apt-get install -y poppler-utils)
+          year=$(python3 -c 'from datetime import datetime; from zoneinfo import ZoneInfo; from cee_calendario import advent; d=datetime.now(ZoneInfo("Europe/Madrid")).date(); print(d.year if d>=advent(d.year) else d.year-1)')
+          python3 cee_calendario.py --year "$year" --output /tmp/cee-validado.json
+          python3 - <<'PY'
+          from pathlib import Path
+          from reserva_evangelios import load,save
+          p=Path('reserva/calendario-cee.json')
+          new=load(Path('/tmp/cee-validado.json'))
+          if not new or not all(v.get('validated') for v in new.values()):
+              raise SystemExit('No modificar la última edición válida')
+          old=load(p)
+          old.update(new)
+          save(old,p)
+          PY
+      - name: Persistir solo edición validada
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add reserva/calendario-cee.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Actualizar calendario anual CEE contrastado'
+            for intento in 1 2 3 4; do
+              git pull --rebase
+              if git push; then exit 0; fi
+              sleep $((intento * 3))
+            done
+            exit 1
+          fi
