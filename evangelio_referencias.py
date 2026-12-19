@@ -104,6 +104,25 @@ def common_passage(found):
             return ref
     return None
 
+def sevilla_quote(body,expected):
+    """Only choose a short, literal phrase inside a clearly delimited Gospel."""
+    starts=list(re.finditer(r'Lectura del santo Evangelio según san (Mateo|Marcos|Lucas|Juan)\s*\(\s*([^)]+)\)',body,re.I))
+    for start in starts:
+        try:
+            if normalize(BOOKS[start[1].lower()],start[2])!=expected: continue
+        except ValueError: continue
+        tail=body[start.end():]
+        end=re.search(r'\b(?:Palabra del Señor|Comentario|Post relacionados)\b',tail,re.I)
+        if not end or end.start()>18000: continue
+        passage=tail[:end.start()]
+        candidates=[]
+        for m in re.finditer(r'«([^«»]+)»|“([^“”]+)”',passage):
+            phrase=(m[1] or m[2]).strip()
+            if 20<=len(phrase)<=110 and 4<=len(phrase.split())<=20 and not any(x in phrase for x in ('http','#','<','>')):
+                candidates.append(phrase)
+        if candidates: return min(candidates,key=lambda x:(abs(len(x)-78),x))
+    return None
+
 def source_record(name,url,day):
     p=fetch(url)
     body=' '.join(''.join(p.parts).split())
@@ -126,7 +145,11 @@ def source_record(name,url,day):
         ref=normalize(m[1],m[2])
     else:
         ref=citation(p.meta.get('og:description','')+'\n'+''.join(p.parts))
-    return {'reference':ref,'url':url,'image':p.meta.get('og:image') if name=='Sevilla' else None}
+    record={'reference':ref,'url':url,'image':p.meta.get('og:image') if name=='Sevilla' else None}
+    if name=='Sevilla':
+        quote=sevilla_quote(body,ref)
+        if quote: record['quote']=quote
+    return record
 
 def resolve(day):
     found={}
@@ -161,7 +184,7 @@ def resolve(day):
             selected[k]=v
         elif not decision and common_passage({k:v,'canonical':{'reference':ref}})==ref:
             selected[k]=dict(v,original_reference=v['reference'],reference=ref)
-    return {'date':day.isoformat(),'reference':ref,'sources':selected,'disagreements':{k:v for k,v in found.items() if k not in selected},'image':selected.get('Sevilla',{}).get('image'),'verified_by':len(selected)}
+    return {'date':day.isoformat(),'reference':ref,'sources':selected,'disagreements':{k:v for k,v in found.items() if k not in selected},'image':selected.get('Sevilla',{}).get('image'),'sevilla_quote':selected.get('Sevilla',{}).get('quote'),'verified_by':len(selected)}
 
 def main():
     start=dt.date.fromisoformat(sys.argv[1]) if len(sys.argv)>1 else dt.datetime.now(ZoneInfo('Europe/Madrid')).date()
