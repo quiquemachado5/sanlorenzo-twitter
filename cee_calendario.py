@@ -23,6 +23,7 @@ OUTPUT=ROOT/'reserva'/'calendario-cee.json'
 BASE='https://www.conferenciaepiscopal.es'
 WEEKDAYS=['LUNES','MARTES','MIÉRCOLES','JUEVES','VIERNES','SÁBADO','DOMINGO']
 DAY_HEADER=re.compile(r'^\s*[^0-9A-Za-zÁÉÍÓÚÑ]*?(\d{1,2})\s+(LUNES|MARTES|MIÉRCOLES|JUEVES|VIERNES|SÁBADO|DOMINGO)\b')
+MARKED_HEADER=re.compile(r'^\s*(\d{1,2})\s+(?:0|⊕|✠|†)\s+([A-ZÁÉÍÓÚÑ])')
 GOSPEL=re.compile(r'^\s*[-–•]\s*(Mt|Mc|Lc|Jn)\s+(\d+\s*,\s*\d+[a-z]?(?:\s*[-–—.,;]\s*\d+[a-z]?)*)(?=\s|\.|$)')
 def advent(y): return domingo_despues(dt.date(y,11,26))
 def safe_url(url):
@@ -67,18 +68,20 @@ def extract(text,year,url):
     for page,block in enumerate(text.split('\f'),1):
         for line in block.splitlines():
             h=DAY_HEADER.match(line)
-            if h:
-                number=int(h[1]);weekday=WEEKDAYS.index(h[2])
+            marked=MARKED_HEADER.match(line)
+            if h or marked:
+                number=int((h or marked)[1])
+                weekday=WEEKDAYS.index(h[2]) if h else (6 if 'DOMINGO' in line.upper() else None)
                 if current is None:
-                    if first.day==number and first.weekday()==weekday and 'ADVIENTO' in line.upper():
+                    if first.day==number and weekday in (None,first.weekday()) and 'ADVIENTO' in line.upper():
                         current=first
                     else: continue
-                elif number==current.day and weekday==current.weekday():
+                elif number==current.day and weekday in (None,current.weekday()):
                     pass # Additional Mass on the same day.
                 else:
                     # Resynchronise only within the next seven civil dates.
                     nxt=[current+dt.timedelta(days=i) for i in range(1,8)]
-                    nxt=[d for d in nxt if d.day==number and d.weekday()==weekday]
+                    nxt=[d for d in nxt if d.day==number and weekday in (None,d.weekday())]
                     if len(nxt)!=1: continue
                     if nxt[0]>last: return rows
                     current=nxt[0]
