@@ -6,6 +6,15 @@
     "reference": "Lc 1, 5-25",
     "sevilla_quote": "¿Cómo estaré seguro de eso? Porque yo soy viejo, y mi mujer es de edad avanzada",
     "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          44
+        ],
+        "reference": "Lc 1, 5-25",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
       "Dominicos": {
         "image": null,
         "reference": "Lc 1, 5-25",
@@ -23,7 +32,7 @@
         "url": "https://www.archisevillasiempreadelante.org/palabraviva-19-12-26/"
       }
     },
-    "verified_by": 3
+    "verified_by": 4
   },
   "2026-12-20": {
     "date": "2026-12-20",
@@ -32,6 +41,15 @@
     "reference": "Lc 1, 26-38",
     "sevilla_quote": null,
     "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          45
+        ],
+        "reference": "Lc 1, 26-38",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
       "Dominicos": {
         "image": null,
         "reference": "Lc 1, 26-38",
@@ -43,7 +61,7 @@
         "url": "https://lecturasdeldia.org/2026/12/20/"
       }
     },
-    "verified_by": 2
+    "verified_by": 3
   },
   "2026-12-21": {
     "date": "2026-12-21",
@@ -2514,5 +2532,811 @@
       }
     },
     "verified_by": 2
+  },
+  "2027-05-03": {
+    "date": "2027-05-03",
+    "disagreements": {},
+    "image": null,
+    "reference": "Jn 14, 6-14",
+    "sevilla_quote": null,
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          181
+        ],
+        "reference": "Jn 14, 6-14",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 14, 6-14",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/03-05-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 14, 6-14",
+        "url": "https://lecturasdeldia.org/2027/05/03/"
+      }
+    },
+    "verified_by": 3
+  },
+  "2027-05-04": {
+    "date": "2027-05-04",
+    "disagreements": {},
+    "image": null,
+    "reference": "Jn 16, 5-11",
+    "sevilla_quote": null,
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          182
+        ],
+        "reference": "Jn 16, 5-11",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 16, 5-11",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/04-05-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 16, 5-11",
+        "url": "https://lecturasdeldia.org/2027/05/04/"
+      }
+    },
+    "verified_by": 3
+  },
+  "2027-05-05": {
+    "date": "2027-05-05",
+    "disagreements": {},
+    "image": null,
+    "reference": "Jn 16, 12-15",
+    "sevilla_quote": null,
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          182
+        ],
+        "reference": "Jn 16, 12-15",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 16, 12-15",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/05-05-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 16, 12-15",
+        "url": "https://lecturasdeldia.org/2027/05/05/"
+      }
+    },
+    "verified_by": 3
+  },
+  "2027-05-06": {
+    "date": "2027-05-06",
+    "disagreements": {},
+    "image": null,
+    "reference": "Jn 16, 16-20",
+    "sevilla_quote": null,
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          183
+        ],
+        "reference": "Jn 16, 16-20",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 16, 16-20",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/06-05-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 16, 16-20",
+        "url": "https://lecturasdeldia.org/2027/05/06/"
+      }
+    },
+    "verified_by": 3
+  },
+  "2027-05-07": {
+    "date": "2027-05-07",
+    "disagreements": {},
+    "image": null,
+    "reference": "Jn 16, 20-23a",
+    "sevilla_quote": null,
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          184
+        ],
+        "reference": "Jn 16, 20-23a",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 16, 20-23a",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/07-05-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 16, 20-23a",
+        "url": "https://lecturasdeldia.org/2027/05/07/"
+      }
+    },
+    "verified_by": 3
+  },
+  "2027-05-08": {
+    "date": "2027-05-08",
+    "disagreements": {},
+    "image": null,
+    "reference": "Jn 16, 23b-28",
+    "sevilla_quote": null,
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          184
+        ],
+        "reference": "Jn 16, 23b-28",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 16, 23b-28",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/08-05-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 16, 23b-28",
+        "url": "https://lecturasdeldia.org/2027/05/08/"
+      }
+    },
+    "verified_by": 3
+  },
+  "2027-05-09": {
+    "date": "2027-05-09",
+    "disagreements": {},
+    "image": null,
+    "reference": "Mc 16, 15-20",
+    "sevilla_quote": null,
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          186
+        ],
+        "reference": "Mc 16, 15-20",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Mc 16, 15-20",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/09-05-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 16, 15-20",
+        "url": "https://lecturasdeldia.org/2027/05/09/"
+      }
+    },
+    "verified_by": 3
+  },
+  "2027-05-10": {
+    "date": "2027-05-10",
+    "disagreements": {},
+    "image": null,
+    "reference": "Jn 16, 29-33",
+    "sevilla_quote": null,
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          187
+        ],
+        "reference": "Jn 16, 29-33",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 16, 29-33",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/10-05-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 16, 29-33",
+        "url": "https://lecturasdeldia.org/2027/05/10/"
+      }
+    },
+    "verified_by": 3
+  },
+  "2027-05-11": {
+    "date": "2027-05-11",
+    "disagreements": {},
+    "image": null,
+    "reference": "Jn 17, 1-11a",
+    "sevilla_quote": null,
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          188
+        ],
+        "reference": "Jn 17, 1-11a",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 17, 1-11a",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/11-05-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 17, 1-11a",
+        "url": "https://lecturasdeldia.org/2027/05/11/"
+      }
+    },
+    "verified_by": 3
+  },
+  "2027-05-12": {
+    "date": "2027-05-12",
+    "disagreements": {},
+    "image": null,
+    "reference": "Jn 17, 11b-19",
+    "sevilla_quote": null,
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          189
+        ],
+        "reference": "Jn 17, 11b-19",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 17, 11b-19",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/12-05-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 17, 11b-19",
+        "url": "https://lecturasdeldia.org/2027/05/12/"
+      }
+    },
+    "verified_by": 3
+  },
+  "2027-05-13": {
+    "date": "2027-05-13",
+    "disagreements": {},
+    "image": null,
+    "reference": "Jn 17, 20-26",
+    "sevilla_quote": null,
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          190
+        ],
+        "reference": "Jn 17, 20-26",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 17, 20-26",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/13-05-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 17, 20-26",
+        "url": "https://lecturasdeldia.org/2027/05/13/"
+      }
+    },
+    "verified_by": 3
+  },
+  "2027-05-14": {
+    "date": "2027-05-14",
+    "disagreements": {},
+    "image": null,
+    "reference": "Jn 15, 9-17",
+    "sevilla_quote": null,
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          191
+        ],
+        "reference": "Jn 15, 9-17",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 15, 9-17",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/14-05-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 15, 9-17",
+        "url": "https://lecturasdeldia.org/2027/05/14/"
+      }
+    },
+    "verified_by": 3
+  },
+  "2027-05-15": {
+    "date": "2027-05-15",
+    "disagreements": {},
+    "image": null,
+    "reference": "Jn 21, 20-25",
+    "sevilla_quote": null,
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 21, 20-25",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/15-05-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 21, 20-25",
+        "url": "https://lecturasdeldia.org/2027/05/15/"
+      }
+    },
+    "verified_by": 2
+  },
+  "2027-05-16": {
+    "date": "2027-05-16",
+    "disagreements": {},
+    "image": null,
+    "reference": "Jn 20, 19-23",
+    "sevilla_quote": null,
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          194
+        ],
+        "reference": "Jn 20, 19-23",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 20, 19-23",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/16-05-2027/"
+      }
+    },
+    "verified_by": 2
+  },
+  "2027-05-17": {
+    "date": "2027-05-17",
+    "disagreements": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mc 8, 11-13",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/17-05-2027/"
+      }
+    },
+    "image": null,
+    "reference": "Jn 19, 25-34",
+    "sevilla_quote": null,
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          195
+        ],
+        "reference": "Jn 19, 25-34",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 19, 25-34",
+        "url": "https://lecturasdeldia.org/2027/05/17/"
+      },
+      "Opus Dei": {
+        "image": null,
+        "reference": "Jn 19, 25-34",
+        "url": "https://opusdei.org/es-es/gospel/2027-05-17/"
+      }
+    },
+    "verified_by": 3
+  },
+  "2027-05-18": {
+    "date": "2027-05-18",
+    "disagreements": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mc 8, 14-21",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/18-05-2027/"
+      }
+    },
+    "image": null,
+    "reference": "Mc 9, 30-37",
+    "sevilla_quote": null,
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          196
+        ],
+        "reference": "Mc 9, 30-37",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 9, 30-37",
+        "url": "https://lecturasdeldia.org/2027/05/18/"
+      },
+      "Opus Dei": {
+        "image": null,
+        "reference": "Mc 9, 30-37",
+        "url": "https://opusdei.org/es-es/gospel/2027-05-18/"
+      }
+    },
+    "verified_by": 3
+  },
+  "2027-05-19": {
+    "date": "2027-05-19",
+    "disagreements": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mc 8, 22-26",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/19-05-2027/"
+      }
+    },
+    "image": null,
+    "reference": "Mc 9, 38-40",
+    "sevilla_quote": null,
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          197
+        ],
+        "reference": "Mc 9, 38-40",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 9, 38-40",
+        "url": "https://lecturasdeldia.org/2027/05/19/"
+      },
+      "Opus Dei": {
+        "image": null,
+        "reference": "Mc 9, 38-40",
+        "url": "https://opusdei.org/es-es/gospel/2027-05-19/"
+      }
+    },
+    "verified_by": 3
+  },
+  "2027-05-20": {
+    "date": "2027-05-20",
+    "disagreements": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mc 8, 27-33",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/20-05-2027/"
+      },
+      "Opus Dei": {
+        "image": null,
+        "reference": "Mc 9, 41-50",
+        "url": "https://opusdei.org/es-es/gospel/2027-05-20/"
+      }
+    },
+    "image": null,
+    "reference": "Mc 14, 12a.22-25",
+    "sevilla_quote": null,
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          198
+        ],
+        "reference": "Mc 14, 12a.22-25",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 14, 12a.22-25",
+        "url": "https://lecturasdeldia.org/2027/05/20/"
+      }
+    },
+    "verified_by": 2
+  },
+  "2027-05-21": {
+    "date": "2027-05-21",
+    "disagreements": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mc 8, 34-9,1",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/21-05-2027/"
+      }
+    },
+    "image": null,
+    "reference": "Mc 10, 1-12",
+    "sevilla_quote": null,
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          199
+        ],
+        "reference": "Mc 10, 1-12",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 10, 1-12",
+        "url": "https://lecturasdeldia.org/2027/05/21/"
+      },
+      "Opus Dei": {
+        "image": null,
+        "reference": "Mc 10, 1-12",
+        "url": "https://opusdei.org/es-es/gospel/2027-05-21/"
+      }
+    },
+    "verified_by": 3
+  },
+  "2027-05-22": {
+    "date": "2027-05-22",
+    "disagreements": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mc 9, 2-13",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/22-05-2027/"
+      }
+    },
+    "image": null,
+    "reference": "Mc 10, 13-16",
+    "sevilla_quote": null,
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          200
+        ],
+        "reference": "Mc 10, 13-16",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 10, 13-16",
+        "url": "https://lecturasdeldia.org/2027/05/22/"
+      },
+      "Opus Dei": {
+        "image": null,
+        "reference": "Mc 10, 13-16",
+        "url": "https://opusdei.org/es-es/gospel/2027-05-22/"
+      }
+    },
+    "verified_by": 3
+  },
+  "2027-05-23": {
+    "date": "2027-05-23",
+    "disagreements": {},
+    "image": null,
+    "reference": "Mt 28, 16-20",
+    "sevilla_quote": null,
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          201
+        ],
+        "reference": "Mt 28, 16-20",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 28, 16-20",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/23-05-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 28, 16-20",
+        "url": "https://lecturasdeldia.org/2027/05/23/"
+      }
+    },
+    "verified_by": 3
+  },
+  "2027-05-24": {
+    "date": "2027-05-24",
+    "disagreements": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mc 9, 14-29",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/24-05-2027/"
+      }
+    },
+    "image": null,
+    "reference": "Mc 10, 17-27",
+    "sevilla_quote": null,
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          202
+        ],
+        "reference": "Mc 10, 17-27",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 10, 17-27",
+        "url": "https://lecturasdeldia.org/2027/05/24/"
+      },
+      "Opus Dei": {
+        "image": null,
+        "reference": "Mc 10, 17-27",
+        "url": "https://opusdei.org/es-es/gospel/2027-05-24/"
+      }
+    },
+    "verified_by": 3
+  },
+  "2027-05-25": {
+    "date": "2027-05-25",
+    "disagreements": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mc 9, 30-37",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/25-05-2027/"
+      }
+    },
+    "image": null,
+    "reference": "Mc 10, 28-31",
+    "sevilla_quote": null,
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          203
+        ],
+        "reference": "Mc 10, 28-31",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 10, 28-31",
+        "url": "https://lecturasdeldia.org/2027/05/25/"
+      },
+      "Opus Dei": {
+        "image": null,
+        "reference": "Mc 10, 28-31",
+        "url": "https://opusdei.org/es-es/gospel/2027-05-25/"
+      }
+    },
+    "verified_by": 3
+  },
+  "2027-05-26": {
+    "date": "2027-05-26",
+    "disagreements": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mc 9, 38-40",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/26-05-2027/"
+      }
+    },
+    "image": null,
+    "reference": "Mc 10, 32-45",
+    "sevilla_quote": null,
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          204
+        ],
+        "reference": "Mc 10, 32-45",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 10, 32-45",
+        "url": "https://lecturasdeldia.org/2027/05/26/"
+      },
+      "Opus Dei": {
+        "image": null,
+        "reference": "Mc 10, 32-45",
+        "url": "https://opusdei.org/es-es/gospel/2027-05-26/"
+      }
+    },
+    "verified_by": 3
+  },
+  "2027-05-27": {
+    "date": "2027-05-27",
+    "disagreements": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mc 9, 41-50",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/27-05-2027/"
+      }
+    },
+    "image": null,
+    "reference": "Mc 10, 46-52",
+    "sevilla_quote": null,
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          204
+        ],
+        "reference": "Mc 10, 46-52",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 10, 46-52",
+        "url": "https://lecturasdeldia.org/2027/05/27/"
+      },
+      "Opus Dei": {
+        "image": null,
+        "reference": "Mc 10, 46-52",
+        "url": "https://opusdei.org/es-es/gospel/2027-05-27/"
+      }
+    },
+    "verified_by": 3
+  },
+  "2027-05-28": {
+    "date": "2027-05-28",
+    "disagreements": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mc 10, 1-12",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/28-05-2027/"
+      }
+    },
+    "image": null,
+    "reference": "Mc 11, 11-25",
+    "sevilla_quote": null,
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          205
+        ],
+        "reference": "Mc 11, 11-25",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 11, 11-25",
+        "url": "https://lecturasdeldia.org/2027/05/28/"
+      },
+      "Opus Dei": {
+        "image": null,
+        "reference": "Mc 11, 11-25",
+        "url": "https://opusdei.org/es-es/gospel/2027-05-28/"
+      }
+    },
+    "verified_by": 3
   }
 }
