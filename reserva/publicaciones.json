@@ -9,6 +9,15 @@
     "reference": "Lc 1, 5-25",
     "sha256": "399c3846fa24a89e6feaf03283029f81bec6f2a62d72611a764eb4bea1dc185f",
     "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          44
+        ],
+        "reference": "Lc 1, 5-25",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
       "Dominicos": {
         "image": null,
         "reference": "Lc 1, 5-25",
@@ -40,6 +49,15 @@
     "reference": "Lc 1, 26-38",
     "sha256": "b5df8b7c2904579b8e50d2621cc1218acf9d713fec8a9baf27cff04958929f66",
     "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          45
+        ],
+        "reference": "Lc 1, 26-38",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
       "Dominicos": {
         "image": null,
         "reference": "Lc 1, 26-38",
@@ -2762,5 +2780,2210 @@
     "texto": "📖 EVANGELIO DEL DÍA | 12/04/2027\n\n«La obra agradable á Dios, es que creais en aquel que él os ha enviado.»\n\nJn 6, 22-29\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
     "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
     "verse": "Jn 6, 29"
+  },
+  "2027-04-13": {
+    "fecha": "2027-04-13",
+    "hora": "2027-04-13T08:00:00+02:00",
+    "id": "evangelio-2027-04-13",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Porque pan de Dios es aquel que ha descendido del cielo, y que da la vida al mundo.",
+    "reference": "Jn 6, 30-35",
+    "sha256": "6fb18f2b760d43fd5efd831d5910b5f0050eaed2767c1b8f31cedff6212fffdf",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 6, 30-35",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/13-04-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 6, 30-35",
+        "url": "https://lecturasdeldia.org/2027/04/13/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 13/04/2027\n\n«Porque pan de Dios es aquel que ha descendido del cielo, y que da la vida al mundo.»\n\nJn 6, 30-35\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 6, 33"
+  },
+  "2027-04-14": {
+    "fecha": "2027-04-14",
+    "hora": "2027-04-14T08:00:00+02:00",
+    "id": "evangelio-2027-04-14",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Pero yo os lo he dicho, que vosotros me habeis visto obrar milagros, y con todo no creeis en mí.",
+    "reference": "Jn 6, 35-40",
+    "sha256": "30c7a2be615a3941ae3de72f960b4addd333c84cd831d2f86af5b49c372a7533",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 6, 35-40",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/14-04-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 6, 35-40",
+        "url": "https://lecturasdeldia.org/2027/04/14/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 14/04/2027\n\n«Pero yo os lo he dicho, que vosotros me habeis visto obrar milagros, y con todo no creeis en mí.»\n\nJn 6, 35-40\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 6, 36"
+  },
+  "2027-04-15": {
+    "fecha": "2027-04-15",
+    "hora": "2027-04-15T08:00:00+02:00",
+    "id": "evangelio-2027-04-15",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Cualquiera pues que ha escuchado al Padre, y aprendido su doctrina, viene á mí.",
+    "reference": "Jn 6, 44-51",
+    "sha256": "fb43867157c4dabbf7a61327b81f94277f32686abefb2719a2dfe0551455e8a8",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 6, 44-51",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/15-04-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 6, 44-51",
+        "url": "https://lecturasdeldia.org/2027/04/15/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 15/04/2027\n\n«Cualquiera pues que ha escuchado al Padre, y aprendido su doctrina, viene á mí.»\n\nJn 6, 44-51\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 6, 45"
+  },
+  "2027-04-16": {
+    "fecha": "2027-04-16",
+    "hora": "2027-04-16T08:00:00+02:00",
+    "id": "evangelio-2027-04-16",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "No sucederá como á vuestros padres, que comieron el maná, y no obstante murieron.",
+    "reference": "Jn 6, 52-59",
+    "sha256": "f6b886f2bfd1c544e70c65e0c95edb9103e1e0c25ea1b24ab41756608ec58c39",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 6, 52-59",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/16-04-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 6, 52-59",
+        "url": "https://lecturasdeldia.org/2027/04/16/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 16/04/2027\n\n«No sucederá como á vuestros padres, que comieron el maná, y no obstante murieron.»\n\nJn 6, 52-59\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 6, 59"
+  },
+  "2027-04-17": {
+    "fecha": "2027-04-17",
+    "hora": "2027-04-17T08:00:00+02:00",
+    "id": "evangelio-2027-04-17",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Mas Jesus sabiendo por sí mismo, que sus discípulos murmuraban de esto, díjoles:",
+    "reference": "Jn 6, 60-69",
+    "sha256": "d624917ea69e997008eebc73c020e74c1df15650742d0e2a2efeffedb90acbb2",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 6, 60-69",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/17-04-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 6, 60-69",
+        "url": "https://lecturasdeldia.org/2027/04/17/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 17/04/2027\n\n«Mas Jesus sabiendo por sí mismo, que sus discípulos murmuraban de esto, díjoles:»\n\nJn 6, 60-69\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 6, 62"
+  },
+  "2027-04-18": {
+    "fecha": "2027-04-18",
+    "hora": "2027-04-18T08:00:00+02:00",
+    "id": "evangelio-2027-04-18",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "sino que yo la doy de mi propia voluntad, y soy dueño de darla, y dueño de recobrarla:",
+    "reference": "Jn 10, 11-18",
+    "sha256": "59328df76c5c78f815756b464318173c2d41e09dc0c1cf644ae56e095fbd0f5c",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 10, 11-18",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/18-04-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 10, 11-18",
+        "url": "https://lecturasdeldia.org/2027/04/18/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 18/04/2027\n\n«sino que yo la doy de mi propia voluntad, y soy dueño de darla, y dueño de recobrarla:»\n\nJn 10, 11-18\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 10, 18"
+  },
+  "2027-04-20": {
+    "fecha": "2027-04-20",
+    "hora": "2027-04-20T08:00:00+02:00",
+    "id": "evangelio-2027-04-20",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "las obras que yo hago en nombre de mi Padre, esas están dando testimonio de mí:",
+    "reference": "Jn 10, 22-30",
+    "sha256": "de40f445453e3cfc21f52a368575e74164eca29107894a319755d7bc53d8e9f2",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 10, 22-30",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/20-04-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 10, 22-30",
+        "url": "https://lecturasdeldia.org/2027/04/20/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 20/04/2027\n\n«las obras que yo hago en nombre de mi Padre, esas están dando testimonio de mí:»\n\nJn 10, 22-30\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 10, 25"
+  },
+  "2027-04-21": {
+    "fecha": "2027-04-21",
+    "hora": "2027-04-21T08:00:00+02:00",
+    "id": "evangelio-2027-04-21",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Y yo sé que lo que él me ha mandado enseñar es lo que conduce á la vida eterna.",
+    "reference": "Jn 12, 44-50",
+    "sha256": "c42b2c100b122ccacd0f21c4754d2c77fe33fb5e12fd9a330812047e83ca4820",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 12, 44-50",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/21-04-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 12, 44-50",
+        "url": "https://lecturasdeldia.org/2027/04/21/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 21/04/2027\n\n«Y yo sé que lo que él me ha mandado enseñar es lo que conduce á la vida eterna.»\n\nJn 12, 44-50\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 12, 50"
+  },
+  "2027-04-22": {
+    "fecha": "2027-04-22",
+    "hora": "2027-04-22T08:00:00+02:00",
+    "id": "evangelio-2027-04-22",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "para que cuando sucediere, me reconozcais por lo que soy, esto es, por el Mesías.",
+    "reference": "Jn 13, 16-20",
+    "sha256": "930558e21e10d99a866c8ae2c4198bd113cfefe0f4f3ab978af94d69e054ef44",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 13, 16-20",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/22-04-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 13, 16-20",
+        "url": "https://lecturasdeldia.org/2027/04/22/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 22/04/2027\n\n«para que cuando sucediere, me reconozcais por lo que soy, esto es, por el Mesías.»\n\nJn 13, 16-20\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 13, 19"
+  },
+  "2027-04-23": {
+    "fecha": "2027-04-23",
+    "hora": "2027-04-23T08:00:00+02:00",
+    "id": "evangelio-2027-04-23",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "vendré otra vez, y os llevaré conmigo, para que donde yo estoy, esteis tambien vosotros.",
+    "reference": "Jn 14, 1-6",
+    "sha256": "ffb84c0b806e065c118a865eab38bec3f8e9d250a361b0caea3317cedc509e82",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 14, 1-6",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/23-04-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 14, 1-6",
+        "url": "https://lecturasdeldia.org/2027/04/23/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 23/04/2027\n\n«vendré otra vez, y os llevaré conmigo, para que donde yo estoy, esteis tambien vosotros.»\n\nJn 14, 1-6\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 14, 3"
+  },
+  "2027-04-24": {
+    "fecha": "2027-04-24",
+    "hora": "2027-04-24T08:00:00+02:00",
+    "id": "evangelio-2027-04-24",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Si me hubieseis conocido á mí, hubierais sin duda conocido tambien á mi Padre:",
+    "reference": "Jn 14, 7-14",
+    "sha256": "37e133cbb7044fe2ef1c0e9dd9fe7ed9706f3ec8e5f6f2aa84dbf8f9bc769fae",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 14, 7-14",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/24-04-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 14, 7-14",
+        "url": "https://lecturasdeldia.org/2027/04/24/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 24/04/2027\n\n«Si me hubieseis conocido á mí, hubierais sin duda conocido tambien á mi Padre:»\n\nJn 14, 7-14\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 14, 7"
+  },
+  "2027-04-25": {
+    "fecha": "2027-04-25",
+    "hora": "2027-04-25T08:00:00+02:00",
+    "id": "evangelio-2027-04-25",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Al modo que el sarmiento no puede de suyo producir fruto, si no está unido con la vid:",
+    "reference": "Jn 15, 1-8",
+    "sha256": "1681ef3d824895348c191430d4f604341be1b4f5e7b34c81d9f73c9ff773708c",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 15, 1-8",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/25-04-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 15, 1-8",
+        "url": "https://lecturasdeldia.org/2027/04/25/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 25/04/2027\n\n«Al modo que el sarmiento no puede de suyo producir fruto, si no está unido con la vid:»\n\nJn 15, 1-8\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 15, 4"
+  },
+  "2027-04-26": {
+    "fecha": "2027-04-26",
+    "hora": "2027-04-26T08:00:00+02:00",
+    "id": "evangelio-2027-04-26",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "para nada sirve ya, sino para ser arrojada y pisada de las gentes.",
+    "reference": "Mt 5, 13-16",
+    "sha256": "4f62646f757f527e81a230ab70ea5927b9bea712477720196626a094bf8e2d0c",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 5, 13-16",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/26-04-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 5, 13-16",
+        "url": "https://lecturasdeldia.org/2027/04/26/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 26/04/2027\n\n«para nada sirve ya, sino para ser arrojada y pisada de las gentes.»\n\nMt 5, 13-16\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 5, 13"
+  },
+  "2027-04-27": {
+    "fecha": "2027-04-27",
+    "hora": "2027-04-27T08:00:00+02:00",
+    "id": "evangelio-2027-04-27",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Si me amaseis, os alegrariais sin duda de que voy al Padre:",
+    "reference": "Jn 14, 27-31a",
+    "sha256": "25a89ed77ee6c9c5e8af2a9e41723c8885c9a99ac168c92f8e1b547d4e9c08df",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 14, 27-31a",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/27-04-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 14, 27-31a",
+        "url": "https://lecturasdeldia.org/2027/04/27/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 27/04/2027\n\n«Si me amaseis, os alegrariais sin duda de que voy al Padre:»\n\nJn 14, 27-31a\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 14, 28"
+  },
+  "2027-04-28": {
+    "fecha": "2027-04-28",
+    "hora": "2027-04-28T08:00:00+02:00",
+    "id": "evangelio-2027-04-28",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Al modo que el sarmiento no puede de suyo producir fruto, si no está unido con la vid:",
+    "reference": "Jn 15, 1-8",
+    "sha256": "338f0acd84526582895ad9766b2f2f92fa656b2ca15e8742401bb143f422266f",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 15, 1-8",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/28-04-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 15, 1-8",
+        "url": "https://lecturasdeldia.org/2027/04/28/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 28/04/2027\n\n«Al modo que el sarmiento no puede de suyo producir fruto, si no está unido con la vid:»\n\nJn 15, 1-8\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 15, 4"
+  },
+  "2027-04-29": {
+    "fecha": "2027-04-29",
+    "hora": "2027-04-29T08:00:00+02:00",
+    "id": "evangelio-2027-04-29",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Tomad mi yugo sobre vosotros, y aprended de mí, que soy manso, y humilde de corazon:",
+    "reference": "Mt 11, 25-30",
+    "sha256": "2331d6f24c9a85d803806ccad116104cee0ceb41254e7a92a22d52e970e61753",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 11, 25-30",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/29-04-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 11, 25-30",
+        "url": "https://lecturasdeldia.org/2027/04/29/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 29/04/2027\n\n«Tomad mi yugo sobre vosotros, y aprended de mí, que soy manso, y humilde de corazon:»\n\nMt 11, 25-30\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 11, 29"
+  },
+  "2027-04-30": {
+    "fecha": "2027-04-30",
+    "hora": "2027-04-30T08:00:00+02:00",
+    "id": "evangelio-2027-04-30",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "á fin de que cualquiera cosa que pidiereis al Padre en mi nombre, os la conceda.",
+    "reference": "Jn 15, 12-17",
+    "sha256": "b48086f161ec711c97f3f2c31f01d32646b57797a1bac01be8d5ce250b18c4eb",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 15, 12-17",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/30-04-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 15, 12-17",
+        "url": "https://lecturasdeldia.org/2027/04/30/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 30/04/2027\n\n«á fin de que cualquiera cosa que pidiereis al Padre en mi nombre, os la conceda.»\n\nJn 15, 12-17\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 15, 16"
+  },
+  "2027-05-01": {
+    "fecha": "2027-05-01",
+    "hora": "2027-05-01T08:00:00+02:00",
+    "id": "evangelio-2027-05-01",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Si el mundo os aborrece, sabed que primero que á vosotros me aborreció á mí.",
+    "reference": "Jn 15, 18-21",
+    "sha256": "be7ae801d6b78565a61ba5d0a700fe36a757b968263743e4828310625eeff385",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 15, 18-21",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/01-05-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 15, 18-21",
+        "url": "https://lecturasdeldia.org/2027/05/01/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 01/05/2027\n\n«Si el mundo os aborrece, sabed que primero que á vosotros me aborreció á mí.»\n\nJn 15, 18-21\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 15, 18"
+  },
+  "2027-05-02": {
+    "fecha": "2027-05-02",
+    "hora": "2027-05-02T08:00:00+02:00",
+    "id": "evangelio-2027-05-02",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "á fin de que cualquiera cosa que pidiereis al Padre en mi nombre, os la conceda.",
+    "reference": "Jn 15, 9-17",
+    "sha256": "c2935ac6385f8be3c292625e5269eb67a74a9aa247f9a4d37ec2d7f131bc40f2",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 15, 9-17",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/02-05-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 15, 9-17",
+        "url": "https://lecturasdeldia.org/2027/05/02/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 02/05/2027\n\n«á fin de que cualquiera cosa que pidiereis al Padre en mi nombre, os la conceda.»\n\nJn 15, 9-17\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 15, 16"
+  },
+  "2027-05-03": {
+    "fecha": "2027-05-03",
+    "hora": "2027-05-03T08:00:00+02:00",
+    "id": "evangelio-2027-05-03",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Si me hubieseis conocido á mí, hubierais sin duda conocido tambien á mi Padre:",
+    "reference": "Jn 14, 6-14",
+    "sha256": "abe6a8bc085bfcf98ddf7b6dbcd22a2fcb676943b8aae2e86cff49c7933c586c",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          181
+        ],
+        "reference": "Jn 14, 6-14",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 14, 6-14",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/03-05-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 14, 6-14",
+        "url": "https://lecturasdeldia.org/2027/05/03/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 03/05/2027\n\n«Si me hubieseis conocido á mí, hubierais sin duda conocido tambien á mi Padre:»\n\nJn 14, 6-14\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 14, 7"
+  },
+  "2027-05-04": {
+    "fecha": "2027-05-04",
+    "hora": "2027-05-04T08:00:00+02:00",
+    "id": "evangelio-2027-05-04",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Respecto á la justicia de mi causa, porque yo me voy al Padre, y ya no me vereis:",
+    "reference": "Jn 16, 5-11",
+    "sha256": "2be95a19ff15da75ee642a1fcd6161d92ee107922afc3c3ed6d0a92fc39f3011",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          182
+        ],
+        "reference": "Jn 16, 5-11",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 16, 5-11",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/04-05-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 16, 5-11",
+        "url": "https://lecturasdeldia.org/2027/05/04/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 04/05/2027\n\n«Respecto á la justicia de mi causa, porque yo me voy al Padre, y ya no me vereis:»\n\nJn 16, 5-11\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 16, 10"
+  },
+  "2027-05-05": {
+    "fecha": "2027-05-05",
+    "hora": "2027-05-05T08:00:00+02:00",
+    "id": "evangelio-2027-05-05",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "sino que dirá todas las cosas que habrá oido, y os prenunciará las venideras.",
+    "reference": "Jn 16, 12-15",
+    "sha256": "4671ed9a09704b1994228a1f95b0d56ae283b561368baf5f34725c2b97d941ac",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          182
+        ],
+        "reference": "Jn 16, 12-15",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 16, 12-15",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/05-05-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 16, 12-15",
+        "url": "https://lecturasdeldia.org/2027/05/05/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 05/05/2027\n\n«sino que dirá todas las cosas que habrá oido, y os prenunciará las venideras.»\n\nJn 16, 12-15\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 16, 13"
+  },
+  "2027-05-06": {
+    "fecha": "2027-05-06",
+    "hora": "2027-05-06T08:00:00+02:00",
+    "id": "evangelio-2027-05-06",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Vosotros estais tratando y preguntándoos unos á otros por qué habré dicho:",
+    "reference": "Jn 16, 16-20",
+    "sha256": "fb2ac9aa215a033a17567c28f583a6ce883bb153593976cd1d8b79f22065ba90",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          183
+        ],
+        "reference": "Jn 16, 16-20",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 16, 16-20",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/06-05-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 16, 16-20",
+        "url": "https://lecturasdeldia.org/2027/05/06/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 06/05/2027\n\n«Vosotros estais tratando y preguntándoos unos á otros por qué habré dicho:»\n\nJn 16, 16-20\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 16, 19"
+  },
+  "2027-05-07": {
+    "fecha": "2027-05-07",
+    "hora": "2027-05-07T08:00:00+02:00",
+    "id": "evangelio-2027-05-07",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "La mujer en los dolores del parto, está poseida de tristeza, porque le vino su hora:",
+    "reference": "Jn 16, 20-23a",
+    "sha256": "486adcf87660c02aaee1cd830622a468ed03dfdb68514bb4fa7d6f666cb836e3",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          184
+        ],
+        "reference": "Jn 16, 20-23a",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 16, 20-23a",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/07-05-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 16, 20-23a",
+        "url": "https://lecturasdeldia.org/2027/05/07/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 07/05/2027\n\n«La mujer en los dolores del parto, está poseida de tristeza, porque le vino su hora:»\n\nJn 16, 20-23a\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 16, 21"
+  },
+  "2027-05-08": {
+    "fecha": "2027-05-08",
+    "hora": "2027-05-08T08:00:00+02:00",
+    "id": "evangelio-2027-05-08",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Pedidle, y recibireis, para que vuestro gozo sea completo.",
+    "reference": "Jn 16, 23b-28",
+    "sha256": "b8f5b753a9a123494a977ed7ce94ca2521d44e3febbf01a65c385b591618a33d",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          184
+        ],
+        "reference": "Jn 16, 23b-28",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 16, 23b-28",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/08-05-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 16, 23b-28",
+        "url": "https://lecturasdeldia.org/2027/05/08/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 08/05/2027\n\n«Pedidle, y recibireis, para que vuestro gozo sea completo.»\n\nJn 16, 23b-28\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 16, 24"
+  },
+  "2027-05-09": {
+    "fecha": "2027-05-09",
+    "hora": "2027-05-09T08:00:00+02:00",
+    "id": "evangelio-2027-05-09",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "pondrán las manos sobre los enfermos, y quedarán estos curados.",
+    "reference": "Mc 16, 15-20",
+    "sha256": "2e3466c0a4cbcff7254aa03a23c745e2f49055d4f12d1dddccad7ce7888ac4ea",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          186
+        ],
+        "reference": "Mc 16, 15-20",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Mc 16, 15-20",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/09-05-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 16, 15-20",
+        "url": "https://lecturasdeldia.org/2027/05/09/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 09/05/2027\n\n«pondrán las manos sobre los enfermos, y quedarán estos curados.»\n\nMc 16, 15-20\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mc 16, 18"
+  },
+  "2027-05-10": {
+    "fecha": "2027-05-10",
+    "hora": "2027-05-10T08:00:00+02:00",
+    "id": "evangelio-2027-05-10",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Ahora conocemos que tú lo sabes todo, y no has menester que nadie te haga preguntas:",
+    "reference": "Jn 16, 29-33",
+    "sha256": "4ba8ff00e781926b61bc169acfde89c7f82ae92d8968a617091992c175b9f49d",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          187
+        ],
+        "reference": "Jn 16, 29-33",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 16, 29-33",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/10-05-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 16, 29-33",
+        "url": "https://lecturasdeldia.org/2027/05/10/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 10/05/2027\n\n«Ahora conocemos que tú lo sabes todo, y no has menester que nadie te haga preguntas:»\n\nJn 16, 29-33\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 16, 30"
+  },
+  "2027-05-11": {
+    "fecha": "2027-05-11",
+    "hora": "2027-05-11T08:00:00+02:00",
+    "id": "evangelio-2027-05-11",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Yo he manifestado tu nombre á los hombres que me has dado entresacados del mundo.",
+    "reference": "Jn 17, 1-11a",
+    "sha256": "ae8ec4dfae4579b1b1e035b82c7b39e400f153a3a3e9a6fcac60f18b1a29325f",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          188
+        ],
+        "reference": "Jn 17, 1-11a",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 17, 1-11a",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/11-05-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 17, 1-11a",
+        "url": "https://lecturasdeldia.org/2027/05/11/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 11/05/2027\n\n«Yo he manifestado tu nombre á los hombres que me has dado entresacados del mundo.»\n\nJn 17, 1-11a\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 17, 6"
+  },
+  "2027-05-12": {
+    "fecha": "2027-05-12",
+    "hora": "2027-05-12T08:00:00+02:00",
+    "id": "evangelio-2027-05-12",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Así como tú me has enviado al mundo, así yo los he enviado tambien á ellos al mundo.",
+    "reference": "Jn 17, 11b-19",
+    "sha256": "5c318e540fcf0c567ea46e96b243ba672398f5d81e89c1e34453519b0dbb6bca",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          189
+        ],
+        "reference": "Jn 17, 11b-19",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 17, 11b-19",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/12-05-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 17, 11b-19",
+        "url": "https://lecturasdeldia.org/2027/05/12/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 12/05/2027\n\n«Así como tú me has enviado al mundo, así yo los he enviado tambien á ellos al mundo.»\n\nJn 17, 11b-19\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 17, 18"
+  },
+  "2027-05-13": {
+    "fecha": "2027-05-13",
+    "hora": "2027-05-13T08:00:00+02:00",
+    "id": "evangelio-2027-05-13",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "y conozca el mundo que tú me has enviado, y amádolos á ellos, como á mí me amaste.",
+    "reference": "Jn 17, 20-26",
+    "sha256": "6a046c6b2d72189736f06acc31a6e8c1deab1627ad0093798be2773a05cd65a2",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          190
+        ],
+        "reference": "Jn 17, 20-26",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 17, 20-26",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/13-05-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 17, 20-26",
+        "url": "https://lecturasdeldia.org/2027/05/13/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 13/05/2027\n\n«y conozca el mundo que tú me has enviado, y amádolos á ellos, como á mí me amaste.»\n\nJn 17, 20-26\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 17, 23"
+  },
+  "2027-05-14": {
+    "fecha": "2027-05-14",
+    "hora": "2027-05-14T08:00:00+02:00",
+    "id": "evangelio-2027-05-14",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "á fin de que cualquiera cosa que pidiereis al Padre en mi nombre, os la conceda.",
+    "reference": "Jn 15, 9-17",
+    "sha256": "07f5e8eba54564f1d84649c7d559edaf8712bdd51a9dabe7bfe684ab2179335d",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          191
+        ],
+        "reference": "Jn 15, 9-17",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 15, 9-17",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/14-05-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 15, 9-17",
+        "url": "https://lecturasdeldia.org/2027/05/14/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 14/05/2027\n\n«á fin de que cualquiera cosa que pidiereis al Padre en mi nombre, os la conceda.»\n\nJn 15, 9-17\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 15, 16"
+  },
+  "2027-05-15": {
+    "fecha": "2027-05-15",
+    "hora": "2027-05-15T08:00:00+02:00",
+    "id": "evangelio-2027-05-15",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Este es aquel discípulo que da testimonio de estas cosas, y las ha escrito:",
+    "reference": "Jn 21, 20-25",
+    "sha256": "508b59583e49ff92a1f66180595419a04560e176ab27c61c63b0a00747331b18",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 21, 20-25",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/15-05-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 21, 20-25",
+        "url": "https://lecturasdeldia.org/2027/05/15/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 15/05/2027\n\n«Este es aquel discípulo que da testimonio de estas cosas, y las ha escrito:»\n\nJn 21, 20-25\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 21, 24"
+  },
+  "2027-05-16": {
+    "fecha": "2027-05-16",
+    "hora": "2027-05-16T08:00:00+02:00",
+    "id": "evangelio-2027-05-16",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Dichas estas palabras, alentó ó dirigió el aliento hácia ellos, y les dijo:",
+    "reference": "Jn 20, 19-23",
+    "sha256": "b73154c8ef459b00f981e37c7e5b00fe1ed5f8dc78121dff4970f8fad12e0223",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          194
+        ],
+        "reference": "Jn 20, 19-23",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 20, 19-23",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/16-05-2027/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 16/05/2027\n\n«Dichas estas palabras, alentó ó dirigió el aliento hácia ellos, y les dijo:»\n\nJn 20, 19-23\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 20, 22"
+  },
+  "2027-05-17": {
+    "fecha": "2027-05-17",
+    "hora": "2027-05-17T08:00:00+02:00",
+    "id": "evangelio-2027-05-17",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Y desde aquel punto encargóse de ella el discípulo, y la tuvo consigo en su casa.",
+    "reference": "Jn 19, 25-34",
+    "sha256": "5fe8b1feb27b98aefb6d2b68567fb36999533836b67991888ab8a96475dec9fa",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          195
+        ],
+        "reference": "Jn 19, 25-34",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 19, 25-34",
+        "url": "https://lecturasdeldia.org/2027/05/17/"
+      },
+      "Opus Dei": {
+        "image": null,
+        "reference": "Jn 19, 25-34",
+        "url": "https://opusdei.org/es-es/gospel/2027-05-17/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 17/05/2027\n\n«Y desde aquel punto encargóse de ella el discípulo, y la tuvo consigo en su casa.»\n\nJn 19, 25-34\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 19, 27"
+  },
+  "2027-05-18": {
+    "fecha": "2027-05-18",
+    "hora": "2027-05-18T08:00:00+02:00",
+    "id": "evangelio-2027-05-18",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "y cualquiera que me acoge, no tanto me acoge á mí, como al que á mí me ha enviado.",
+    "reference": "Mc 9, 30-37",
+    "sha256": "f1d8bb10ff6ab3a1dd81e896a5aed048f5dd2d7f4a0c077a9aa2a99303aae6f6",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          196
+        ],
+        "reference": "Mc 9, 30-37",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 9, 30-37",
+        "url": "https://lecturasdeldia.org/2027/05/18/"
+      },
+      "Opus Dei": {
+        "image": null,
+        "reference": "Mc 9, 30-37",
+        "url": "https://opusdei.org/es-es/gospel/2027-05-18/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 18/05/2027\n\n«y cualquiera que me acoge, no tanto me acoge á mí, como al que á mí me ha enviado.»\n\nMc 9, 30-37\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mc 9, 36"
+  },
+  "2027-05-19": {
+    "fecha": "2027-05-19",
+    "hora": "2027-05-19T08:00:00+02:00",
+    "id": "evangelio-2027-05-19",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "puesto que ninguno que haga milagros en mi nombre, podrá luego hablar mal de mí.",
+    "reference": "Mc 9, 38-40",
+    "sha256": "bca8075b25959f9d0addc0f4b3a41c93e097a210acfe8ddcbf8f4d9999086d25",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          197
+        ],
+        "reference": "Mc 9, 38-40",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 9, 38-40",
+        "url": "https://lecturasdeldia.org/2027/05/19/"
+      },
+      "Opus Dei": {
+        "image": null,
+        "reference": "Mc 9, 38-40",
+        "url": "https://opusdei.org/es-es/gospel/2027-05-19/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 19/05/2027\n\n«puesto que ninguno que haga milagros en mi nombre, podrá luego hablar mal de mí.»\n\nMc 9, 38-40\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mc 9, 38"
+  },
+  "2027-05-20": {
+    "fecha": "2027-05-20",
+    "hora": "2027-05-20T08:00:00+02:00",
+    "id": "evangelio-2027-05-20",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Esta es la sangre mia el sello del nuevo Testamento, la cual será derramada por muchos:",
+    "reference": "Mc 14, 12a.22-25",
+    "sha256": "fe0a912be534ad3c58785de5f1efdea4ec0440049177d77261284360e825ae08",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          198
+        ],
+        "reference": "Mc 14, 12a.22-25",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 14, 12a.22-25",
+        "url": "https://lecturasdeldia.org/2027/05/20/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 20/05/2027\n\n«Esta es la sangre mia el sello del nuevo Testamento, la cual será derramada por muchos:»\n\nMc 14, 12a.22-25\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mc 14, 24"
+  },
+  "2027-05-21": {
+    "fecha": "2027-05-21",
+    "hora": "2027-05-21T08:00:00+02:00",
+    "id": "evangelio-2027-05-21",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Cualquiera que desechare á su mujer, y tomare otra, comete adulterio contra ella.",
+    "reference": "Mc 10, 1-12",
+    "sha256": "e7bda8ad32ea405a339a1a6f1b4851314d74f68f728d66b6ba3a3aa310bf92d2",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          199
+        ],
+        "reference": "Mc 10, 1-12",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 10, 1-12",
+        "url": "https://lecturasdeldia.org/2027/05/21/"
+      },
+      "Opus Dei": {
+        "image": null,
+        "reference": "Mc 10, 1-12",
+        "url": "https://opusdei.org/es-es/gospel/2027-05-21/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 21/05/2027\n\n«Cualquiera que desechare á su mujer, y tomare otra, comete adulterio contra ella.»\n\nMc 10, 1-12\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mc 10, 11"
+  },
+  "2027-05-22": {
+    "fecha": "2027-05-22",
+    "hora": "2027-05-22T08:00:00+02:00",
+    "id": "evangelio-2027-05-22",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Y estrechándolos entre sus brazos, y poniendo sobre ellos las manos, los bendecia.",
+    "reference": "Mc 10, 13-16",
+    "sha256": "bd37011d14040b025df61081893e56122af0850f3d3f34a48ef18ee07599ae59",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          200
+        ],
+        "reference": "Mc 10, 13-16",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 10, 13-16",
+        "url": "https://lecturasdeldia.org/2027/05/22/"
+      },
+      "Opus Dei": {
+        "image": null,
+        "reference": "Mc 10, 13-16",
+        "url": "https://opusdei.org/es-es/gospel/2027-05-22/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 22/05/2027\n\n«Y estrechándolos entre sus brazos, y poniendo sobre ellos las manos, los bendecia.»\n\nMc 10, 13-16\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mc 10, 16"
+  },
+  "2027-05-23": {
+    "fecha": "2027-05-23",
+    "hora": "2027-05-23T08:00:00+02:00",
+    "id": "evangelio-2027-05-23",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Mas los once discípulos partieron para Galiléa, al monte que Jesus les habia señalado.",
+    "reference": "Mt 28, 16-20",
+    "sha256": "64e5fb002aad5106e005c418a192f69f962357fd8e73c6cafcc258ed46a960db",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          201
+        ],
+        "reference": "Mt 28, 16-20",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 28, 16-20",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/23-05-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 28, 16-20",
+        "url": "https://lecturasdeldia.org/2027/05/23/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 23/05/2027\n\n«Mas los once discípulos partieron para Galiléa, al monte que Jesus les habia señalado.»\n\nMt 28, 16-20\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 28, 16"
+  },
+  "2027-05-24": {
+    "fecha": "2027-05-24",
+    "hora": "2027-05-24T08:00:00+02:00",
+    "id": "evangelio-2027-05-24",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Y Jesus, mirándole de hito en hito, mostró quedar prendado de él, y le dijo:",
+    "reference": "Mc 10, 17-27",
+    "sha256": "89640d40685980d1013c03eedaa2159eeecd3aca2f026335c3f96e119e0f8f31",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          202
+        ],
+        "reference": "Mc 10, 17-27",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 10, 17-27",
+        "url": "https://lecturasdeldia.org/2027/05/24/"
+      },
+      "Opus Dei": {
+        "image": null,
+        "reference": "Mc 10, 17-27",
+        "url": "https://opusdei.org/es-es/gospel/2027-05-24/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 24/05/2027\n\n«Y Jesus, mirándole de hito en hito, mostró quedar prendado de él, y le dijo:»\n\nMc 10, 17-27\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mc 10, 21"
+  },
+  "2027-05-25": {
+    "fecha": "2027-05-25",
+    "hora": "2027-05-25T08:00:00+02:00",
+    "id": "evangelio-2027-05-25",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Pero muchos de los que en la tierra habrán sido los primeros, serán allí los últimos;",
+    "reference": "Mc 10, 28-31",
+    "sha256": "4ea2a06129ce5f20aba10db5a2f6b60dac90ad1749329f64cf505901ab714675",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          203
+        ],
+        "reference": "Mc 10, 28-31",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 10, 28-31",
+        "url": "https://lecturasdeldia.org/2027/05/25/"
+      },
+      "Opus Dei": {
+        "image": null,
+        "reference": "Mc 10, 28-31",
+        "url": "https://opusdei.org/es-es/gospel/2027-05-25/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 25/05/2027\n\n«Pero muchos de los que en la tierra habrán sido los primeros, serán allí los últimos;»\n\nMc 10, 28-31\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mc 10, 31"
+  },
+  "2027-05-26": {
+    "fecha": "2027-05-26",
+    "hora": "2027-05-26T08:00:00+02:00",
+    "id": "evangelio-2027-05-26",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Y quien quisiere ser entre vosotros el primero, debe hacerse siervo de todos.",
+    "reference": "Mc 10, 32-45",
+    "sha256": "93655a37d55b562870c60b2e05684a58c53e7869291bef5a74a395001eb0bee8",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          204
+        ],
+        "reference": "Mc 10, 32-45",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 10, 32-45",
+        "url": "https://lecturasdeldia.org/2027/05/26/"
+      },
+      "Opus Dei": {
+        "image": null,
+        "reference": "Mc 10, 32-45",
+        "url": "https://opusdei.org/es-es/gospel/2027-05-26/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 26/05/2027\n\n«Y quien quisiere ser entre vosotros el primero, debe hacerse siervo de todos.»\n\nMc 10, 32-45\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mc 10, 44"
+  },
+  "2027-05-27": {
+    "fecha": "2027-05-27",
+    "hora": "2027-05-27T08:00:00+02:00",
+    "id": "evangelio-2027-05-27",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Habiendo oido pues que era Jesus Nazareno el que venia, comenzó á dar voces, diciendo:",
+    "reference": "Mc 10, 46-52",
+    "sha256": "eb4fb43a3d1160e67214325d7c2924651cb38f29413c9be206849aa65f2c2b59",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          204
+        ],
+        "reference": "Mc 10, 46-52",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 10, 46-52",
+        "url": "https://lecturasdeldia.org/2027/05/27/"
+      },
+      "Opus Dei": {
+        "image": null,
+        "reference": "Mc 10, 46-52",
+        "url": "https://opusdei.org/es-es/gospel/2027-05-27/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 27/05/2027\n\n«Habiendo oido pues que era Jesus Nazareno el que venia, comenzó á dar voces, diciendo:»\n\nMc 10, 46-52\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mc 10, 47"
+  },
+  "2027-05-28": {
+    "fecha": "2027-05-28",
+    "hora": "2027-05-28T08:00:00+02:00",
+    "id": "evangelio-2027-05-28",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "porque le temian, viendo que todo el pueblo estaba maravillado de su doctrina.",
+    "reference": "Mc 11, 11-25",
+    "sha256": "b87e2ab9cae21514700964fbad63146cbbacbc83741675cdd8765334402625fd",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          205
+        ],
+        "reference": "Mc 11, 11-25",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 11, 11-25",
+        "url": "https://lecturasdeldia.org/2027/05/28/"
+      },
+      "Opus Dei": {
+        "image": null,
+        "reference": "Mc 11, 11-25",
+        "url": "https://opusdei.org/es-es/gospel/2027-05-28/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 28/05/2027\n\n«porque le temian, viendo que todo el pueblo estaba maravillado de su doctrina.»\n\nMc 11, 11-25\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mc 11, 18"
+  },
+  "2027-05-29": {
+    "fecha": "2027-05-29",
+    "hora": "2027-05-29T08:00:00+02:00",
+    "id": "evangelio-2027-05-29",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "respondedme á ella primero, y despues os diré con qué autoridad hago estas cosas.",
+    "reference": "Mc 11, 27-33",
+    "sha256": "a28a467c5e56b8c271c90a45cdb5e753d76e6c036cef36e156f604ee250180c8",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          206
+        ],
+        "reference": "Mc 11, 27-33",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 11, 27-33",
+        "url": "https://lecturasdeldia.org/2027/05/29/"
+      },
+      "Opus Dei": {
+        "image": null,
+        "reference": "Mc 11, 27-33",
+        "url": "https://opusdei.org/es-es/gospel/2027-05-29/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 29/05/2027\n\n«respondedme á ella primero, y despues os diré con qué autoridad hago estas cosas.»\n\nMc 11, 27-33\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mc 11, 29"
+  },
+  "2027-05-30": {
+    "fecha": "2027-05-30",
+    "hora": "2027-05-30T08:00:00+02:00",
+    "id": "evangelio-2027-05-30",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Id á la ciudad, y encontrareis á un hombre que lleva un cántaro de agua, seguidle:",
+    "reference": "Mc 14, 12-16.22-26",
+    "sha256": "b14ae9bdb3eeb97ea37db9afbc59bc142b7a9486802843e5964f799b3eed3125",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          207
+        ],
+        "reference": "Mc 14, 12-16.22-26",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Mc 14, 12-16.22-26",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/30-05-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 14, 12-16.22-26",
+        "url": "https://lecturasdeldia.org/2027/05/30/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 30/05/2027\n\n«Id á la ciudad, y encontrareis á un hombre que lleva un cántaro de agua, seguidle:»\n\nMc 14, 12-16.22-26\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mc 14, 13"
+  },
+  "2027-05-31": {
+    "fecha": "2027-05-31",
+    "hora": "2027-05-31T08:00:00+02:00",
+    "id": "evangelio-2027-05-31",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "porque se cumplirán sin falta las cosas que se te han dicho de parte del Señor.",
+    "reference": "Lc 1, 39-56",
+    "sha256": "13db0b83c7f6606a457da6fca31fb48fe1463e527ad22d66ff50432dd2e5a150",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          209
+        ],
+        "reference": "Lc 1, 39-56",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Lc 1, 39-56",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/31-05-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Lc 1, 39-56",
+        "url": "https://lecturasdeldia.org/2027/05/31/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 31/05/2027\n\n«porque se cumplirán sin falta las cosas que se te han dicho de parte del Señor.»\n\nLc 1, 39-56\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Lc 1, 45"
+  },
+  "2027-06-01": {
+    "fecha": "2027-06-01",
+    "hora": "2027-06-01T08:00:00+02:00",
+    "id": "evangelio-2027-06-01",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Maestro, nosotros sabemos que eres hombre veraz, y que no atiendes á respetos humanos;",
+    "reference": "Mc 12, 13-17",
+    "sha256": "e76301361004a3c25e761eabe9a99680848e3dd392617b7583770790e402f212",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          210
+        ],
+        "reference": "Mc 12, 13-17",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 12, 13-17",
+        "url": "https://lecturasdeldia.org/2027/06/01/"
+      },
+      "Opus Dei": {
+        "image": null,
+        "reference": "Mc 12, 13-17",
+        "url": "https://opusdei.org/es-es/gospel/2027-06-01/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 01/06/2027\n\n«Maestro, nosotros sabemos que eres hombre veraz, y que no atiendes á respetos humanos;»\n\nMc 12, 13-17\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mc 12, 14"
+  },
+  "2027-06-02": {
+    "fecha": "2027-06-02",
+    "hora": "2027-06-02T08:00:00+02:00",
+    "id": "evangelio-2027-06-02",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Con eso el segundo se casó con la viuda, pero murió tambien sin dejar sucesion.",
+    "reference": "Mc 12, 18-27",
+    "sha256": "ba3ead1beb0ae18eb91eb837bca6f1705cc14254af22d81f15385f947b96c473",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          211
+        ],
+        "reference": "Mc 12, 18-27",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 12, 18-27",
+        "url": "https://lecturasdeldia.org/2027/06/02/"
+      },
+      "Opus Dei": {
+        "image": null,
+        "reference": "Mc 12, 18-27",
+        "url": "https://opusdei.org/es-es/gospel/2027-06-02/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 02/06/2027\n\n«Con eso el segundo se casó con la viuda, pero murió tambien sin dejar sucesion.»\n\nMc 12, 18-27\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mc 12, 21"
+  },
+  "2027-06-03": {
+    "fecha": "2027-06-03",
+    "hora": "2027-06-03T08:00:00+02:00",
+    "id": "evangelio-2027-06-03",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Maestro, has dicho bien, y con toda verdad, que Dios es uno solo, y no hay otro fuera de él.",
+    "reference": "Mc 12, 28b-34",
+    "sha256": "d979f3a8deab9c5755fd236df5a1d89a393cbef251665f7f5bcf6d4866d37609",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          212
+        ],
+        "reference": "Mc 12, 28b-34",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 12, 28b-34",
+        "url": "https://lecturasdeldia.org/2027/06/03/"
+      },
+      "Opus Dei": {
+        "image": null,
+        "reference": "Mc 12, 28b-34",
+        "url": "https://opusdei.org/es-es/gospel/2027-06-03/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 03/06/2027\n\n«Maestro, has dicho bien, y con toda verdad, que Dios es uno solo, y no hay otro fuera de él.»\n\nMc 12, 28b-34\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mc 12, 32"
+  },
+  "2027-06-04": {
+    "fecha": "2027-06-04",
+    "hora": "2027-06-04T08:00:00+02:00",
+    "id": "evangelio-2027-06-04",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Y él sabe que dice la verdad, y la atestigua para que vosotros tambien creáis.",
+    "reference": "Jn 19, 31-37",
+    "sha256": "453bf24259af2f52387baaec08623c29ba497c99f79f01d5cb76377684739416",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          213
+        ],
+        "reference": "Jn 19, 31-37",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 19, 31-37",
+        "url": "https://lecturasdeldia.org/2027/06/04/"
+      },
+      "Opus Dei": {
+        "image": null,
+        "reference": "Jn 19, 31-37",
+        "url": "https://opusdei.org/es-es/gospel/2027-06-04/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 04/06/2027\n\n«Y él sabe que dice la verdad, y la atestigua para que vosotros tambien creáis.»\n\nJn 19, 31-37\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 19, 35"
+  },
+  "2027-06-05": {
+    "fecha": "2027-06-05",
+    "hora": "2027-06-05T08:00:00+02:00",
+    "id": "evangelio-2027-06-05",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "¿No sabiais que yo debo emplearme en las cosas que miran al servicio de mi Padre?",
+    "reference": "Lc 2, 41-51",
+    "sha256": "e9715f5944297dd49cf38db6a2ebe3c9398f203a711f4e71116a8326cb681024",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          214
+        ],
+        "reference": "Lc 2, 41-51",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Opus Dei": {
+        "image": null,
+        "reference": "Lc 2, 41-51",
+        "url": "https://opusdei.org/es-es/gospel/2027-06-05/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 05/06/2027\n\n«¿No sabiais que yo debo emplearme en las cosas que miran al servicio de mi Padre?»\n\nLc 2, 41-51\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Lc 2, 49"
+  },
+  "2027-06-06": {
+    "fecha": "2027-06-06",
+    "hora": "2027-06-06T08:00:00+02:00",
+    "id": "evangelio-2027-06-06",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Al mismo tiempo los Escribas, que habian bajado de Jerusalem, no dudaban decir:",
+    "reference": "Mc 3, 20-35",
+    "sha256": "6875a9ce2b1d97827d7180275106226833eb80f4d44bdf690af6222b4ef1c9f4",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          215
+        ],
+        "reference": "Mc 3, 20-35",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Mc 3, 20-35",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/06-06-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 3, 20-35",
+        "url": "https://lecturasdeldia.org/2027/06/06/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 06/06/2027\n\n«Al mismo tiempo los Escribas, que habian bajado de Jerusalem, no dudaban decir:»\n\nMc 3, 20-35\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mc 3, 22"
+  },
+  "2027-06-07": {
+    "fecha": "2027-06-07",
+    "hora": "2027-06-07T08:00:00+02:00",
+    "id": "evangelio-2027-06-07",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "del mismo modo persiguieron á los profetas que ha habido antes de vosotros.",
+    "reference": "Mt 5, 1-12",
+    "sha256": "343c6fef431068a3f89dcf5d0c08945fd5a735c1be8af997d093cd11210c16e5",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          216
+        ],
+        "reference": "Mt 5, 1-12",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 5, 1-12",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/07-06-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 5, 1-12",
+        "url": "https://lecturasdeldia.org/2027/06/07/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 07/06/2027\n\n«del mismo modo persiguieron á los profetas que ha habido antes de vosotros.»\n\nMt 5, 1-12\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 5, 12"
+  },
+  "2027-06-08": {
+    "fecha": "2027-06-08",
+    "hora": "2027-06-08T08:00:00+02:00",
+    "id": "evangelio-2027-06-08",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "para nada sirve ya, sino para ser arrojada y pisada de las gentes.",
+    "reference": "Mt 5, 13-16",
+    "sha256": "b2266cda23fce285fffed66db0bc0aabbce4aa90829ccaaa5c5d7b7d0fc808b0",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          216
+        ],
+        "reference": "Mt 5, 13-16",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 5, 13-16",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/08-06-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 5, 13-16",
+        "url": "https://lecturasdeldia.org/2027/06/08/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 08/06/2027\n\n«para nada sirve ya, sino para ser arrojada y pisada de las gentes.»\n\nMt 5, 13-16\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 5, 13"
+  },
+  "2027-06-09": {
+    "fecha": "2027-06-09",
+    "hora": "2027-06-09T08:00:00+02:00",
+    "id": "evangelio-2027-06-09",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "No penseis que yo he venido á destruir la doctrina de la Ley, ni de los Profetas:",
+    "reference": "Mt 5, 17-19",
+    "sha256": "ac417d0624a9a25ea9199ed2ec6f24d90ea80b4f8eb67d3acd2decf9587e5fd0",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          217
+        ],
+        "reference": "Mt 5, 17-19",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 5, 17-19",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/09-06-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 5, 17-19",
+        "url": "https://lecturasdeldia.org/2027/06/09/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 09/06/2027\n\n«No penseis que yo he venido á destruir la doctrina de la Ley, ni de los Profetas:»\n\nMt 5, 17-19\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 5, 17"
+  },
+  "2027-06-10": {
+    "fecha": "2027-06-10",
+    "hora": "2027-06-10T08:00:00+02:00",
+    "id": "evangelio-2027-06-10",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "no sea que te ponga en manos del juez, y el juez te entregue en las del alguacil:",
+    "reference": "Mt 5, 20-26",
+    "sha256": "8b11d4b822b19c8cc4419015fb603357f42ed67cb5daf23c697c8d9e25c22ecd",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          218
+        ],
+        "reference": "Mt 5, 20-26",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 5, 20-26",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/10-06-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 5, 20-26",
+        "url": "https://lecturasdeldia.org/2027/06/10/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 10/06/2027\n\n«no sea que te ponga en manos del juez, y el juez te entregue en las del alguacil:»\n\nMt 5, 20-26\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 5, 25"
+  },
+  "2027-06-11": {
+    "fecha": "2027-06-11",
+    "hora": "2027-06-11T08:00:00+02:00",
+    "id": "evangelio-2027-06-11",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Que si tu ojo derecho es para tí una ocasion de pecar, sácale y arrójale fuera de tí;",
+    "reference": "Mt 5, 27-32",
+    "sha256": "9071226aaa23a753140fd5418f1d846e509f60e2a7de8d7f010515a18e8d8c3c",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          218
+        ],
+        "reference": "Mt 5, 27-32",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 5, 27-32",
+        "url": "https://lecturasdeldia.org/2027/06/11/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 11/06/2027\n\n«Que si tu ojo derecho es para tí una ocasion de pecar, sácale y arrójale fuera de tí;»\n\nMt 5, 27-32\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 5, 29"
+  },
+  "2027-06-12": {
+    "fecha": "2027-06-12",
+    "hora": "2027-06-12T08:00:00+02:00",
+    "id": "evangelio-2027-06-12",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Yo os digo mas, que de ningun modo jureis sin justo motivo:",
+    "reference": "Mt 5, 33-37",
+    "sha256": "f96c79bf2217d486b89948004b8d5423cd6e6ab775cc06ee527b3cf23182f477",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          219
+        ],
+        "reference": "Mt 5, 33-37",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 5, 33-37",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/12-06-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 5, 33-37",
+        "url": "https://lecturasdeldia.org/2027/06/12/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 12/06/2027\n\n«Yo os digo mas, que de ningun modo jureis sin justo motivo:»\n\nMt 5, 33-37\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 5, 34"
+  },
+  "2027-06-13": {
+    "fecha": "2027-06-13",
+    "hora": "2027-06-13T08:00:00+02:00",
+    "id": "evangelio-2027-06-13",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "bien es verdad que aparte se lo descifraba todo á sus discípulos.",
+    "reference": "Mc 4, 26-34",
+    "sha256": "ca32e0f72cc3ac0d78974a994e189ea03d35450ba1dd2529d813fb37e4da72de",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          220
+        ],
+        "reference": "Mc 4, 26-34",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Mc 4, 26-34",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/13-06-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 4, 26-34",
+        "url": "https://lecturasdeldia.org/2027/06/13/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 13/06/2027\n\n«bien es verdad que aparte se lo descifraba todo á sus discípulos.»\n\nMc 4, 26-34\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mc 4, 34"
+  },
+  "2027-06-14": {
+    "fecha": "2027-06-14",
+    "hora": "2027-06-14T08:00:00+02:00",
+    "id": "evangelio-2027-06-14",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Y al que quiere armarte pleito para quitarte la túnica, alárgale tambien la capa:",
+    "reference": "Mt 5, 38-42",
+    "sha256": "78881760e2cb5a6cc1fff47b1f919d3117ae50d5f4e66416fd9d6d5b346778e9",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          221
+        ],
+        "reference": "Mt 5, 38-42",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 5, 38-42",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/14-06-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 5, 38-42",
+        "url": "https://lecturasdeldia.org/2027/06/14/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 14/06/2027\n\n«Y al que quiere armarte pleito para quitarte la túnica, alárgale tambien la capa:»\n\nMt 5, 38-42\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 5, 40"
+  },
+  "2027-06-15": {
+    "fecha": "2027-06-15",
+    "hora": "2027-06-15T08:00:00+02:00",
+    "id": "evangelio-2027-06-15",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "haced bien á los que os aborrecen, y orad por los que os persiguen y calumnian:",
+    "reference": "Mt 5, 43-48",
+    "sha256": "200f359f51e3804907a4cb8ee5d0f1ab96459e108b679971db41fca02f43c8e3",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          221
+        ],
+        "reference": "Mt 5, 43-48",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 5, 43-48",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/15-06-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 5, 43-48",
+        "url": "https://lecturasdeldia.org/2027/06/15/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 15/06/2027\n\n«haced bien á los que os aborrecen, y orad por los que os persiguen y calumnian:»\n\nMt 5, 43-48\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 5, 44"
+  },
+  "2027-06-16": {
+    "fecha": "2027-06-16",
+    "hora": "2027-06-16T08:00:00+02:00",
+    "id": "evangelio-2027-06-16",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "de otra manera no recibireis su galardon de vuestro Padre, que está en los cielos.",
+    "reference": "Mt 6, 1-6.16-18",
+    "sha256": "ae1b5845be6748a9ca56bc275e3e312654ebf4d708b4e9be8d23d4ad779d5684",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          222
+        ],
+        "reference": "Mt 6, 1-6.16-18",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 6, 1-6.16-18",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/16-06-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 6, 1-6.16-18",
+        "url": "https://lecturasdeldia.org/2027/06/16/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 16/06/2027\n\n«de otra manera no recibireis su galardon de vuestro Padre, que está en los cielos.»\n\nMt 6, 1-6.16-18\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 6, 1"
+  },
+  "2027-06-17": {
+    "fecha": "2027-06-17",
+    "hora": "2027-06-17T08:00:00+02:00",
+    "id": "evangelio-2027-06-17",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Y perdónanos nuestras deudas, así como nosotros perdonamos á nuestros deudores.",
+    "reference": "Mt 6, 7-15",
+    "sha256": "ce54ab9a7281d86ff071447901ad3e67c5a2cb9078b8290a6bf42b3f237ad82a",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          223
+        ],
+        "reference": "Mt 6, 7-15",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 6, 7-15",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/17-06-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 6, 7-15",
+        "url": "https://lecturasdeldia.org/2027/06/17/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 17/06/2027\n\n«Y perdónanos nuestras deudas, así como nosotros perdonamos á nuestros deudores.»\n\nMt 6, 7-15\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 6, 12"
+  },
+  "2027-06-18": {
+    "fecha": "2027-06-18",
+    "hora": "2027-06-18T08:00:00+02:00",
+    "id": "evangelio-2027-06-18",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Porque donde está tu tesoro, allí está tambien tu corazon.",
+    "reference": "Mt 6, 19-23",
+    "sha256": "96d911b17c042f564ef811d5f653a2b07197d48951b240d835828458ba150ffb",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          223
+        ],
+        "reference": "Mt 6, 19-23",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 6, 19-23",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/18-06-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 6, 19-23",
+        "url": "https://lecturasdeldia.org/2027/06/18/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 18/06/2027\n\n«Porque donde está tu tesoro, allí está tambien tu corazon.»\n\nMt 6, 19-23\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 6, 21"
+  },
+  "2027-06-19": {
+    "fecha": "2027-06-19",
+    "hora": "2027-06-19T08:00:00+02:00",
+    "id": "evangelio-2027-06-19",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Y ¿quién de vosotros á fuerza de discursos puede añadir un codo á su estatura?",
+    "reference": "Mt 6, 24-34",
+    "sha256": "420d8ce97818e2093baf35827cfa54d140f698c268b67a65cc878876c73175aa",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          224
+        ],
+        "reference": "Mt 6, 24-34",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 6, 24-34",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/19-06-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 6, 24-34",
+        "url": "https://lecturasdeldia.org/2027/06/19/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 19/06/2027\n\n«Y ¿quién de vosotros á fuerza de discursos puede añadir un codo á su estatura?»\n\nMt 6, 24-34\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 6, 27"
+  },
+  "2027-06-20": {
+    "fecha": "2027-06-20",
+    "hora": "2027-06-20T08:00:00+02:00",
+    "id": "evangelio-2027-06-20",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Y quedaron sobrecogidos de grande espanto, diciéndose unos á otros:",
+    "reference": "Mc 4, 35-41",
+    "sha256": "ee33d55f300c1e3ad6f58a92945a46aefc81bb9781c348dc7479be21e2973242",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          225
+        ],
+        "reference": "Mc 4, 35-41",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Mc 4, 35-41",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/20-06-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 4, 35-41",
+        "url": "https://lecturasdeldia.org/2027/06/20/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 20/06/2027\n\n«Y quedaron sobrecogidos de grande espanto, diciéndose unos á otros:»\n\nMc 4, 35-41\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mc 4, 40"
+  },
+  "2027-06-21": {
+    "fecha": "2027-06-21",
+    "hora": "2027-06-21T08:00:00+02:00",
+    "id": "evangelio-2027-06-21",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Mas tú ¿con qué cara te pones á mirar la mota en el ojo de tu hermano:",
+    "reference": "Mt 7, 1-5",
+    "sha256": "ecac5242622af7db69bbec8652265ea519bc3704f71940f8016aa56ae679c004",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          226
+        ],
+        "reference": "Mt 7, 1-5",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 7, 1-5",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/21-06-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 7, 1-5",
+        "url": "https://lecturasdeldia.org/2027/06/21/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 21/06/2027\n\n«Mas tú ¿con qué cara te pones á mirar la mota en el ojo de tu hermano:»\n\nMt 7, 1-5\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 7, 3"
+  },
+  "2027-06-22": {
+    "fecha": "2027-06-22",
+    "hora": "2027-06-22T08:00:00+02:00",
+    "id": "evangelio-2027-06-22",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "¡Oh qué angosta es la puerta, y cuán estrecha la senda que conduce á la vida eterna:",
+    "reference": "Mt 7, 6.12-14",
+    "sha256": "4523800554d16c4390e066764c61a79253985871fed446b8108bea6432b2a825",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          226
+        ],
+        "reference": "Mt 7, 6.12-14",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 7, 6.12-14",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/22-06-2027/"
+      },
+      "Opus Dei": {
+        "image": null,
+        "reference": "Mt 7, 6.12-14",
+        "url": "https://opusdei.org/es-es/gospel/2027-06-22/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 22/06/2027\n\n«¡Oh qué angosta es la puerta, y cuán estrecha la senda que conduce á la vida eterna:»\n\nMt 7, 6.12-14\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 7, 14"
+  },
+  "2027-06-23": {
+    "fecha": "2027-06-23",
+    "hora": "2027-06-23T08:00:00+02:00",
+    "id": "evangelio-2027-06-23",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Todo árbol, que no da buen fruto, será cortado, y echado al fuego.",
+    "reference": "Mt 7, 15-20",
+    "sha256": "781db638412e2f57da2f0288e2dc113a3d8e30b5f1006f3f392b9605938b75b6",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 7, 15-20",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/23-06-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 7, 15-20",
+        "url": "https://lecturasdeldia.org/2027/06/23/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 23/06/2027\n\n«Todo árbol, que no da buen fruto, será cortado, y echado al fuego.»\n\nMt 7, 15-20\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 7, 19"
   }
 }
