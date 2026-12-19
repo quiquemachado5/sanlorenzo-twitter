@@ -89,14 +89,20 @@ def official_reference(day):
     return None
 
 def common_passage(found):
-    # A full verse and a half-verse at the boundary can be compatible.
-    # Choose the narrowest explicitly stated reference; keep original references.
     refs={v['reference'] for v in found.values()}
     if len(found)<2: return None
     if len(refs)==1: return next(iter(refs))
     stripped={re.sub(r'(?<=\d)[abcf](?=[\s.,;\-]|$)','',ref) for ref in refs}
     if len(stripped)!=1: return None
-    return max(refs,key=lambda ref:(len(ref),ref))
+    # Compare suffixes by token position, not verse number.
+    def limits(ref):
+        return {i:m[2] for i,m in enumerate(re.finditer(r'(\d+)([abcf]?)',ref)) if m[2]}
+    variants=[limits(ref) for ref in refs]
+    for ref in sorted(refs,key=lambda r:(len(r),r),reverse=True):
+        candidate=limits(ref)
+        if all(all(candidate.get(i)==v for i,v in other.items()) for other in variants):
+            return ref
+    return None
 
 def source_record(name,url,day):
     p=fetch(url)
