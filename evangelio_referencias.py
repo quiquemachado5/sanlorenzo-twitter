@@ -84,7 +84,19 @@ def official_reference(day):
         return 'Lc 1, 67-79','https://www.conferenciaepiscopal.es/evangelio/24-de-diciembre-misa-de-la-manana/'
     if (day.month,day.day)==(1,7) and day.weekday()!=6:
         return 'Mt 4, 12-17.23-25','https://www.conferenciaepiscopal.es/evangelio/7-de-enero/'
+    if day==dt.date(2027,1,26):
+        return 'Mc 3, 31-35','https://www.conferenciaepiscopal.es/evangelio/martes-de-la-iii-semana-del-tiempo-ordinario/'
     return None
+
+def common_passage(found):
+    # A full verse and a half-verse at the boundary can be compatible.
+    # Choose the narrowest explicitly stated reference; keep original references.
+    refs={v['reference'] for v in found.values()}
+    if len(found)<2: return None
+    if len(refs)==1: return next(iter(refs))
+    stripped={re.sub(r'(?<=\d)[abcf](?=[\s.,;\-]|$)','',ref) for ref in refs}
+    if len(stripped)!=1: return None
+    return max(refs,key=lambda ref:(len(ref),ref))
 
 def source_record(name,url,day):
     p=fetch(url)
@@ -134,12 +146,16 @@ def resolve(day):
     if decision:
         ref=decision[0]
         if votes[ref]<2: raise ValueError('No se pudo contrastar la regla CEE: '+str(found))
-    elif not votes or len(votes)!=1 or max(votes.values())<2:
-        # Never settle a discrepancy between local/universal calendars by majority.
-        raise ValueError('Sin consenso: '+str(found))
-    else: ref=next(iter(votes))
-    selected={k:v for k,v in found.items() if v['reference']==ref}
-    return {'date':day.isoformat(),'reference':ref,'sources':selected,'disagreements':{k:v for k,v in found.items() if v['reference']!=ref},'image':selected.get('Sevilla',{}).get('image'),'verified_by':len(selected)}
+    else:
+        ref=common_passage(found)
+        if not ref: raise ValueError('Sin consenso: '+str(found))
+    selected={}
+    for k,v in found.items():
+        if v['reference']==ref:
+            selected[k]=v
+        elif not decision and common_passage({k:v,'canonical':{'reference':ref}})==ref:
+            selected[k]=dict(v,original_reference=v['reference'],reference=ref)
+    return {'date':day.isoformat(),'reference':ref,'sources':selected,'disagreements':{k:v for k,v in found.items() if k not in selected},'image':selected.get('Sevilla',{}).get('image'),'verified_by':len(selected)}
 
 def main():
     start=dt.date.fromisoformat(sys.argv[1]) if len(sys.argv)>1 else dt.datetime.now(ZoneInfo('Europe/Madrid')).date()
