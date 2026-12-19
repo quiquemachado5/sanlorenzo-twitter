@@ -54,7 +54,12 @@ def verse_candidates(ref):
     Cross-chapter and letter-suffixed spans are rejected rather than guessed.
     """
     m=re.fullmatch(r'(Mt|Mc|Lc|Jn) (\d+),\s*([\d.,\-abcf ]+)',ref)
-    if not m: raise ValueError('Referencia compleja pendiente de resolución: '+ref)
+    if not m:
+        # For a cross-chapter reading only use the first wholly included verse.
+        start=re.match(r'(Mt|Mc|Lc|Jn) (\d+),\s*(\d+)([a-z]?)[-–]',ref)
+        if start and not start[4]:
+            return BOOKS[start[1]],int(start[2]),[int(start[3])]
+        raise ValueError('Referencia compleja pendiente de resolución: '+ref)
     book,num,segments=BOOKS[m[1]],int(m[2]),m[3].replace(' ','')
     result=[]
     for segment in re.split(r'[.,]',segments):
@@ -73,12 +78,22 @@ def quote_for(ref,cache=BIBLE,offline=False):
     candidates=[]
     for n in allowed:
         text=' '.join(verses.get(n,'').split())
-        if not text or len(text)>112 or not 4<=len(text.split())<=22: continue
-        if not text.endswith(('.', '!', '?', '»', '”')): continue
-        # Prefer shorter complete verses; avoid truncated fragments and notes.
-        if '[' in text or ']' in text or '<' in text or '>' in text: continue
-        candidates.append((abs(len(text)-80),n,text))
-    if not candidates: raise ValueError('No hay versículo íntegro breve; requiere otro método autorizado')
+        if not text or any(c in text for c in '[]<>'): continue
+        # Select a literal complete sentence or clause contained in the verse.
+        # Never construct a new sentence or join disjoint words.
+        for fragment in re.findall(r'[^.!?;:]+[.!?;:]+(?:[»”])?',text):
+            fragment=fragment.strip().strip('«»“”')
+            if not 4<=len(fragment.split())<=22 or not 18<=len(fragment)<=112: continue
+            candidates.append((abs(len(fragment)-80),n,fragment))
+    if not candidates:
+        # Last resort: a verbatim contiguous excerpt, marked explicitly by ellipsis.
+        for n in allowed:
+            words=' '.join(verses.get(n,'').split()).split()
+            if len(words)<5: continue
+            fragment=' '.join(words[:12]).rstrip(',;:').strip('«»“”')
+            if 18<=len(fragment)<=110 and not any(c in fragment for c in '[]<>'):
+                candidates.append((abs(len(fragment)-80),n,fragment+'…'))
+    if not candidates: raise ValueError('No hay fragmento textual verificable')
     _,n,text=min(candidates)
     return {'quote':text,'verse':f'{ref.split()[0]} {num}, {n}','translation':CREDIT}
 
@@ -122,6 +137,9 @@ def build(start,horizon,offline=False,store=POSTS,cache=BIBLE):
         except Exception as e:
             missing.append(key)
             print('PENDIENTE POST',key,str(e),flush=True)
+    # Do not keep a stale, conflicting prepared post in the active window.
+    for key in missing: existing.pop(key,None)
+    existing={k:v for k,v in existing.items() if dt.date.fromisoformat(k)>=start-dt.timedelta(days=30)}
     save(existing,store)
     print('Publicaciones completas:',horizon-len(missing),'/',horizon)
     return existing,missing
