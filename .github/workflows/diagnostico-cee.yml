@@ -4,27 +4,25 @@ on:
   push:
     paths:
       - '.github/workflows/diagnostico-cee.yml'
+      - 'cee_calendario.py'
 permissions:
   contents: read
 jobs:
   calendario:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
-      - name: Comprobar estructura del calendario oficial
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Extraer y contrastar calendario anual
         run: |
           command -v pdftotext || (sudo apt-get update -qq && sudo apt-get install -y poppler-utils)
-          curl -fL --retry 2 --max-time 90 'https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf' -o calendario.pdf
-          pdfinfo calendario.pdf | grep -E 'Pages:|File size:'
-          pdftotext -layout calendario.pdf calendario.txt
-          python3 - <<'PY'
-          import re
-          from pathlib import Path
-          pages=Path('calendario.txt').read_text(encoding='utf-8').split('\f')
-          for n,page in enumerate(pages,1):
-              if any(x in page for x in ('26 MARTES. SANTOS TIMOTEO','24 JUEVES.','31 DOMINGO. IV DOMINGO','VIERNES SANTO DE LA PASIÓN','SÁBADO SANTO')):
-                  print('PÁGINA',n)
-                  for line in page.splitlines():
-                      if re.search(r'ENERO|DICIEMBRE|MARZO|ABRIL|^\s*\d{1,2}\s+[A-ZÁÉÍÓÚÑ]+\.|^\s*[-–•]\s*(?:Mt|Mc|Lc|Jn)\s+\d|LECC\.:',line):
-                          print(repr(line[:150]))
-          PY
+          python3 cee_calendario.py --year 2026 --output diagnostico-cee.json
+      - name: Conservar diagnóstico sin modificar la reserva
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: calendario-cee
+          path: diagnostico-cee.json
+          retention-days: 7
