@@ -5,6 +5,7 @@ import re
 import sys
 import time
 import urllib.request
+import urllib.parse
 from html.parser import HTMLParser
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -29,6 +30,8 @@ def fetch(url):
         try:
             req = urllib.request.Request(url, headers={'User-Agent':'SanLorenzoCalendar/1.0'})
             with urllib.request.urlopen(req, timeout=15) as r:
+                if urllib.parse.urlparse(r.url).hostname != urllib.parse.urlparse(url).hostname or urllib.parse.urlparse(r.url).path.rstrip('/') != urllib.parse.urlparse(url).path.rstrip('/'):
+                    raise ValueError('Redirección a otra página: '+r.url)
                 p=Page()
                 p.feed(r.read(3000000).decode('utf-8','replace'))
                 return p
@@ -39,7 +42,12 @@ def fetch(url):
 BOOKS={'mateo':'Mt','marcos':'Mc','lucas':'Lc','juan':'Jn'}
 def citation(text):
     m=re.search(r'evangelio\s+según\s+san\s+(Mateo|Marcos|Lucas|Juan)\s*\(?\s*(\d+\s*,\s*\d+[a-z]?(?:\s*[-–.,]\s*\d+[a-z]?)*)(?:\s*\))?',text,re.I)
-    if not m: raise ValueError('No se encontró referencia')
+    if not m:
+        m=re.search(r'evangelio\s+según\s+(?:san\s+)?(Mateo|Marcos|Lucas|Juan)\s*[\n\r ]*(?:\(\s*)?(\d+\s*[,:\u002c]\s*\d+[a-z]?(?:\s*[-–.,]\s*\d+[a-z]?)*)(?:\s*\))?',text,re.I)
+    if not m:
+        ab=re.search(r'\b(Mt|Mc|Lc|Jn)\s+(\d+\s*[, :]\s*\d+[a-z]?(?:\s*[-–.,]\s*\d+[a-z]?)*)',text)
+        if ab: return ab[1]+' '+re.sub(r'\s+','',ab[2]).replace('–','-').replace(':',',').replace(',',', ',1)
+        raise ValueError('No se encontró referencia')
     return BOOKS[m[1].lower()]+' '+re.sub(r'\s+','',m[2]).replace('–','-').replace(',',', ',1)
 
 def urls(day):
@@ -64,7 +72,7 @@ def resolve(day):
     if n<2 or len(votes)>1:
         raise ValueError('Sin consenso: '+str(found))
     selected=next(v for v in found.values() if v['reference']==ref)
-    return {'date':day.isoformat(),'reference':ref,'sources':found,'image':selected['image']}
+    return {'date':day.isoformat(),'reference':ref,'sources':found,'image':selected['image'],'verified_by':n}
 
 def main():
     start=dt.date.fromisoformat(sys.argv[1]) if len(sys.argv)>1 else dt.datetime.now(ZoneInfo('Europe/Madrid')).date()
