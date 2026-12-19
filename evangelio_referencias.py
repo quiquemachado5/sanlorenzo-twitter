@@ -44,17 +44,14 @@ def citation(text):
     m=re.search(r'evangelio\s+según\s+san\s+(Mateo|Marcos|Lucas|Juan)\s*\(?\s*(\d+\s*,\s*\d+[a-z]?(?:\s*[-–.,]\s*\d+[a-z]?)*)(?:\s*\))?',text,re.I)
     if not m:
         m=re.search(r'evangelio\s+según\s+(?:san\s+)?(Mateo|Marcos|Lucas|Juan)\s*[\n\r ]*(?:\(\s*)?(\d+\s*[,:\u002c]\s*\d+[a-z]?(?:\s*[-–.,]\s*\d+[a-z]?)*)(?:\s*\))?',text,re.I)
-    if not m:
-        ab=re.search(r'\b(Mt|Mc|Lc|Jn)\s+(\d+\s*[, :]\s*\d+[a-z]?(?:\s*[-–.,]\s*\d+[a-z]?)*)',text)
-        if ab: return ab[1]+' '+re.sub(r'\s+','',ab[2]).replace('–','-').replace(':',',').replace(',',', ',1)
-        raise ValueError('No se encontró referencia')
+    if not m: raise ValueError('No se encontró referencia')
     return BOOKS[m[1].lower()]+' '+re.sub(r'\s+','',m[2]).replace('–','-').replace(',',', ',1)
 
 def urls(day):
     return {
         'Sevilla': 'https://www.archisevillasiempreadelante.org/palabraviva-'+day.strftime('%d-%m-%y')+'/',
         'Dominicos':'https://www.dominicos.org/predicacion/evangelio-del-dia/'+day.strftime('%d-%m-%Y')+'/',
-        'Vatican News':'https://www.vaticannews.va/es/evangelio-de-hoy/'+day.strftime('%Y/%m/%d')+'.html'
+        'Lecturas del Día':'https://lecturasdeldia.org/'+day.strftime('%Y/%m/%d')+'/'
     }
 
 def resolve(day):
@@ -62,7 +59,15 @@ def resolve(day):
     for name,url in urls(day).items():
         try:
             p=fetch(url)
-            ref=citation(p.meta.get('og:description','')+'\n'+''.join(p.parts))
+            if name=='Lecturas del Día':
+                body=' '.join(''.join(p.parts).split())
+                stamp=re.search(r'(?<!\d)'+str(day.day)+r'/0?'+str(day.month)+r'/'+str(day.year)+r'(?!\d)',body)
+                if not stamp: raise ValueError('Fecha no confirmada')
+                m=re.search(r'\bEvangelio\s+(Mt|Mc|Lc|Jn)\s+(\d+\s*,\s*\d+[a-z]?(?:\s*[-–.,]\s*\d+[a-z]?)*)(?=\s|▼|$)',body)
+                if not m: raise ValueError('Sección Evangelio no encontrada')
+                ref=m[1]+' '+re.sub(r'\s+','',m[2]).replace('–','-').replace(',',', ',1)
+            else:
+                ref=citation(p.meta.get('og:description','')+'\n'+''.join(p.parts))
             found[name]={'reference':ref,'url':url,'image':p.meta.get('og:image') if name=='Sevilla' else None}
         except Exception as e:
             print(name,day,type(e).__name__,str(e),file=sys.stderr)
