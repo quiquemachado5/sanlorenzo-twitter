@@ -2,6 +2,7 @@ name: Preparar publicaciones completas (sin publicar)
 on:
   workflow_dispatch:
   schedule:
+    - cron: '29 4 * * *'
     - cron: '29 5 * * *'
     - cron: '29 6 * * *'
     - cron: '29 7 * * *'
@@ -12,6 +13,7 @@ on:
       - 'preparar_publicaciones.py'
       - 'simular.py'
       - 'test_publicaciones.py'
+      - 'salud.py'
       - 'evangelio_referencias.py'
   workflow_run:
     workflows: ["Reserva de Evangelios (sin publicar)"]
@@ -52,12 +54,16 @@ jobs:
         run: |
           python preparar_publicaciones.py --horizon 7 --offline
           python simular.py --horizon 7 --out simulacion-offline --offline
+      - name: Informe de cobertura y salud
+        if: always() && steps.textos.outcome != 'skipped'
+        run: python salud.py
       - name: Conservar reserva de textos de dominio público
         if: always() && steps.textos.outcome != 'skipped'
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           if test -f reserva/publicaciones.json; then git add reserva/publicaciones.json; fi
+          if test -f reserva/estado.json; then git add reserva/estado.json; fi
           if test -d reserva/biblia; then git add reserva/biblia; fi
           if ! git diff --cached --quiet; then
             git commit -m 'Actualizar reserva de textos y capítulos CC0'
