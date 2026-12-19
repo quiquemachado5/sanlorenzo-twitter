@@ -13,7 +13,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: reserva-evangelios
+  group: reserva-parroquial-escritura
   cancel-in-progress: false
 jobs:
   reserva:
@@ -21,12 +21,15 @@ jobs:
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
       - name: Pruebas de reserva
         run: python3 -m unittest test_reserva -v
       - name: Renovar referencias
         id: refresh
         continue-on-error: true
-        run: python3 reserva_evangelios.py --horizon 365 --batch 14
+        run: python3 reserva_evangelios.py --horizon 365 --batch 28
       - name: Conservar referencias verificadas
         if: always() && steps.refresh.outcome != 'skipped'
         run: |
@@ -36,8 +39,12 @@ jobs:
             git add reserva/evangelios.json
             if ! git diff --cached --quiet; then
               git commit -m 'Actualizar reserva de referencias verificadas'
-              git pull --rebase
-              git push
+              for intento in 1 2 3 4; do
+                git pull --rebase
+                if git push; then exit 0; fi
+                sleep $((intento * 3))
+              done
+              exit 1
             fi
           fi
       - name: Informar si faltan lecturas próximas
