@@ -1,4 +1,4 @@
-"""Reserva persistente de citas verificadas. No publica ni guarda textos de terceros."""
+"""Reserva persistente de referencias y breves citas de Sevilla. Nunca publica."""
 import argparse
 import datetime as dt
 import json
@@ -39,7 +39,13 @@ def refresh(start,horizon,batch,path=STORE):
     # Revisit today's and tomorrow's metadata even when already cached,
     # because the principal source publishes its photos only near the date.
     near=[start+dt.timedelta(days=i) for i in range(min(2,horizon))]
-    work=list(dict.fromkeys(near+missing))[:batch]
+    attempts_path=path.with_name('intentos.json')
+    attempts=load(attempts_path)
+    urgent=[d for d in missing if d<start+dt.timedelta(days=7)]
+    later=sorted((d for d in missing if d not in urgent),key=lambda d:(attempts.get(d.isoformat(),0),d))
+    # Persistent retry counts prevent a permanently missing future date from
+    # starving the rest of the year.
+    work=list(dict.fromkeys(near+urgent+later))[:batch]
     def check(day):
         try:
             row=resolve(day)
@@ -51,15 +57,26 @@ def refresh(start,horizon,batch,path=STORE):
         for day,row,error in pool.map(check,work):
             if error:
                 print('PENDIENTE',day,error,flush=True)
+                key=day.isoformat()
+                attempts[key]=attempts.get(key,0)+1
                 continue
             old=rows.get(day.isoformat(),{})
-            if old.get('reference')==row['reference'] and old.get('image') and not row.get('image'):
-                row['image']=old['image']
+            if old.get('reference')==row['reference']:
+                if old.get('image') and not row.get('image'): row['image']=old['image']
+                cached=old.get('sources',{}).get('Sevilla',{})
+                new=row['sources'].get('Sevilla',{})
+                if cached.get('quote') and not new.get('quote') and cached.get('reference')==row['reference']:
+                    row['sources']['Sevilla']=dict(cached,cached=True)
+                    row['verified_by']=len(row['sources'])
+                    row['sevilla_quote']=cached['quote']
+            attempts.pop(day.isoformat(),None)
             rows[day.isoformat()]=row
             save(rows,path)
     # Preserve valid cache during external outages; never overwrite with failure.
     rows={k:v for k,v in rows.items() if start-dt.timedelta(days=30)<=dt.date.fromisoformat(k)<end}
     save(rows,path)
+    attempts={k:v for k,v in attempts.items() if start<=dt.date.fromisoformat(k)<end}
+    save(attempts,attempts_path)
     missing=[start+dt.timedelta(days=i) for i in range(horizon) if not verified(rows.get((start+dt.timedelta(days=i)).isoformat(),{}),start+dt.timedelta(days=i))]
     print('Cobertura:',horizon-len(missing),'/',horizon)
     print('Fechas pendientes:',', '.join(map(str,missing)))
