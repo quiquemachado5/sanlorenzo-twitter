@@ -1,0 +1,45 @@
+name: Reserva de Evangelios (sin publicar)
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '43 3 * * *'
+    - cron: '43 14 * * *'
+  push:
+    paths:
+      - '.github/workflows/reserva-evangelios.yml'
+      - 'reserva_evangelios.py'
+      - 'evangelio_referencias.py'
+      - 'test_reserva.py'
+permissions:
+  contents: write
+concurrency:
+  group: reserva-evangelios
+  cancel-in-progress: false
+jobs:
+  reserva:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pruebas de reserva
+        run: python3 -m unittest test_reserva -v
+      - name: Renovar referencias
+        id: refresh
+        continue-on-error: true
+        run: python3 reserva_evangelios.py --horizon 365 --batch 14
+      - name: Conservar referencias verificadas
+        if: always() && steps.refresh.outcome != 'skipped'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if test -f reserva/evangelios.json; then
+            git add reserva/evangelios.json
+            if ! git diff --cached --quiet; then
+              git commit -m 'Actualizar reserva de referencias verificadas'
+              git pull --rebase
+              git push
+            fi
+          fi
+      - name: Informar si faltan lecturas próximas
+        if: steps.refresh.outcome == 'failure'
+        run: exit 1
