@@ -23,7 +23,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - run: python3 -m unittest -v
+      - run: python3 -m unittest test_calendario test_reserva -v
       - run: python3 publicar.py --dry-run
         env:
           PUBLISH_ENABLED: 'false'
