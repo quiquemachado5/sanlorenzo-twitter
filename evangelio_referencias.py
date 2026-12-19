@@ -25,12 +25,21 @@ class Page(HTMLParser):
     def handle_data(self, data):
         self.parts.append(data)
 
+def allowed_redirect(url,final):
+    a,b=urllib.parse.urlparse(url),urllib.parse.urlparse(final)
+    if a.hostname!=b.hostname or b.scheme!='https': return False
+    if a.path.rstrip('/')==b.path.rstrip('/'): return True
+    if a.hostname!='www.dominicos.org': return False
+    pattern=r'/predicacion/(?:evangelio-del-dia|homilia)/(\d{1,2})-(\d{1,2})-(\d{4})/?'
+    m,n=re.fullmatch(pattern,a.path),re.fullmatch(pattern,b.path)
+    return bool(m and n and tuple(map(int,m.groups()))==tuple(map(int,n.groups())))
+
 def fetch(url):
     for attempt in range(2):
         try:
             req = urllib.request.Request(url, headers={'User-Agent':'SanLorenzoCalendar/1.0'})
             with urllib.request.urlopen(req, timeout=15) as r:
-                if urllib.parse.urlparse(r.url).hostname != urllib.parse.urlparse(url).hostname or urllib.parse.urlparse(r.url).path.rstrip('/') != urllib.parse.urlparse(url).path.rstrip('/'):
+                if not allowed_redirect(url,r.url):
                     raise ValueError('Redirección a otra página: '+r.url)
                 p=Page()
                 p.feed(r.read(3000000).decode('utf-8','replace'))
