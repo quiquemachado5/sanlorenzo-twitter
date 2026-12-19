@@ -624,6 +624,38 @@
     "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
     "verse": "Mc 1, 20"
   },
+  "2027-01-12": {
+    "fecha": "2027-01-12",
+    "hora": "2027-01-12T08:00:00+01:00",
+    "id": "evangelio-2027-01-12",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "porque su modo de enseñar era como de persona que tiene autoridad, y no como los Escribas.",
+    "reference": "Mc 1, 21b-28",
+    "sha256": "5f200a692c8da53159f753beeb6bc5b76498babb9ce36d5e2db09b09be656f15",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "original_reference": "Mc 1, 21-28",
+        "reference": "Mc 1, 21b-28",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/12-01-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 1, 21b-28",
+        "url": "https://lecturasdeldia.org/2027/01/12/"
+      },
+      "Opus Dei": {
+        "image": null,
+        "original_reference": "Mc 1, 21-28",
+        "reference": "Mc 1, 21b-28",
+        "url": "https://opusdei.org/es-es/gospel/2027-01-12/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 12/01/2027\n\n«porque su modo de enseñar era como de persona que tiene autoridad, y no como los Escribas.»\n\nMc 1, 21b-28\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mc 1, 22"
+  },
   "2027-01-13": {
     "fecha": "2027-01-13",
     "hora": "2027-01-13T08:00:00+01:00",
@@ -949,6 +981,31 @@
     "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
     "verse": "Mc 16, 18"
   },
+  "2027-01-26": {
+    "fecha": "2027-01-26",
+    "hora": "2027-01-26T08:00:00+01:00",
+    "id": "evangelio-2027-01-26",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Y dando una mirada á los que estaban sentados al rededor de él, dijo:",
+    "reference": "Mc 3, 31-35",
+    "sha256": "b5cb748e09f3409a164c3a42546d741de77a342a3c2ec090b5a38969971d87fa",
+    "sources": {
+      "CEE (regla fija)": {
+        "image": null,
+        "reference": "Mc 3, 31-35",
+        "url": "https://www.conferenciaepiscopal.es/evangelio/martes-de-la-iii-semana-del-tiempo-ordinario/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 3, 31-35",
+        "url": "https://lecturasdeldia.org/2027/01/26/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 26/01/2027\n\n«Y dando una mirada á los que estaban sentados al rededor de él, dijo:»\n\nMc 3, 31-35\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mc 3, 34"
+  },
   "2027-01-27": {
     "fecha": "2027-01-27",
     "hora": "2027-01-27T08:00:00+01:00",
@@ -1049,6 +1106,37 @@
     "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
     "verse": "Mc 4, 40"
   },
+  "2027-01-31": {
+    "fecha": "2027-01-31",
+    "hora": "2027-01-31T08:00:00+01:00",
+    "id": "evangelio-2027-01-31",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "porque su modo de enseñar era como de persona que tiene autoridad, y no como los Escribas.",
+    "reference": "Mc 1, 21b-28",
+    "sha256": "d38cbf0e05c3d263d88d6301b3cb89b299d3152d5206f900d32fb6f6142af082",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "original_reference": "Mc 1, 21-28",
+        "reference": "Mc 1, 21b-28",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/31-01-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 1, 21b-28",
+        "url": "https://lecturasdeldia.org/2027/01/31/"
+      },
+      "Opus Dei": {
+        "image": null,
+        "reference": "Mc 1, 21b-28",
+        "url": "https://opusdei.org/es-es/gospel/2027-01-31/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 31/01/2027\n\n«porque su modo de enseñar era como de persona que tiene autoridad, y no como los Escribas.»\n\nMc 1, 21b-28\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mc 1, 22"
+  },
   "2027-02-01": {
     "fecha": "2027-02-01",
     "hora": "2027-02-01T08:00:00+01:00",
@@ -1098,5 +1186,1080 @@
     "texto": "📖 EVANGELIO DEL DÍA | 02/02/2027\n\n«Sea luz brillante que ilumine á los Gentiles, y la gloria de tu pueblo de Israél.»\n\nLc 2, 22-40\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
     "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
     "verse": "Lc 2, 32"
+  },
+  "2027-02-03": {
+    "fecha": "2027-02-03",
+    "hora": "2027-02-03T08:00:00+01:00",
+    "id": "evangelio-2027-02-03",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "¿y qué sabiduría es esta que se le ha dado, y de dónde tantas maravillas como obra?",
+    "reference": "Mc 6, 1-6",
+    "sha256": "b8cd145ca25d90fc8cd311866af33d01c7a2d79d4ff034384c571115bf10259c",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mc 6, 1-6",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/03-02-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 6, 1-6",
+        "url": "https://lecturasdeldia.org/2027/02/03/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 03/02/2027\n\n«¿y qué sabiduría es esta que se le ha dado, y de dónde tantas maravillas como obra?»\n\nMc 6, 1-6\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mc 6, 2"
+  },
+  "2027-02-04": {
+    "fecha": "2027-02-04",
+    "hora": "2027-02-04T08:00:00+01:00",
+    "id": "evangelio-2027-02-04",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "De esta suerte salieron á predicar exhortando á todos á que hiciesen penitencia:",
+    "reference": "Mc 6, 7-13",
+    "sha256": "f9a5e56bc591bb2ab2dea056a44a9d0825cec26e30418b439383e4b5c2e7a193",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mc 6, 7-13",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/04-02-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 6, 7-13",
+        "url": "https://lecturasdeldia.org/2027/02/04/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 04/02/2027\n\n«De esta suerte salieron á predicar exhortando á todos á que hiciesen penitencia:»\n\nMc 6, 7-13\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mc 6, 12"
+  },
+  "2027-02-05": {
+    "fecha": "2027-02-05",
+    "hora": "2027-02-05T08:00:00+01:00",
+    "id": "evangelio-2027-02-05",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Sino que, enviando á un alabardero, mandó traer la cabeza de Juan en una fuente.",
+    "reference": "Mc 6, 14-29",
+    "sha256": "d38ac7c043079fe8fcbf44f6857628a155d2c983c4f0f94a38fe67b0c699688e",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mc 6, 14-29",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/05-02-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 6, 14-29",
+        "url": "https://lecturasdeldia.org/2027/02/05/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 05/02/2027\n\n«Sino que, enviando á un alabardero, mandó traer la cabeza de Juan en una fuente.»\n\nMc 6, 14-29\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mc 6, 27"
+  },
+  "2027-02-06": {
+    "fecha": "2027-02-06",
+    "hora": "2027-02-06T08:00:00+01:00",
+    "id": "evangelio-2027-02-06",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Porque eran tantos los yentes y vinientes, que ni aun tiempo de comer les dejaban.",
+    "reference": "Mc 6, 30-34",
+    "sha256": "5b8aa0446b3ba02defcb5b1cc1ece119809bfb6b2ff9031f9d1fdfbf1a2d6536",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mc 6, 30-34",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/06-02-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 6, 30-34",
+        "url": "https://lecturasdeldia.org/2027/02/06/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 06/02/2027\n\n«Porque eran tantos los yentes y vinientes, que ni aun tiempo de comer les dejaban.»\n\nMc 6, 30-34\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mc 6, 31"
+  },
+  "2027-02-07": {
+    "fecha": "2027-02-07",
+    "hora": "2027-02-07T08:00:00+01:00",
+    "id": "evangelio-2027-02-07",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Hallábase la suegra de Simon en cama con calentura, y habláronle luego de ella.",
+    "reference": "Mc 1, 29-39",
+    "sha256": "792e284ebb93966f4ec92fc87cbaf47f17b4c0a21be03453aa98f3cfed681b8f",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mc 1, 29-39",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/07-02-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 1, 29-39",
+        "url": "https://lecturasdeldia.org/2027/02/07/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 07/02/2027\n\n«Hallábase la suegra de Simon en cama con calentura, y habláronle luego de ella.»\n\nMc 1, 29-39\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mc 1, 30"
+  },
+  "2027-02-08": {
+    "fecha": "2027-02-08",
+    "hora": "2027-02-08T08:00:00+01:00",
+    "id": "evangelio-2027-02-08",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Atravesado pues el lago, arribaron á tierra de Genezareth, y abordaron allí.",
+    "reference": "Mc 6, 53-56",
+    "sha256": "7c4447449a8ff53bc417c5761f505645faf08cb209ee78cbb11656214cab75f6",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mc 6, 53-56",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/08-02-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 6, 53-56",
+        "url": "https://lecturasdeldia.org/2027/02/08/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 08/02/2027\n\n«Atravesado pues el lago, arribaron á tierra de Genezareth, y abordaron allí.»\n\nMc 6, 53-56\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mc 6, 53"
+  },
+  "2027-02-09": {
+    "fecha": "2027-02-09",
+    "hora": "2027-02-09T08:00:00+01:00",
+    "id": "evangelio-2027-02-09",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Aboliendo así la palabra de Dios por una tradicion inventada por vosotros mismos:",
+    "reference": "Mc 7, 1-13",
+    "sha256": "99d99b694b48425ad0df06341b667d5cf3f4c101c827392cfbda28aca2d24b20",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mc 7, 1-13",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/09-02-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 7, 1-13",
+        "url": "https://lecturasdeldia.org/2027/02/09/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 09/02/2027\n\n«Aboliendo así la palabra de Dios por una tradicion inventada por vosotros mismos:»\n\nMc 7, 1-13\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mc 7, 13"
+  },
+  "2027-02-10": {
+    "fecha": "2027-02-10",
+    "hora": "2027-02-10T08:00:00+01:00",
+    "id": "evangelio-2027-02-10",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "de otra manera no recibireis su galardon de vuestro Padre, que está en los cielos.",
+    "reference": "Mt 6, 1-6.16-18",
+    "sha256": "369b0a24e4426b1c4396e298fe3f0e10d2a1a1608f0cc6c699f3bd22a2a5752c",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 6, 1-6.16-18",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/10-02-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 6, 1-6.16-18",
+        "url": "https://lecturasdeldia.org/2027/02/10/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 10/02/2027\n\n«de otra manera no recibireis su galardon de vuestro Padre, que está en los cielos.»\n\nMt 6, 1-6.16-18\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 6, 1"
+  },
+  "2027-02-11": {
+    "fecha": "2027-02-11",
+    "hora": "2027-02-11T08:00:00+01:00",
+    "id": "evangelio-2027-02-11",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "cuando al contrario el que perdiere su vida por amor de mí, la pondrá en salvo:",
+    "reference": "Lc 9, 22-25",
+    "sha256": "552c64c655e50138fc71cbc958914aa0cbac9c261c89fc064c6308b216d5f00d",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Lc 9, 22-25",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/11-02-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Lc 9, 22-25",
+        "url": "https://lecturasdeldia.org/2027/02/11/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 11/02/2027\n\n«cuando al contrario el que perdiere su vida por amor de mí, la pondrá en salvo:»\n\nLc 9, 22-25\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Lc 9, 24"
+  },
+  "2027-02-12": {
+    "fecha": "2027-02-12",
+    "hora": "2027-02-12T08:00:00+01:00",
+    "id": "evangelio-2027-02-12",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Entonces se presentaron á Jesus los discípulos de Juan, y le dijeron:",
+    "reference": "Mt 9, 14-15",
+    "sha256": "85712fad5ffbb7454cceab2f9467908fff9c9ef8909ab3c04fd0088169b38cae",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 9, 14-15",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/12-02-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 9, 14-15",
+        "url": "https://lecturasdeldia.org/2027/02/12/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 12/02/2027\n\n«Entonces se presentaron á Jesus los discípulos de Juan, y le dijeron:»\n\nMt 9, 14-15\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 9, 14"
+  },
+  "2027-02-13": {
+    "fecha": "2027-02-13",
+    "hora": "2027-02-13T08:00:00+01:00",
+    "id": "evangelio-2027-02-13",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "No son los justos, sino los pecadores á los que he venido yo á llamar á penitencia.",
+    "reference": "Lc 5, 27-32",
+    "sha256": "c19d054bb87f32262b2c7776dc126457a8b790cef16f4155c02770aa0b89c93f",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Lc 5, 27-32",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/13-02-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Lc 5, 27-32",
+        "url": "https://lecturasdeldia.org/2027/02/13/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 13/02/2027\n\n«No son los justos, sino los pecadores á los que he venido yo á llamar á penitencia.»\n\nLc 5, 27-32\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Lc 5, 32"
+  },
+  "2027-02-14": {
+    "fecha": "2027-02-14",
+    "hora": "2027-02-14T08:00:00+01:00",
+    "id": "evangelio-2027-02-14",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Se ha cumplido ya el tiempo, y el reino de Dios está cerca:",
+    "reference": "Mc 1, 12-15",
+    "sha256": "36875c623bf3a6731828a95c9c7f61c40b6fd3a87da12c156a6c9d69be3e8028",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mc 1, 12-15",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/14-02-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 1, 12-15",
+        "url": "https://lecturasdeldia.org/2027/02/14/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 14/02/2027\n\n«Se ha cumplido ya el tiempo, y el reino de Dios está cerca:»\n\nMc 1, 12-15\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mc 1, 15"
+  },
+  "2027-02-15": {
+    "fecha": "2027-02-15",
+    "hora": "2027-02-15T08:00:00+01:00",
+    "id": "evangelio-2027-02-15",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Y en consecuencia irán estos al eterno suplicio, y los justos á la vida eterna.",
+    "reference": "Mt 25, 31-46",
+    "sha256": "addc037a21c0e5759d652a694497ee240e8eb15af945f49b5d5699c7813d5dc8",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 25, 31-46",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/15-02-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 25, 31-46",
+        "url": "https://lecturasdeldia.org/2027/02/15/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 15/02/2027\n\n«Y en consecuencia irán estos al eterno suplicio, y los justos á la vida eterna.»\n\nMt 25, 31-46\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 25, 46"
+  },
+  "2027-02-16": {
+    "fecha": "2027-02-16",
+    "hora": "2027-02-16T08:00:00+01:00",
+    "id": "evangelio-2027-02-16",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Y perdónanos nuestras deudas, así como nosotros perdonamos á nuestros deudores.",
+    "reference": "Mt 6, 7-15",
+    "sha256": "342e9f8e2688d2f5cea0ddccd53d37b750c4d61e815934b10c46d74c922df947",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 6, 7-15",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/16-02-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 6, 7-15",
+        "url": "https://lecturasdeldia.org/2027/02/16/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 16/02/2027\n\n«Y perdónanos nuestras deudas, así como nosotros perdonamos á nuestros deudores.»\n\nMt 6, 7-15\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 6, 12"
+  },
+  "2027-02-17": {
+    "fecha": "2027-02-17",
+    "hora": "2027-02-17T08:00:00+01:00",
+    "id": "evangelio-2027-02-17",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "ellos piden un prodigio, y no se les dará otro prodigio que el del Profeta Jonás.",
+    "reference": "Lc 11, 29-32",
+    "sha256": "e416f4eaf7c199686b08d76255fe9ea46c11e295792fe54e497c81116736d90b",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Lc 11, 29-32",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/17-02-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Lc 11, 29-32",
+        "url": "https://lecturasdeldia.org/2027/02/17/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 17/02/2027\n\n«ellos piden un prodigio, y no se les dará otro prodigio que el del Profeta Jonás.»\n\nLc 11, 29-32\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Lc 11, 29"
+  },
+  "2027-02-18": {
+    "fecha": "2027-02-18",
+    "hora": "2027-02-18T08:00:00+01:00",
+    "id": "evangelio-2027-02-18",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "¿cuánto mas vuestro Padre celestial dará cosas buenas á los que se las pidan?",
+    "reference": "Mt 7, 7-12",
+    "sha256": "87791a41a44c811a9f14e1b155fc9461cdf6c656c4f43fac89f278d3a6a1afcb",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 7, 7-12",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/18-02-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 7, 7-12",
+        "url": "https://lecturasdeldia.org/2027/02/18/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 18/02/2027\n\n«¿cuánto mas vuestro Padre celestial dará cosas buenas á los que se las pidan?»\n\nMt 7, 7-12\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 7, 11"
+  },
+  "2027-02-19": {
+    "fecha": "2027-02-19",
+    "hora": "2027-02-19T08:00:00+01:00",
+    "id": "evangelio-2027-02-19",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "no sea que te ponga en manos del juez, y el juez te entregue en las del alguacil:",
+    "reference": "Mt 5, 20-26",
+    "sha256": "d8ffdbe80d2dbeb81756bddaaea01d3145c7b7dfd28627b49a85263dc5c4d0ec",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 5, 20-26",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/19-02-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 5, 20-26",
+        "url": "https://lecturasdeldia.org/2027/02/19/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 19/02/2027\n\n«no sea que te ponga en manos del juez, y el juez te entregue en las del alguacil:»\n\nMt 5, 20-26\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 5, 25"
+  },
+  "2027-02-20": {
+    "fecha": "2027-02-20",
+    "hora": "2027-02-20T08:00:00+01:00",
+    "id": "evangelio-2027-02-20",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "haced bien á los que os aborrecen, y orad por los que os persiguen y calumnian:",
+    "reference": "Mt 5, 43-48",
+    "sha256": "bafc4d54de0f65de69707ecafce0fe366c3a79462350fa2a6d56b86ea07873a2",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 5, 43-48",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/20-02-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 5, 43-48",
+        "url": "https://lecturasdeldia.org/2027/02/20/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 20/02/2027\n\n«haced bien á los que os aborrecen, y orad por los que os persiguen y calumnian:»\n\nMt 5, 43-48\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 5, 44"
+  },
+  "2027-02-21": {
+    "fecha": "2027-02-21",
+    "hora": "2027-02-21T08:00:00+01:00",
+    "id": "evangelio-2027-02-21",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Y mirando luego á todas partes, no vieron consigo á nadie mas que á solo Jesus.",
+    "reference": "Mc 9, 2-10",
+    "sha256": "c2e247164eb0bf0d083014c88ed4f52119d881ad7a705707c0e6626c58386b5c",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mc 9, 2-10",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/21-02-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 9, 2-10",
+        "url": "https://lecturasdeldia.org/2027/02/21/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 21/02/2027\n\n«Y mirando luego á todas partes, no vieron consigo á nadie mas que á solo Jesus.»\n\nMc 9, 2-10\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mc 9, 7"
+  },
+  "2027-02-22": {
+    "fecha": "2027-02-22",
+    "hora": "2027-02-22T08:00:00+01:00",
+    "id": "evangelio-2027-02-22",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "y todo lo que desatares sobre la tierra, será tambien desatado en los cielos.",
+    "reference": "Mt 16, 13-19",
+    "sha256": "48e7e740c397320bf7cc8bb353eed1a210775ac38fb26fed96e35a996cee6895",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 16, 13-19",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/22-02-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 16, 13-19",
+        "url": "https://lecturasdeldia.org/2027/02/22/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 22/02/2027\n\n«y todo lo que desatares sobre la tierra, será tambien desatado en los cielos.»\n\nMt 16, 13-19\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 16, 19"
+  },
+  "2027-02-23": {
+    "fecha": "2027-02-23",
+    "hora": "2027-02-23T08:00:00+01:00",
+    "id": "evangelio-2027-02-23",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Tampoco habeis de aficionaros á llamar á nadie sobre la tierra padre vuestro;",
+    "reference": "Mt 23, 1-12",
+    "sha256": "7ac13487447cb434b5850281cdfd71a91f78ec97c0eb3b111a2019e88adb3c3e",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 23, 1-12",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/23-02-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 23, 1-12",
+        "url": "https://lecturasdeldia.org/2027/02/23/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 23/02/2027\n\n«Tampoco habeis de aficionaros á llamar á nadie sobre la tierra padre vuestro;»\n\nMt 23, 1-12\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 23, 9"
+  },
+  "2027-02-24": {
+    "fecha": "2027-02-24",
+    "hora": "2027-02-24T08:00:00+01:00",
+    "id": "evangelio-2027-02-24",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Entendiendo esto los otros diez Apóstoles, se indignaron contra los dos hermanos.",
+    "reference": "Mt 20, 17-28",
+    "sha256": "671a9c505ce33c993338979dd6094690a0fe39bb2ff3bea0007fbdae74db6a1c",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 20, 17-28",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/24-02-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 20, 17-28",
+        "url": "https://lecturasdeldia.org/2027/02/24/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 24/02/2027\n\n«Entendiendo esto los otros diez Apóstoles, se indignaron contra los dos hermanos.»\n\nMt 20, 17-28\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 20, 24"
+  },
+  "2027-02-25": {
+    "fecha": "2027-02-25",
+    "hora": "2027-02-25T08:00:00+01:00",
+    "id": "evangelio-2027-02-25",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Fuera de que, entre nosotros y vosotros está de por medio un abismo insondable:",
+    "reference": "Lc 16, 19-31",
+    "sha256": "263eca52e8616fb0a8792fdc4331c5b6d1bcb2157336652e1837c10b1a2f77c3",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Lc 16, 19-31",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/25-02-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Lc 16, 19-31",
+        "url": "https://lecturasdeldia.org/2027/02/25/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 25/02/2027\n\n«Fuera de que, entre nosotros y vosotros está de por medio un abismo insondable:»\n\nLc 16, 19-31\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Lc 16, 26"
+  },
+  "2027-02-27": {
+    "fecha": "2027-02-27",
+    "hora": "2027-02-27T08:00:00+01:00",
+    "id": "evangelio-2027-02-27",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "y á la vuelta, estando ya cerca de su casa, oyó el concierto de música y el baile:",
+    "reference": "Lc 15, 1-3.11-32",
+    "sha256": "5d729a7b05e5d0c359f4b87cc80902601e184d97c10f8aceef96ade8d61aee96",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Lc 15, 1-3.11-32",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/27-02-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Lc 15, 1-3.11-32",
+        "url": "https://lecturasdeldia.org/2027/02/27/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 27/02/2027\n\n«y á la vuelta, estando ya cerca de su casa, oyó el concierto de música y el baile:»\n\nLc 15, 1-3.11-32\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Lc 15, 25"
+  },
+  "2027-02-28": {
+    "fecha": "2027-02-28",
+    "hora": "2027-02-28T08:00:00+01:00",
+    "id": "evangelio-2027-02-28",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Quitad eso de aquí, y no querais hacer de la casa de mi Padre una casa de tráfico.",
+    "reference": "Jn 2, 13-25",
+    "sha256": "e15b0712eae1b31e0119384e9dda5203271445c088a520d62bd968a932b389cc",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 2, 13-25",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/28-02-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 2, 13-25",
+        "url": "https://lecturasdeldia.org/2027/02/28/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 28/02/2027\n\n«Quitad eso de aquí, y no querais hacer de la casa de mi Padre una casa de tráfico.»\n\nJn 2, 13-25\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 2, 16"
+  },
+  "2027-03-01": {
+    "fecha": "2027-03-01",
+    "hora": "2027-03-01T08:00:00+01:00",
+    "id": "evangelio-2027-03-01",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Pero Jesus, pasando por medio de ellos, iba su camino ó se iba retirando.",
+    "reference": "Lc 4, 24-30",
+    "sha256": "37906a81c9339e75c4fbce25c86d5ec2b33f1587e0226578b867470b526da75e",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Lc 4, 24-30",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/01-03-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Lc 4, 24-30",
+        "url": "https://lecturasdeldia.org/2027/03/01/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 01/03/2027\n\n«Pero Jesus, pasando por medio de ellos, iba su camino ó se iba retirando.»\n\nLc 4, 24-30\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Lc 4, 30"
+  },
+  "2027-03-02": {
+    "fecha": "2027-03-02",
+    "hora": "2027-03-02T08:00:00+01:00",
+    "id": "evangelio-2027-03-02",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Al ver los otros criados sus compañeros lo que pasaba, se contristaron por extremo:",
+    "reference": "Mt 18, 21-35",
+    "sha256": "ba282840743dffec83d09323cc26853e22c1df71f69a594291cf8cabe3073555",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 18, 21-35",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/02-03-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 18, 21-35",
+        "url": "https://lecturasdeldia.org/2027/03/02/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 02/03/2027\n\n«Al ver los otros criados sus compañeros lo que pasaba, se contristaron por extremo:»\n\nMt 18, 21-35\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 18, 31"
+  },
+  "2027-03-03": {
+    "fecha": "2027-03-03",
+    "hora": "2027-03-03T08:00:00+01:00",
+    "id": "evangelio-2027-03-03",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "No penseis que yo he venido á destruir la doctrina de la Ley, ni de los Profetas:",
+    "reference": "Mt 5, 17-19",
+    "sha256": "44a9b69f3c43f5eafe41259ea0e2de6093c142e3a144eeb92c6d01382db35a9e",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 5, 17-19",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/03-03-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 5, 17-19",
+        "url": "https://lecturasdeldia.org/2027/03/03/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 03/03/2027\n\n«No penseis que yo he venido á destruir la doctrina de la Ley, ni de los Profetas:»\n\nMt 5, 17-19\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 5, 17"
+  },
+  "2027-03-04": {
+    "fecha": "2027-03-04",
+    "hora": "2027-03-04T08:00:00+01:00",
+    "id": "evangelio-2027-03-04",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Y otros por tentarle, le pedian que les hiciese ver algun prodigio en el cielo.",
+    "reference": "Lc 11, 14-23",
+    "sha256": "fa71246e1028227e1d8258d6bc38c10e951257bc0971c5de072389786745ae35",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Lc 11, 14-23",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/04-03-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Lc 11, 14-23",
+        "url": "https://lecturasdeldia.org/2027/03/04/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 04/03/2027\n\n«Y otros por tentarle, le pedian que les hiciese ver algun prodigio en el cielo.»\n\nLc 11, 14-23\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Lc 11, 16"
+  },
+  "2027-03-05": {
+    "fecha": "2027-03-05",
+    "hora": "2027-03-05T08:00:00+01:00",
+    "id": "evangelio-2027-03-05",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Maestro, has dicho bien, y con toda verdad, que Dios es uno solo, y no hay otro fuera de él.",
+    "reference": "Mc 12, 28b-34",
+    "sha256": "0ecfec91f76f2896b14f589d0fbf8bd6fe8cd77d36331bca1c99de3d48cf572b",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mc 12, 28b-34",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/05-03-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 12, 28b-34",
+        "url": "https://lecturasdeldia.org/2027/03/05/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 05/03/2027\n\n«Maestro, has dicho bien, y con toda verdad, que Dios es uno solo, y no hay otro fuera de él.»\n\nMc 12, 28b-34\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mc 12, 32"
+  },
+  "2027-03-06": {
+    "fecha": "2027-03-06",
+    "hora": "2027-03-06T08:00:00+01:00",
+    "id": "evangelio-2027-03-06",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "El publicano, al contrario, puesto allá lejos, ni aun los ojos osaba levantar al cielo:",
+    "reference": "Lc 18, 9-14",
+    "sha256": "df67731eb84e1bc05ac1589bbfcb71d812e628ebdb3387dc5e1744a16305b853",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Lc 18, 9-14",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/06-03-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Lc 18, 9-14",
+        "url": "https://lecturasdeldia.org/2027/03/06/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 06/03/2027\n\n«El publicano, al contrario, puesto allá lejos, ni aun los ojos osaba levantar al cielo:»\n\nLc 18, 9-14\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Lc 18, 13"
+  },
+  "2027-03-07": {
+    "fecha": "2027-03-07",
+    "hora": "2027-03-07T08:00:00+01:00",
+    "id": "evangelio-2027-03-07",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "á fin de que todos los que creen en él, no perezcan, sino que vivan vida eterna.",
+    "reference": "Jn 3, 14-21",
+    "sha256": "3b45f85e00fe7a870c8c1bdcd7e61407b14ad9314a22b30a6102a92965102bc3",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 3, 14-21",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/07-03-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 3, 14-21",
+        "url": "https://lecturasdeldia.org/2027/03/07/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 07/03/2027\n\n«á fin de que todos los que creen en él, no perezcan, sino que vivan vida eterna.»\n\nJn 3, 14-21\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 3, 16"
+  },
+  "2027-03-08": {
+    "fecha": "2027-03-08",
+    "hora": "2027-03-08T08:00:00+01:00",
+    "id": "evangelio-2027-03-08",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Y fué Jesus nuevamente á Caná de Galiléa, donde habia convertido el agua en vino.",
+    "reference": "Jn 4, 43-54",
+    "sha256": "7c30693e2e69e4f31c665f9fd7ad12c5f92ccffff848a7288c92028f0b0a7afd",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 4, 43-54",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/08-03-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 4, 43-54",
+        "url": "https://lecturasdeldia.org/2027/03/08/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 08/03/2027\n\n«Y fué Jesus nuevamente á Caná de Galiléa, donde habia convertido el agua en vino.»\n\nJn 4, 43-54\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 4, 46"
+  },
+  "2027-03-09": {
+    "fecha": "2027-03-09",
+    "hora": "2027-03-09T08:00:00+01:00",
+    "id": "evangelio-2027-03-09",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Allí estaba un hombre, que treinta y ocho años hacia que se hallaba enfermo.",
+    "reference": "Jn 5, 1-16",
+    "sha256": "3d305e8b750361e2fe9bef6085a3cd79f316c45007d991c794cc49afa2fd850e",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 5, 1-16",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/09-03-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 5, 1-16",
+        "url": "https://lecturasdeldia.org/2027/03/09/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 09/03/2027\n\n«Allí estaba un hombre, que treinta y ocho años hacia que se hallaba enfermo.»\n\nJn 5, 1-16\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 5, 5"
+  },
+  "2027-03-10": {
+    "fecha": "2027-03-10",
+    "hora": "2027-03-10T08:00:00+01:00",
+    "id": "evangelio-2027-03-10",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Mi Padre hoy como siempre está obrando incesantemente, y yo ni mas ni menos.",
+    "reference": "Jn 5, 17-30",
+    "sha256": "88649e59df22b9c1778bb2cf44e55985dfe8be1e47eccbe6bedebf522d39b152",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 5, 17-30",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/10-03-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 5, 17-30",
+        "url": "https://lecturasdeldia.org/2027/03/10/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 10/03/2027\n\n«Mi Padre hoy como siempre está obrando incesantemente, y yo ni mas ni menos.»\n\nJn 5, 17-30\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 5, 17"
+  },
+  "2027-03-11": {
+    "fecha": "2027-03-11",
+    "hora": "2027-03-11T08:00:00+01:00",
+    "id": "evangelio-2027-03-11",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "y sé que es testimonio idóneo el que da de mí, y que vosotros no podeis desecharle.",
+    "reference": "Jn 5, 31-47",
+    "sha256": "2c9f296b09b2f3c6589f474b5637e132cdeb15263ddd75438e3791499190586b",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 5, 31-47",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/11-03-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 5, 31-47",
+        "url": "https://lecturasdeldia.org/2027/03/11/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 11/03/2027\n\n«y sé que es testimonio idóneo el que da de mí, y que vosotros no podeis desecharle.»\n\nJn 5, 31-47\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 5, 32"
+  },
+  "2027-03-12": {
+    "fecha": "2027-03-12",
+    "hora": "2027-03-12T08:00:00+01:00",
+    "id": "evangelio-2027-03-12",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Entre tanto, prosiguiendo Jesus en instruirlos, decia en alta voz en el templo:",
+    "reference": "Jn 7, 1-2.10.25-30",
+    "sha256": "4be122c5cdadc54803fbce573fbba8eba59c0a903f148dc674e66fab3fd14eb5",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 7, 1-2.10.25-30",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/12-03-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 7, 1-2.10.25-30",
+        "url": "https://lecturasdeldia.org/2027/03/12/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 12/03/2027\n\n«Entre tanto, prosiguiendo Jesus en instruirlos, decia en alta voz en el templo:»\n\nJn 7, 1-2.10.25-30\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 7, 28"
+  },
+  "2027-03-13": {
+    "fecha": "2027-03-13",
+    "hora": "2027-03-13T08:00:00+01:00",
+    "id": "evangelio-2027-03-13",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Examina bien las Escrituras, y verás como no hay Profeta originario de Galiléa.",
+    "reference": "Jn 7, 40-53",
+    "sha256": "9801d500f2d3af69666ef4fc65594314c6c34a2c6e90d543a761b338127a2eaa",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 7, 40-53",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/13-03-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 7, 40-53",
+        "url": "https://lecturasdeldia.org/2027/03/13/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 13/03/2027\n\n«Examina bien las Escrituras, y verás como no hay Profeta originario de Galiléa.»\n\nJn 7, 40-53\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 7, 52"
+  },
+  "2027-03-14": {
+    "fecha": "2027-03-14",
+    "hora": "2027-03-14T08:00:00+01:00",
+    "id": "evangelio-2027-03-14",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Se llegaron á Phelipe, natural de Bethsaida en Galiléa, y le hicieron esta súplica:",
+    "reference": "Jn 12, 20-33",
+    "sha256": "aa9ab7da09df52481cdc4814e864dff91732662fff8a6a22e8fcf10d9cca5101",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 12, 20-33",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/14-03-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 12, 20-33",
+        "url": "https://lecturasdeldia.org/2027/03/14/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 14/03/2027\n\n«Se llegaron á Phelipe, natural de Bethsaida en Galiléa, y le hicieron esta súplica:»\n\nJn 12, 20-33\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 12, 21"
+  },
+  "2027-03-16": {
+    "fecha": "2027-03-16",
+    "hora": "2027-03-16T08:00:00+01:00",
+    "id": "evangelio-2027-03-16",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Yo me voy, y vosotros me buscareis, y vendreis á morir en vuestro pecado.",
+    "reference": "Jn 8, 21-30",
+    "sha256": "6607b353d955df50d6b2c13aad7d6ffabf0bf997b0a8b0e7221962052dd797bb",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 8, 21-30",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/16-03-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 8, 21-30",
+        "url": "https://lecturasdeldia.org/2027/03/16/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 16/03/2027\n\n«Yo me voy, y vosotros me buscareis, y vendreis á morir en vuestro pecado.»\n\nJn 8, 21-30\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 8, 21"
+  },
+  "2027-03-17": {
+    "fecha": "2027-03-17",
+    "hora": "2027-03-17T08:00:00+01:00",
+    "id": "evangelio-2027-03-17",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Nosotros somos descendientes de Abraham, y jamás hemos sido esclavos de nadie:",
+    "reference": "Jn 8, 31-42",
+    "sha256": "efa587113ae432185fa375aa92fc063cb1c544a4dbfe640508ff6ad6d11a4673",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 8, 31-42",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/17-03-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 8, 31-42",
+        "url": "https://lecturasdeldia.org/2027/03/17/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 17/03/2027\n\n«Nosotros somos descendientes de Abraham, y jamás hemos sido esclavos de nadie:»\n\nJn 8, 31-42\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 8, 33"
+  },
+  "2027-03-18": {
+    "fecha": "2027-03-18",
+    "hora": "2027-03-18T08:00:00+01:00",
+    "id": "evangelio-2027-03-18",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "En verdad, en verdad os digo, que antes que Abraham fuera criado, yo existo.",
+    "reference": "Jn 8, 51-59",
+    "sha256": "411d3ea4cd3ae85476b81b13f6cec305e466d5d26785239dc1f65c0060ead663",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 8, 51-59",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/18-03-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 8, 51-59",
+        "url": "https://lecturasdeldia.org/2027/03/18/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 18/03/2027\n\n«En verdad, en verdad os digo, que antes que Abraham fuera criado, yo existo.»\n\nJn 8, 51-59\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 8, 58"
+  },
+  "2027-03-20": {
+    "fecha": "2027-03-20",
+    "hora": "2027-03-20T08:00:00+01:00",
+    "id": "evangelio-2027-03-20",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "En esto uno de ellos llamado Caiphás, que era el Sumo Pontífice de aquel año, les dijo:",
+    "reference": "Jn 11, 45-57",
+    "sha256": "93d6798a0359d8bbd47179d1f79e8aaf03ec61cdddd4b9bfc32530c666db8bf3",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 11, 45-57",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/20-03-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 11, 45-57",
+        "url": "https://lecturasdeldia.org/2027/03/20/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 20/03/2027\n\n«En esto uno de ellos llamado Caiphás, que era el Sumo Pontífice de aquel año, les dijo:»\n\nJn 11, 45-57\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 11, 49"
   }
 }
