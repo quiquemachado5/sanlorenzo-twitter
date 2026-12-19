@@ -151,6 +151,19 @@ def source_record(name,url,day):
         if quote: record['quote']=quote
     return record
 
+def annual_cee(day):
+    path=Path(__file__).parent/'reserva'/'calendario-cee.json'
+    if not path.exists():return None
+    data=json.loads(path.read_text(encoding='utf-8'))
+    for year in data.values():
+        if not year.get('validated') or year.get('checked',0)<25 or year.get('agree',0)/year['checked']<.95:continue
+        row=year.get('rows',{}).get(day.isoformat(),{})
+        candidates=row.get('candidates',[])
+        if row.get('date')!=day.isoformat() or len(candidates)!=1:continue
+        return {'reference':candidates[0],'url':row['url'],'image':None,
+                'calendar_sha256':year['sha256'],'pages':row.get('pages',[])}
+    return None
+
 def resolve(day):
     found={}
     today=dt.datetime.now(ZoneInfo('Europe/Madrid')).date()
@@ -164,6 +177,8 @@ def resolve(day):
                 try: found[name]=job.result()
                 except Exception as e: print(name,day,type(e).__name__,str(e),file=sys.stderr)
     collect([(k,v) for k,v in candidates.items() if k in ('Sevilla','Dominicos','Lecturas del Día')])
+    annual=annual_cee(day)
+    if annual: found['CEE (calendario anual)']=annual
     decision=official_reference(day)
     if decision:
         ref,url=decision
@@ -175,6 +190,17 @@ def resolve(day):
     if decision:
         ref=decision[0]
         if votes[ref]<2: raise ValueError('No se pudo contrastar la regla CEE: '+str(found))
+    elif annual:
+        # The Spanish national lectionary resolves differences between generic
+        # sources, but not a genuine discrepancy with a local Sevilla reading.
+        ref=annual['reference']
+        local=found.get('Sevilla')
+        if local and not common_passage({'cee':annual,'local':local}):
+            raise ValueError('Discrepancia entre calendario nacional y Sevilla')
+        matching={k:v for k,v in found.items() if k!='CEE (calendario anual)' and common_passage({'cee':annual,k:v})}
+        if not matching: raise ValueError('No se pudo contrastar la referencia anual CEE')
+        ref=common_passage(dict(matching,cee=annual))
+        if not ref:raise ValueError('Límites de lectura incompatibles')
     else:
         ref=common_passage(found)
         if not ref: raise ValueError('Sin consenso: '+str(found))
@@ -184,6 +210,10 @@ def resolve(day):
             selected[k]=v
         elif not decision and common_passage({k:v,'canonical':{'reference':ref}})==ref:
             selected[k]=dict(v,original_reference=v['reference'],reference=ref)
+    # A fixed CEE rule and the annual PDF are one institution, not independent votes.
+    if 'CEE (regla fija)' in selected and 'CEE (calendario anual)' in selected:
+        selected.pop('CEE (calendario anual)')
+    if len(selected)<2: raise ValueError('No hay dos fuentes independientes')
     return {'date':day.isoformat(),'reference':ref,'sources':selected,'disagreements':{k:v for k,v in found.items() if k not in selected},'image':selected.get('Sevilla',{}).get('image'),'sevilla_quote':selected.get('Sevilla',{}).get('quote'),'verified_by':len(selected)}
 
 def main():
