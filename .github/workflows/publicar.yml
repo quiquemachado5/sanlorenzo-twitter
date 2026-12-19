@@ -1,0 +1,29 @@
+name: Calendario parroquial (simulación)
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/publicar.yml'
+      - 'calendario.py'
+      - 'test_calendario.py'
+      - 'celebraciones.json'
+      - 'excepciones.json'
+  schedule:
+    - cron: '17 4 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: calendario-parroquial
+  cancel-in-progress: false
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest -v
+      - run: python3 publicar.py --dry-run
+        env:
+          PUBLISH_ENABLED: 'false'
