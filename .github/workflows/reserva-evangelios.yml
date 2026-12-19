@@ -1,6 +1,9 @@
 name: Reserva de Evangelios (sin publicar)
 on:
   workflow_dispatch:
+  workflow_run:
+    workflows: ['Actualizar calendario anual CEE']
+    types: [completed]
   schedule:
     - cron: '43 3 * * *'
     - cron: '43 14 * * *'
@@ -17,6 +20,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   reserva:
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.head_branch == github.event.repository.default_branch && github.event.workflow_run.conclusion == 'success')
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
