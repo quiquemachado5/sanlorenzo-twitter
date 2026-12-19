@@ -5,9 +5,9 @@
     "id": "evangelio-2026-12-19",
     "image_candidate": "https://www.archisevillasiempreadelante.org/wp-content/uploads/2026/12/abado-de-la-iii-semana-de-adviento.jpg",
     "image_fallback": "original-card",
-    "quote": "No temas, Zacharías, pues tu oracion ha sido bien despachada, tú verás al Mesías:",
+    "quote": "¿Cómo estaré seguro de eso? Porque yo soy viejo, y mi mujer es de edad avanzada",
     "reference": "Lc 1, 5-25",
-    "sha256": "faa278e8a4cb7d45ac22067e8edf71ac8c1f59c76dc46ebd4e36cb21779f89c8",
+    "sha256": "399c3846fa24a89e6feaf03283029f81bec6f2a62d72611a764eb4bea1dc185f",
     "sources": {
       "Dominicos": {
         "image": null,
@@ -21,13 +21,14 @@
       },
       "Sevilla": {
         "image": "https://www.archisevillasiempreadelante.org/wp-content/uploads/2026/12/abado-de-la-iii-semana-de-adviento.jpg",
+        "quote": "¿Cómo estaré seguro de eso? Porque yo soy viejo, y mi mujer es de edad avanzada",
         "reference": "Lc 1, 5-25",
         "url": "https://www.archisevillasiempreadelante.org/palabraviva-19-12-26/"
       }
     },
-    "texto": "📖 EVANGELIO DEL DÍA | 19/12/2026\n\n«No temas, Zacharías, pues tu oracion ha sido bien despachada, tú verás al Mesías:»\n\nLc 1, 5-25\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
-    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
-    "verse": "Lc 1, 13"
+    "texto": "📖 EVANGELIO DEL DÍA | 19/12/2026\n\n«¿Cómo estaré seguro de eso? Porque yo soy viejo, y mi mujer es de edad avanzada»\n\nLc 1, 5-25\n\nSevilla Siempre Adelante · Palabra Viva\n#EvangelioDelDía #PalabraViva",
+    "translation": "Sevilla Siempre Adelante · Palabra Viva",
+    "verse": null
   },
   "2026-12-20": {
     "fecha": "2026-12-20",
@@ -2261,5 +2262,505 @@
     "texto": "📖 EVANGELIO DEL DÍA | 20/03/2027\n\n«En esto uno de ellos llamado Caiphás, que era el Sumo Pontífice de aquel año, les dijo:»\n\nJn 11, 45-57\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
     "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
     "verse": "Jn 11, 49"
+  },
+  "2027-03-22": {
+    "fecha": "2027-03-22",
+    "hora": "2027-03-22T08:00:00+01:00",
+    "id": "evangelio-2027-03-22",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Visto que muchos Judíos por su causa se apartaban de ellos, y creian en Jesus.",
+    "reference": "Jn 12, 1-11",
+    "sha256": "de8c23b16e8a7f4fb9a71cc806e1f07ee354512597e4a767c4da3a40a1c76c20",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 12, 1-11",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/22-03-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 12, 1-11",
+        "url": "https://lecturasdeldia.org/2027/03/22/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 22/03/2027\n\n«Visto que muchos Judíos por su causa se apartaban de ellos, y creian en Jesus.»\n\nJn 12, 1-11\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 12, 11"
+  },
+  "2027-03-23": {
+    "fecha": "2027-03-23",
+    "hora": "2027-03-23T08:00:00+01:00",
+    "id": "evangelio-2027-03-23",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Y habiendo mojado un pedazo de pan, se lo dió á Judas hijo de Simon Iscariote.",
+    "reference": "Jn 13, 21-33.36-38",
+    "sha256": "cef015a4809c882e56e777281e03c7fd22a095d35fcc2d8da81748fe4e9e9259",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 13, 21-33.36-38",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/23-03-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 13, 21-33.36-38",
+        "url": "https://lecturasdeldia.org/2027/03/23/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 23/03/2027\n\n«Y habiendo mojado un pedazo de pan, se lo dió á Judas hijo de Simon Iscariote.»\n\nJn 13, 21-33.36-38\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 13, 26"
+  },
+  "2027-03-24": {
+    "fecha": "2027-03-24",
+    "hora": "2027-03-24T08:00:00+01:00",
+    "id": "evangelio-2027-03-24",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "El que mete conmigo su mano en el plato para mojar el pan, ese es el traidor.",
+    "reference": "Mt 26, 14-25",
+    "sha256": "01ad5640a569cbe8b392f7cb582422238e857a7e0ac6cf599822f77e629aba8f",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 26, 14-25",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/24-03-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 26, 14-25",
+        "url": "https://lecturasdeldia.org/2027/03/24/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 24/03/2027\n\n«El que mete conmigo su mano en el plato para mojar el pan, ese es el traidor.»\n\nMt 26, 14-25\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 26, 23"
+  },
+  "2027-03-25": {
+    "fecha": "2027-03-25",
+    "hora": "2027-03-25T08:00:00+01:00",
+    "id": "evangelio-2027-03-25",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "como hubiese amado á los suyos, que vivian en el mundo, los amó hasta el fin.",
+    "reference": "Jn 13, 1-15",
+    "sha256": "59c55f1399c35bf59f4e13298e834b5fcf4bed8ce32b095b97f81126a5f1b8e2",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 13, 1-15",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/25-03-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 13, 1-15",
+        "url": "https://lecturasdeldia.org/2027/03/25/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 25/03/2027\n\n«como hubiese amado á los suyos, que vivian en el mundo, los amó hasta el fin.»\n\nJn 13, 1-15\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 13, 1"
+  },
+  "2027-03-28": {
+    "fecha": "2027-03-28",
+    "hora": "2027-03-28T08:00:00+02:00",
+    "id": "evangelio-2027-03-28",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Entonces el otro discípulo, que habia llegado primero al sepulcro, entró tambien:",
+    "reference": "Jn 20, 1-9",
+    "sha256": "6f820d5f1000c1e2b441a372825b09df5333cefa4d2a1a1c05a51f2caf716959",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 20, 1-9",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/28-03-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 20, 1-9",
+        "url": "https://lecturasdeldia.org/2027/03/28/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 28/03/2027\n\n«Entonces el otro discípulo, que habia llegado primero al sepulcro, entró tambien:»\n\nJn 20, 1-9\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 20, 8"
+  },
+  "2027-03-29": {
+    "fecha": "2027-03-29",
+    "hora": "2027-03-29T08:00:00+02:00",
+    "id": "evangelio-2027-03-29",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "y acercándose ellas, postradas en tierra, abrazaron sus piés, y le adoraron.",
+    "reference": "Mt 28, 8-15",
+    "sha256": "102335cd326adfc417f16dec056ae141463761a23137ebd7a56c0ffdf62a31ad",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 28, 8-15",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/29-03-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 28, 8-15",
+        "url": "https://lecturasdeldia.org/2027/03/29/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 29/03/2027\n\n«y acercándose ellas, postradas en tierra, abrazaron sus piés, y le adoraron.»\n\nMt 28, 8-15\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 28, 9"
+  },
+  "2027-03-30": {
+    "fecha": "2027-03-30",
+    "hora": "2027-03-30T08:00:00+02:00",
+    "id": "evangelio-2027-03-30",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Entre tanto María Magdalena estaba fuera llorando, cerca del sepulcro.",
+    "reference": "Jn 20, 11-18",
+    "sha256": "b82153fdf447102d8b99ba3f38c5796c1ec62bac0b7a1b021e164e87244e5f21",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 20, 11-18",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/30-03-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 20, 11-18",
+        "url": "https://lecturasdeldia.org/2027/03/30/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 30/03/2027\n\n«Entre tanto María Magdalena estaba fuera llorando, cerca del sepulcro.»\n\nJn 20, 11-18\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 20, 11"
+  },
+  "2027-03-31": {
+    "fecha": "2027-03-31",
+    "hora": "2027-03-31T08:00:00+02:00",
+    "id": "evangelio-2027-03-31",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "¡Oh necios, y tardos de corazon para creer todo lo que anunciaron ya los profetas!",
+    "reference": "Lc 24, 13-35",
+    "sha256": "b5b9f0d84d0c01999c9630e72b6e479d971a9efcc603b8667f9ca86eff3908a1",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Lc 24, 13-35",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/31-03-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Lc 24, 13-35",
+        "url": "https://lecturasdeldia.org/2027/03/31/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 31/03/2027\n\n«¡Oh necios, y tardos de corazon para creer todo lo que anunciaron ya los profetas!»\n\nLc 24, 13-35\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Lc 24, 25"
+  },
+  "2027-04-01": {
+    "fecha": "2027-04-01",
+    "hora": "2027-04-01T08:00:00+02:00",
+    "id": "evangelio-2027-04-01",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "¿De qué os asustais, y por qué dais lugar en vuestro corazon á tales pensamientos?",
+    "reference": "Lc 24, 35-48",
+    "sha256": "c9d78692d07def7bb34c09369d38de003e9553043e78727b70e85427a0e82599",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Lc 24, 35-48",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/01-04-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Lc 24, 35-48",
+        "url": "https://lecturasdeldia.org/2027/04/01/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 01/04/2027\n\n«¿De qué os asustais, y por qué dais lugar en vuestro corazon á tales pensamientos?»\n\nLc 24, 35-48\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Lc 24, 38"
+  },
+  "2027-04-02": {
+    "fecha": "2027-04-02",
+    "hora": "2027-04-02T08:00:00+02:00",
+    "id": "evangelio-2027-04-02",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Acércase pues Jesus, y toma el pan, y se lo distribuye, y lo mismo hace del pez.",
+    "reference": "Jn 21, 1-14",
+    "sha256": "29455d33858c93c6a1fcc1e0bd62300c32adaaf908f0828db8b53cb53315448f",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 21, 1-14",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/02-04-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 21, 1-14",
+        "url": "https://lecturasdeldia.org/2027/04/02/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 02/04/2027\n\n«Acércase pues Jesus, y toma el pan, y se lo distribuye, y lo mismo hace del pez.»\n\nJn 21, 1-14\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 21, 13"
+  },
+  "2027-04-03": {
+    "fecha": "2027-04-03",
+    "hora": "2027-04-03T08:00:00+02:00",
+    "id": "evangelio-2027-04-03",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Los cuales al oirla decir que vivia, y que ella le habia visto, no la creyeron.",
+    "reference": "Mc 16, 9-15",
+    "sha256": "cae16f69f53abc7bf4cab3ab5b7838c5ee8fc33ffd93ca3de4c48e938dec184d",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mc 16, 9-15",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/03-04-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 16, 9-15",
+        "url": "https://lecturasdeldia.org/2027/04/03/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 03/04/2027\n\n«Los cuales al oirla decir que vivia, y que ella le habia visto, no la creyeron.»\n\nMc 16, 9-15\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mc 16, 11"
+  },
+  "2027-04-04": {
+    "fecha": "2027-04-04",
+    "hora": "2027-04-04T08:00:00+02:00",
+    "id": "evangelio-2027-04-04",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Mete aquí tu dedo, y registra mis manos, y trae tu mano, y métela en mi costado:",
+    "reference": "Jn 20, 19-31",
+    "sha256": "aa8fcd886e6380609c53f0c69d4999fe356c7005308b1644e36827af212dac65",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 20, 19-31",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/04-04-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 20, 19-31",
+        "url": "https://lecturasdeldia.org/2027/04/04/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 04/04/2027\n\n«Mete aquí tu dedo, y registra mis manos, y trae tu mano, y métela en mi costado:»\n\nJn 20, 19-31\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 20, 27"
+  },
+  "2027-04-05": {
+    "fecha": "2027-04-05",
+    "hora": "2027-04-05T08:00:00+02:00",
+    "id": "evangelio-2027-04-05",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Y ahí tienes á tu parienta Elisabeth, que en su vejez ha concebido tambien un hijo:",
+    "reference": "Lc 1, 26-38",
+    "sha256": "80e4d98634200945c6f411e9c39b9369c3a31fbe8d991e6ccca79ea8bf3e1765",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Lc 1, 26-38",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/05-04-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Lc 1, 26-38",
+        "url": "https://lecturasdeldia.org/2027/04/05/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 05/04/2027\n\n«Y ahí tienes á tu parienta Elisabeth, que en su vejez ha concebido tambien un hijo:»\n\nLc 1, 26-38\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Lc 1, 36"
+  },
+  "2027-04-06": {
+    "fecha": "2027-04-06",
+    "hora": "2027-04-06T08:00:00+02:00",
+    "id": "evangelio-2027-04-06",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Para que todo aquel que crea en él, no perezca, sino que logre la vida eterna.",
+    "reference": "Jn 3, 7b-15",
+    "sha256": "b1be762ae81c283d173976e58254bf651bb190aae40e3d6c25b7a379ce317308",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 3, 7b-15",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/06-04-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 3, 7b-15",
+        "url": "https://lecturasdeldia.org/2027/04/06/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 06/04/2027\n\n«Para que todo aquel que crea en él, no perezca, sino que logre la vida eterna.»\n\nJn 3, 7b-15\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 3, 15"
+  },
+  "2027-04-07": {
+    "fecha": "2027-04-07",
+    "hora": "2027-04-07T08:00:00+02:00",
+    "id": "evangelio-2027-04-07",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "á fin de que todos los que creen en él, no perezcan, sino que vivan vida eterna.",
+    "reference": "Jn 3, 16-21",
+    "sha256": "e0091b63327e96e9da8397c9f4fe2d44b954ea16dc514b324137346c6cf1c9d5",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 3, 16-21",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/07-04-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 3, 16-21",
+        "url": "https://lecturasdeldia.org/2027/04/07/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 07/04/2027\n\n«á fin de que todos los que creen en él, no perezcan, sino que vivan vida eterna.»\n\nJn 3, 16-21\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 3, 16"
+  },
+  "2027-04-08": {
+    "fecha": "2027-04-08",
+    "hora": "2027-04-08T08:00:00+02:00",
+    "id": "evangelio-2027-04-08",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Quien trae su orígen de la tierra, á la tierra pertenece, y de la tierra habla.",
+    "reference": "Jn 3, 31-36",
+    "sha256": "4fac1d20d27909f2e33cecf74bb9778e0a3b39bf2ce6d29602a37d5f3200ba4d",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 3, 31-36",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/08-04-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 3, 31-36",
+        "url": "https://lecturasdeldia.org/2027/04/08/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 08/04/2027\n\n«Quien trae su orígen de la tierra, á la tierra pertenece, y de la tierra habla.»\n\nJn 3, 31-36\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 3, 31"
+  },
+  "2027-04-09": {
+    "fecha": "2027-04-09",
+    "hora": "2027-04-09T08:00:00+02:00",
+    "id": "evangelio-2027-04-09",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Doscientos denarios de pan no bastan para que cada uno de ellos tome un bocado.",
+    "reference": "Jn 6, 1-15",
+    "sha256": "664ce2472edc18afedbb1741c98b3fed8f316fd8cc596375fee927afbe28d4a0",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 6, 1-15",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/09-04-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 6, 1-15",
+        "url": "https://lecturasdeldia.org/2027/04/09/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 09/04/2027\n\n«Doscientos denarios de pan no bastan para que cada uno de ellos tome un bocado.»\n\nJn 6, 1-15\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 6, 7"
+  },
+  "2027-04-10": {
+    "fecha": "2027-04-10",
+    "hora": "2027-04-10T08:00:00+02:00",
+    "id": "evangelio-2027-04-10",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Y habiendo entrado en un barco, iban atravesando el mar hácia Capharnaum:",
+    "reference": "Jn 6, 16-21",
+    "sha256": "b0d404b0c1ba72aeee51826098abe3457d40b02326008699263b8e8af0e35487",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 6, 16-21",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/10-04-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 6, 16-21",
+        "url": "https://lecturasdeldia.org/2027/04/10/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 10/04/2027\n\n«Y habiendo entrado en un barco, iban atravesando el mar hácia Capharnaum:»\n\nJn 6, 16-21\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 6, 17"
+  },
+  "2027-04-11": {
+    "fecha": "2027-04-11",
+    "hora": "2027-04-11T08:00:00+02:00",
+    "id": "evangelio-2027-04-11",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "¿De qué os asustais, y por qué dais lugar en vuestro corazon á tales pensamientos?",
+    "reference": "Lc 24, 35-48",
+    "sha256": "4ec6f0840b7630eb6a5659d336df38f1f06540e4b2dc6282bad0f48ffc70db01",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Lc 24, 35-48",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/11-04-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Lc 24, 35-48",
+        "url": "https://lecturasdeldia.org/2027/04/11/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 11/04/2027\n\n«¿De qué os asustais, y por qué dais lugar en vuestro corazon á tales pensamientos?»\n\nLc 24, 35-48\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Lc 24, 38"
+  },
+  "2027-04-12": {
+    "fecha": "2027-04-12",
+    "hora": "2027-04-12T08:00:00+02:00",
+    "id": "evangelio-2027-04-12",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "La obra agradable á Dios, es que creais en aquel que él os ha enviado.",
+    "reference": "Jn 6, 22-29",
+    "sha256": "9dd4bc03bfcdfb467382b85478fcee924e3ee72be51dae0ce0685bdd9d965c80",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 6, 22-29",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/12-04-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 6, 22-29",
+        "url": "https://lecturasdeldia.org/2027/04/12/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 12/04/2027\n\n«La obra agradable á Dios, es que creais en aquel que él os ha enviado.»\n\nJn 6, 22-29\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 6, 29"
   }
 }
