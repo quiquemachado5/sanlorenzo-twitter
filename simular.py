@@ -11,7 +11,7 @@ from zoneinfo import ZoneInfo
 from PIL import Image,ImageDraw,ImageFont,ImageOps
 from calendario import fechas
 from reserva_evangelios import load,verified
-from preparar_publicaciones import POSTS,format_post
+from preparar_publicaciones import POSTS,format_post,CREDIT,credit_line
 
 ALLOWED='www.archisevillasiempreadelante.org'
 MAX_BYTES=8_000_000
@@ -30,7 +30,7 @@ def lines(draw,text,f,width):
     if line: result.append(line)
     return result
 
-def original_card(day,reference,quote,path):
+def original_card(day,reference,quote,path,translation=CREDIT):
     im=Image.new('RGB',(1200,675),'#f8f2e7')
     d=ImageDraw.Draw(im)
     d.rectangle((0,0,1200,16),fill='#a17c49')
@@ -49,7 +49,7 @@ def original_card(day,reference,quote,path):
     start=355-(len(wrapped)-1)*(size+12)/2
     for i,line in enumerate(wrapped): d.text((600,start+i*(size+12)),line,font=f,fill='#342a21',anchor='mm')
     d.text((600,520),reference,font=font('DejaVuSans-Bold.ttf',29),fill='#7b5836',anchor='mm')
-    d.text((600,561),'Biblia Torres Amat · edición histórica',font=font('DejaVuSans.ttf',18),fill='#76654f',anchor='mm')
+    d.text((600,561),credit_line(translation),font=font('DejaVuSans.ttf',18),fill='#76654f',anchor='mm')
     d.text((600,603),'PARROQUIA DE SAN LORENZO MÁRTIR · SEVILLA',font=font('DejaVuSans.ttf',18),fill='#5b4b36',anchor='mm')
     im.save(path,'PNG')
 
@@ -82,11 +82,11 @@ def build(start,horizon,out,offline=False):
         r=refs.get(key,{});p=posts.get(key,{})
         if not verified(r,day) or p.get('reference')!=r.get('reference') or p.get('fecha')!=key or not p.get('quote'):
             missing.append(key);continue
-        if p.get('texto')!=format_post(day,r['reference'],p['quote']) or p.get('sha256')!=hashlib.sha256(p['texto'].encode()).hexdigest():
+        if p.get('texto')!=format_post(day,r['reference'],p['quote'],p.get('translation')) or p.get('sha256')!=hashlib.sha256(p['texto'].encode()).hexdigest():
             missing.append(key);continue
         # Always prepare a local image, even if the primary photo is available.
         fallback=out/(key+'-propia.png')
-        original_card(day,p['reference'],p['quote'],fallback)
+        original_card(day,p['reference'],p['quote'],fallback,p['translation'])
         image=fallback;origin='Tarjeta propia'
         if not offline and p.get('image_candidate'):
             try:
@@ -96,7 +96,14 @@ def build(start,horizon,out,offline=False):
             except Exception as e:
                 print('IMAGEN RESPALDO',key,str(e))
                 image=fallback
-        result.append(dict(p,image_file=image.name,image_origin=origin,fallback_file=fallback.name))
+        image_credit='Sevilla Siempre Adelante' if origin=='Sevilla Siempre Adelante' else 'Parroquia de San Lorenzo Mártir'
+        final_text=p['texto']+'\nImagen: '+image_credit
+        if sum(1 if ord(c)<=0x10ff else 2 for c in final_text)>280:
+            raise ValueError('Publicación con crédito supera longitud permitida')
+        result.append(dict(p,texto_base=p['texto'],texto=final_text,
+                           sha256=hashlib.sha256(final_text.encode()).hexdigest(),
+                           image_file=image.name,image_origin=origin,image_credit=image_credit,
+                           fallback_file=fallback.name,image_sha256=hashlib.sha256(image.read_bytes()).hexdigest()))
     for year in range(start.year,end.year+1):
         for row in fechas(year):
             if start<=dt.date.fromisoformat(row['fecha'])<=end:
