@@ -19,7 +19,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: preparar-publicaciones
+  group: reserva-parroquial-escritura
   cancel-in-progress: false
 jobs:
   preparar:
@@ -30,6 +30,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+          fetch-depth: 0
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
@@ -40,7 +41,7 @@ jobs:
       - name: Preparar textos
         id: textos
         continue-on-error: true
-        run: python preparar_publicaciones.py --horizon 30
+        run: python preparar_publicaciones.py --horizon 365
       - name: Simular próximos siete días
         id: simulacion
         continue-on-error: true
@@ -60,8 +61,12 @@ jobs:
           if test -d reserva/biblia; then git add reserva/biblia; fi
           if ! git diff --cached --quiet; then
             git commit -m 'Actualizar reserva de textos y capítulos CC0'
-            git pull --rebase
-            git push
+            for intento in 1 2 3 4; do
+              git pull --rebase
+              if git push; then exit 0; fi
+              sleep $((intento * 3))
+            done
+            exit 1
           fi
       - name: Descargar previsualizaciones
         if: always()
