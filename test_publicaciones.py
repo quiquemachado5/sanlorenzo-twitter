@@ -4,8 +4,8 @@ import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
-from evangelio_referencias import allowed_redirect,normalize,official_reference
-from preparar_publicaciones import chapter,quote_for,verse_candidates,format_post,gospel_post
+from evangelio_referencias import allowed_redirect,normalize,official_reference,common_passage,sevilla_quote
+from preparar_publicaciones import chapter,quote_for,verse_candidates,format_post,gospel_post,LOCAL_CREDIT
 from reserva_evangelios import verified
 
 DAY=dt.date(2026,12,16)
@@ -32,6 +32,23 @@ class Publicaciones(unittest.TestCase):
         self.assertIsNone(official_reference(dt.date(2029,1,7)))
     def test_normalize(self):
         self.assertEqual(normalize('Jn','1, 6-8. 19–28'),'Jn 1, 6-8.19-28')
+    def test_partial_consensus(self):
+        def records(*refs):
+            return {str(i):{'reference':r} for i,r in enumerate(refs)}
+        self.assertEqual(common_passage(records('Mc 1, 21-28','Mc 1, 21b-28')),'Mc 1, 21b-28')
+        self.assertIsNone(common_passage(records('Mc 1, 21a-28','Mc 1, 21b-28')))
+        self.assertIsNone(common_passage(records('Mc 1, 21-28','Lc 1, 21-28')))
+    def test_local_quote(self):
+        phrase='Esta es una frase sintética para probar el extractor.'
+        body='Lectura del santo Evangelio según san Lucas (7, 19-23) «'+phrase+'» Palabra del Señor Comentario: «No tomar este texto del comentario».'
+        self.assertEqual(sevilla_quote(body,REF),phrase)
+        self.assertIsNone(sevilla_quote(body,'Lc 7, 20-23'))
+        row=dict(ROW,sources=dict(ROW['sources'],Sevilla={'reference':REF,'url':'https://www.archisevillasiempreadelante.org/palabraviva-16-12-26/','quote':phrase}))
+        with patch('preparar_publicaciones.read_json',side_effect=AssertionError('No consultar Biblia si hay frase válida')):
+            p=gospel_post(DAY,row,offline=True)
+        self.assertEqual(p['quote'],phrase)
+        self.assertEqual(p['translation'],LOCAL_CREDIT)
+        self.assertIn('Sevilla Siempre Adelante',p['texto'])
     def test_intervals(self):
         self.assertEqual(verse_candidates('Jn 1, 6-8.19-28')[2],list(range(6,9))+list(range(19,29)))
         self.assertEqual(verse_candidates('Lc 4, 14-22a')[2],list(range(14,22)))
