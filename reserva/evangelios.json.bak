@@ -38,7 +38,7 @@
     "date": "2026-12-20",
     "disagreements": {},
     "image": "https://www.archisevillasiempreadelante.org/wp-content/uploads/2026/12/20-12-20.jpg",
-    "last_checked_at": "2026-12-20T11:57:44.187408+00:00",
+    "last_checked_at": "2026-12-20T12:02:44.595180+00:00",
     "liturgical_context": "day",
     "reference": "Lc 1, 26-38",
     "resolver_version": 2,
@@ -8950,6 +8950,46 @@
       }
     },
     "verified_by": 2
+  },
+  "2027-11-02": {
+    "date": "2027-11-02",
+    "disagreements": {
+      "Lecturas del Día": {
+        "date": "2027-11-02",
+        "image": null,
+        "reference": "Mt 25, 31-46",
+        "url": "https://lecturasdeldia.org/2027/11/02/"
+      }
+    },
+    "image": null,
+    "last_checked_at": "2026-12-20T11:57:49.422824+00:00",
+    "liturgical_context": "all_souls_option",
+    "liturgical_label": "Fieles Difuntos; una de las lecturas admitidas en el leccionario",
+    "reference": "Jn 14, 1-6",
+    "resolver_version": 2,
+    "selection_policy": "La CEE permite elegir lecturas de las misas de difuntos; se prefiere la opción local si está documentada.",
+    "sevilla_quote": null,
+    "sources": {
+      "Dominicos": {
+        "date": "2027-11-02",
+        "image": null,
+        "reference": "Jn 14, 1-6",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/02-11-2027/"
+      },
+      "Opus Dei": {
+        "date": "2027-11-02",
+        "image": null,
+        "reference": "Jn 14, 1-6",
+        "url": "https://opusdei.org/es-es/gospel/2027-11-02/"
+      },
+      "USCCB (lecturas de difuntos)": {
+        "date": "2027-11-02",
+        "image": null,
+        "reference": "Jn 14, 1-6",
+        "url": "https://www.usccb.org/prayer-and-worship/sacraments-and-sacramentals/bereavement-and-funerals/gospels"
+      }
+    },
+    "verified_by": 3
   },
   "2027-11-03": {
     "date": "2027-11-03",

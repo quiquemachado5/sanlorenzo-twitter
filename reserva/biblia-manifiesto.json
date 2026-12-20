@@ -25,7 +25,7 @@
       "first_verse": 1,
       "last_verse": 51,
       "licence": "CC0-1.0",
-      "sha256": "20e19c39842bcc78fe99013f85ccb895da3f61d8657a70bcfb60b414f43dab8f",
+      "sha256": "6de7a9f7304edbb0220b5484f45baa020837758f52226f97bb6a57759fc26602",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/JHN/1.json",
       "verses": 51,
       "verses_sha256": "1c7efc9c266f4107aa0da1cfbdcd8cb7b2cd85ff6d736414e5e29b8c878552bc"
@@ -37,7 +37,7 @@
       "first_verse": 1,
       "last_verse": 42,
       "licence": "CC0-1.0",
-      "sha256": "4d41d84675124297a670a773e69afcd14fff49f9b9cbfb431df5b081ce48f011",
+      "sha256": "cc0ce57d20a7113b3a16c95ea167973d672edd7cadba2e2fa0d93fb56d1db727",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/JHN/10.json",
       "verses": 42,
       "verses_sha256": "d687491ca88c1e801c731d97800984c0faa71c0b9b95759d9efbad79565fbc09"
@@ -49,7 +49,7 @@
       "first_verse": 1,
       "last_verse": 56,
       "licence": "CC0-1.0",
-      "sha256": "3fb25e3b2377e6edbecd75925d3aae11f9a9e23dbbfe8d3a10e2f9d1609c400d",
+      "sha256": "1795d61d66b8cbd5e97f63aca5562731651cbbb34b9fffd2a407f804a391f88e",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/JHN/11.json",
       "verses": 56,
       "verses_sha256": "0a50143b29866827bc6057ce12c3e3df91c1bc80d29a11a68a4d9bcf2c836278"
@@ -61,7 +61,7 @@
       "first_verse": 1,
       "last_verse": 50,
       "licence": "CC0-1.0",
-      "sha256": "29e3b465cd9cdaa658345c84d91d4c4fc852fcbdb6ed993771550d7d1c3b20b2",
+      "sha256": "627562709d92d3045ca81976ad5725339b7d406de1ff7b9aee19da714013148a",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/JHN/12.json",
       "verses": 50,
       "verses_sha256": "93d2b4e6fd5d69043b92a14d2aeb30cba63c20bcf79621c66eca9f213ce620b5"
@@ -73,7 +73,7 @@
       "first_verse": 1,
       "last_verse": 38,
       "licence": "CC0-1.0",
-      "sha256": "cecd6c0ebc7b242e5bf3e621b31f0e12870b9ab65ffedef3de2ca826e4a75daf",
+      "sha256": "3223c37ffccaa22bb9ab517272fa7ca019a40adf08216552e916cc1eb0417455",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/JHN/13.json",
       "verses": 38,
       "verses_sha256": "999938fa9e3112d4df6942b8c6fc4ee8e9eb8ea44f5f03be434bf9bbcb3215c7"
@@ -85,7 +85,7 @@
       "first_verse": 1,
       "last_verse": 31,
       "licence": "CC0-1.0",
-      "sha256": "deedfb17459c4df51e3bff2899a1e7178076ea8822f60720e9508892f7337ba3",
+      "sha256": "ee3dc2749e3b92e8512f3b182ac65966339d46918f68478a8862db7fe7bccdef",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/JHN/14.json",
       "verses": 31,
       "verses_sha256": "60fcb98549570407b6f60e37908c3517c851a7d0e6afe40cf7bf5d1d8d1d0a13"
@@ -97,7 +97,7 @@
       "first_verse": 1,
       "last_verse": 27,
       "licence": "CC0-1.0",
-      "sha256": "c74fbc0b7de673f9d6dd5deb39cd8890019f3186c19e5d99e57a900a81d0d18f",
+      "sha256": "2b7e03d382ac909d05c1c1c8ee6dabaaeb1ae8c84ef9ee386881df93251454e5",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/JHN/15.json",
       "verses": 27,
       "verses_sha256": "a832f880811132eb053e9668f04ca007b8b4a1b7d26319f69dd29ef06a00417f"
@@ -109,7 +109,7 @@
       "first_verse": 1,
       "last_verse": 33,
       "licence": "CC0-1.0",
-      "sha256": "75d200635a8176f2834813f074a858e4ae3ae4f08ada367275fbd5ac8039e409",
+      "sha256": "e4e4fdbbf563eb31b5019426c91735c9c8454cc8aaf222cf7896e4c721e58a3f",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/JHN/16.json",
       "verses": 33,
       "verses_sha256": "4d806c6f80095bcbaa8138571a3333e73bae98cc6d23f7d8e1d2cca23712443b"
@@ -121,7 +121,7 @@
       "first_verse": 1,
       "last_verse": 26,
       "licence": "CC0-1.0",
-      "sha256": "a94bd771d18c18620169d3c6cf85b1adf6780ca868ab11f6db7ce13b89877e50",
+      "sha256": "bbe13154dab76c3ab9f4d6199e1c7f9a27634ee74af1bfb972dcf6820c0db166",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/JHN/17.json",
       "verses": 26,
       "verses_sha256": "a728c86bcb5ff61b24439436ba757966be9ba6ce8d59699a4e24c0a7c582d14c"
@@ -145,7 +145,7 @@
       "first_verse": 1,
       "last_verse": 42,
       "licence": "CC0-1.0",
-      "sha256": "c1f8f29eb9fdd8c89aefb797b7a293767e79f51cef2f9d9235ed7284a00a7325",
+      "sha256": "cc567433e5e231ac465c8b78c910315ad79da774c826889df65ec453358595ec",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/JHN/19.json",
       "verses": 42,
       "verses_sha256": "209eb0e6ad0326ae4e02029bd37d5c7ee3d01bc8aa0f53dd8ea4683ca2a6ebd4"
@@ -157,7 +157,7 @@
       "first_verse": 1,
       "last_verse": 25,
       "licence": "CC0-1.0",
-      "sha256": "6d98d14985bf0b9602d974028d2345ac5d52a07d21014e317a2e9d438a287750",
+      "sha256": "7bbe2f5682e10a104c5cfe81880b7a9d4604ac585589adeb8c1f000f1bd0f639",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/JHN/2.json",
       "verses": 25,
       "verses_sha256": "740ed1ee0067f093c94f4db9445acf19679531dfdc0f16aa706da0e12e724460"
@@ -169,7 +169,7 @@
       "first_verse": 1,
       "last_verse": 31,
       "licence": "CC0-1.0",
-      "sha256": "d36b287d74c2907d773fb6212012a3e2f253c8d30d385d304da038923687b324",
+      "sha256": "e4d4c146ba58369cdff03335e21675e8382d27fa01cb4c62bbcf0dcf4570fe5a",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/JHN/20.json",
       "verses": 31,
       "verses_sha256": "2e9c8adf7339e7edc44f6615642f21c44152e3e657df677695af4b7635dcdf78"
@@ -181,7 +181,7 @@
       "first_verse": 1,
       "last_verse": 25,
       "licence": "CC0-1.0",
-      "sha256": "cd1b26668c4cf594885cb8451a32cb200267f9504a71bb96fb9300c95ac72828",
+      "sha256": "81b7e49b3e527ec9279e242b82bc17dccf8d0a4080e5c0f022c3ca3056b79329",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/JHN/21.json",
       "verses": 25,
       "verses_sha256": "a2d62e77d7cc7a703b5e8839e99195c07e7f20b84f8aa32218684b4b277d4869"
@@ -193,7 +193,7 @@
       "first_verse": 1,
       "last_verse": 36,
       "licence": "CC0-1.0",
-      "sha256": "cb67e73626f7b31385ea8422c0125e4a68f7f6b71fd59a8731994b12ecc7348c",
+      "sha256": "c4b8b8fb5ed5940414f9c12910dda672deaf533603934048681e4fc4809a6393",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/JHN/3.json",
       "verses": 36,
       "verses_sha256": "a84f46427195db7c8a78869a8041a37591e002e6179dc23450706ceb84c44499"
@@ -205,7 +205,7 @@
       "first_verse": 1,
       "last_verse": 54,
       "licence": "CC0-1.0",
-      "sha256": "f868c6d7a88ff42ea846ddca95606de11b2d246a739ab6c0a9908cbb6b8a0e08",
+      "sha256": "0f595b8062ba534917feef5c8d8fb373f03634b434f9c248e9c7a9c28de3870b",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/JHN/4.json",
       "verses": 54,
       "verses_sha256": "9d1f6c27e2b7470a26474a43d7131494090c85cfcd2d69a969f5b795a436cc49"
@@ -217,7 +217,7 @@
       "first_verse": 1,
       "last_verse": 47,
       "licence": "CC0-1.0",
-      "sha256": "8c34543c7eb698638e0ee179468f5784a2acc8e2d059107e024bfaf1ade6875b",
+      "sha256": "17925951e7aea2164e5187b0ad55ae0e4fbad9090dce92ed6b0ff40014caf293",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/JHN/5.json",
       "verses": 47,
       "verses_sha256": "581cda89cc860bf02a507e42a55ee80d3ff73e8909b4aaabbe2087f4de41546c"
@@ -229,7 +229,7 @@
       "first_verse": 1,
       "last_verse": 72,
       "licence": "CC0-1.0",
-      "sha256": "9b274de3e377af7f54f1b837b314ee17bb2121566355fd9398e7b90fd516c22a",
+      "sha256": "7d6761554c74b96c0724afa91e4018547f14d33993a0cef2fea044d86bdec7ce",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/JHN/6.json",
       "verses": 72,
       "verses_sha256": "223f79c72f91f234db32caec12895f48fe0f7ccc17607b389a1a446240ed441f"
@@ -241,7 +241,7 @@
       "first_verse": 1,
       "last_verse": 53,
       "licence": "CC0-1.0",
-      "sha256": "782dddf38c06bc4cda6af10d20d3c3ac0168600bcac154e4b6ea43c066aa61d0",
+      "sha256": "5c636bc05d309fa3aeca3a30e35a3a0abd95e59703a086d23d557a9420e5cb58",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/JHN/7.json",
       "verses": 53,
       "verses_sha256": "40873d951de0c4fc1a63fa538ec90dba6b33457423834cab9d1dd3958e0f280f"
@@ -253,7 +253,7 @@
       "first_verse": 1,
       "last_verse": 59,
       "licence": "CC0-1.0",
-      "sha256": "59a65c6e5455360764063270bee7678cbc1e34c0bf509f64cd70737e6ddedc8d",
+      "sha256": "43cd79908aab2a8c31a66216921a79d05389c63ad0c71d636eb0ef1de2b03a4b",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/JHN/8.json",
       "verses": 59,
       "verses_sha256": "d7d47f1024535679fe9c1b7f9c0be3fbe1f9a33d1652e22a84acf766c2794e1c"
@@ -277,7 +277,7 @@
       "first_verse": 1,
       "last_verse": 80,
       "licence": "CC0-1.0",
-      "sha256": "6a1c31845f0863181888cd38c609c173ff3ee47a06005f8a5a5ad9bf88701c48",
+      "sha256": "b3f4eb5a54448a4b7629ff1377f899dc028e83808c2f21038d6d263e851c364e",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/LUK/1.json",
       "verses": 80,
       "verses_sha256": "3ad5dabc94b60a881e19ac959f8c0ac14c3ebf04baddd4bb49517c2fb2d10436"
@@ -301,7 +301,7 @@
       "first_verse": 1,
       "last_verse": 54,
       "licence": "CC0-1.0",
-      "sha256": "36a4a7c3af2b3abbfe70cf8008889713571e405b51c5475c830d74207e9e40ae",
+      "sha256": "19f698277240f922f31b24bd59d7a7809122c99650b6c39aac18ee8da038355b",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/LUK/11.json",
       "verses": 54,
       "verses_sha256": "7e8db20cff2c834325423499b8b3a085aeab3eaa5ea39291be833c5b9e57a74e"
@@ -349,7 +349,7 @@
       "first_verse": 1,
       "last_verse": 32,
       "licence": "CC0-1.0",
-      "sha256": "89af634b912cd5890583695d3b89261c0452bea2de12d58c5e924e5c42240eeb",
+      "sha256": "07fe96c00236ecf1220efedcd3502145af297e6a8b6ccbcd08e69e4345475f91",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/LUK/15.json",
       "verses": 32,
       "verses_sha256": "c78f8fa13aa0227cc162de8037e521df8639ea15e950516875facfb0f09b3364"
@@ -361,7 +361,7 @@
       "first_verse": 1,
       "last_verse": 31,
       "licence": "CC0-1.0",
-      "sha256": "d7fa5fbd802c228800cd511d58af8cdd0f2ece9c352979cae864856526dd4cd0",
+      "sha256": "5ceb419f3081233fe9a09671f15c28f406466792f6f3d56daf3e6f8258fb2097",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/LUK/16.json",
       "verses": 31,
       "verses_sha256": "5f43df211edcadf52cdd5bdec10f5de4a473b1f9f9fddaa8ce42278288e561f9"
@@ -385,7 +385,7 @@
       "first_verse": 1,
       "last_verse": 43,
       "licence": "CC0-1.0",
-      "sha256": "e3ec2d1562cec51f6a6760a424bf87486d72845dfd906071138818e84939c35d",
+      "sha256": "0ec0f6926945f3550689d9fba00e70ff8594686f4a3d7efaca8e044d87e15862",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/LUK/18.json",
       "verses": 43,
       "verses_sha256": "9b1688ebcba30f23559cec629523e580802dd6f58bfbae8adfec723834705710"
@@ -409,7 +409,7 @@
       "first_verse": 1,
       "last_verse": 52,
       "licence": "CC0-1.0",
-      "sha256": "1a6f805373db7fe996c2f294a06625e4b21bc9b09bb53f4a5b7913d100519e7d",
+      "sha256": "d9f84d032ed9ef1a8567dfbcdba8a5f9d64cee2b5b35d850cf3ca2bee82cb7bf",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/LUK/2.json",
       "verses": 52,
       "verses_sha256": "94bc12553cb2ee1872932e5b9a1c3af88b514635b09aadc6cd98da605bf26349"
@@ -469,7 +469,7 @@
       "first_verse": 1,
       "last_verse": 53,
       "licence": "CC0-1.0",
-      "sha256": "5ede3a3a92140982f411aaff2982ff666cec22d1b2e24d6942f7c19e1b5f2e5f",
+      "sha256": "98aacd2a369f4b955c934152cb6079baef0a5cbd4d8043471b81c76507cf1768",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/LUK/24.json",
       "verses": 53,
       "verses_sha256": "9e2f71fee4900dfb8b7d803d44427b5a734785eca6c75874823c72595765367a"
@@ -493,7 +493,7 @@
       "first_verse": 1,
       "last_verse": 44,
       "licence": "CC0-1.0",
-      "sha256": "48dde03dd19a49c5314d4f2f2cb7c45e4ce72fea2d5a23819810b8b7d5f201f0",
+      "sha256": "be2b40c0503dbd47ea9d9c3b5289bb76e8f24b84c87d779494a29785e0c8b060",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/LUK/4.json",
       "verses": 44,
       "verses_sha256": "78d2c312f60dee6d30d6696d80dd4ee0d84751467e2b4aa665d7096555fc80a3"
@@ -505,7 +505,7 @@
       "first_verse": 1,
       "last_verse": 39,
       "licence": "CC0-1.0",
-      "sha256": "662c9ed8b5e2060ccd622f46d6cbab80173d7e205ebdb67e16f0a71984fdf2a2",
+      "sha256": "668fd7c0f8bd5dd5db03b2377fa943c7906760cf65f8b639772500042dfd600d",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/LUK/5.json",
       "verses": 39,
       "verses_sha256": "5868190a4b46775b194ff40312f8cf8efac994a59b4b3afd0e876dd90ff5425e"
@@ -553,7 +553,7 @@
       "first_verse": 1,
       "last_verse": 62,
       "licence": "CC0-1.0",
-      "sha256": "2c30231e4bc127ce220732c7357598bf493237d3b79639f151a19ce805244dc4",
+      "sha256": "c7c62c39d5423416d0f049f344c1a86345fdf1f6883a682998fffeb4213a8b9f",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/LUK/9.json",
       "verses": 62,
       "verses_sha256": "7bd9dce5e608721156287cfbbdb58a51c43ba1c0649b235bb1a2f4736018ba97"
@@ -577,7 +577,7 @@
       "first_verse": 1,
       "last_verse": 42,
       "licence": "CC0-1.0",
-      "sha256": "402510978fdb1ab5bf7d04464fe3633c008b3b5c2353a9d869f0e7f022267cf2",
+      "sha256": "e779956ff7dad5ac6fa5676c60ebde041a2182fb256260f19cf4406dfe51d4ba",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/MAT/10.json",
       "verses": 42,
       "verses_sha256": "0f010b04a74164fccd7982e4f356a9459220d6003611b31966268a87dd21d85f"
@@ -589,7 +589,7 @@
       "first_verse": 1,
       "last_verse": 30,
       "licence": "CC0-1.0",
-      "sha256": "433f5b250da41ffd2084a5b18580d8fbab2978f77f51d73dede24646f3ed0470",
+      "sha256": "41e5cb6cc1d3a2dd4e3e70581197a1ff1d636cf259e2ca47e59c8db1485a3eaa",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/MAT/11.json",
       "verses": 30,
       "verses_sha256": "8401e29c620a2f4a9fc3fbed7b0e7f4086a3c60b2f650fbb07fee9fade682555"
@@ -601,7 +601,7 @@
       "first_verse": 1,
       "last_verse": 50,
       "licence": "CC0-1.0",
-      "sha256": "0204ed0115e57bacb0259de5980f283203382bb930f896b588129432e381f12f",
+      "sha256": "a3af7efb9a1da26a9acc5f9576a7e17b741481433209f5000f051cf956ab08a2",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/MAT/12.json",
       "verses": 50,
       "verses_sha256": "006e6f1f3d33d354e97e6ebcbf940346042d403ffe1541cbb5bf2a1088c3e853"
@@ -613,7 +613,7 @@
       "first_verse": 1,
       "last_verse": 58,
       "licence": "CC0-1.0",
-      "sha256": "1cb445ad48abd9d024cbe9798a701fb265e75be9fb294b10812c11b2847ad1ca",
+      "sha256": "babd36086976a3e0de707652cf9270f5964b72b47a037e5626b1a85977bd05a2",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/MAT/13.json",
       "verses": 58,
       "verses_sha256": "021e81683f2a6d0c06022f74a7d1cfdd9a9508f1cef9e0a7f7e2561699fb3fc5"
@@ -625,7 +625,7 @@
       "first_verse": 1,
       "last_verse": 36,
       "licence": "CC0-1.0",
-      "sha256": "04940bca4c373a053757ebce2c1b9e3ceca5aff9231c73eb88d291a0cdb8b6de",
+      "sha256": "07a9c0be7781f9feb55b13aff25132ce3b3f20753779467cfa820ddf82bfb31b",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/MAT/14.json",
       "verses": 36,
       "verses_sha256": "7130f3c7054da67913dc8f03448bf2d6420d66ba41ed285a398650d3f76ce732"
@@ -637,7 +637,7 @@
       "first_verse": 1,
       "last_verse": 39,
       "licence": "CC0-1.0",
-      "sha256": "3686e48a33fb6114f77c81b642cf9da54869d161163bca7f91e2493cdc032f5b",
+      "sha256": "d9d5d63c22f892d2e6cd0816b1c2e9b903c2a725934b852f0e2698e729daeb84",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/MAT/15.json",
       "verses": 39,
       "verses_sha256": "14c7e472c3dc30077dde7ea6caa92e247165c0ce7f69726702a5118000ec26d6"
@@ -649,7 +649,7 @@
       "first_verse": 1,
       "last_verse": 28,
       "licence": "CC0-1.0",
-      "sha256": "4e0720c806ff7f9568e3d37f39e4f736d20d37b64fa40e1a93eddd58448dc5fb",
+      "sha256": "0b2d35a4e4faee00072c06b08de268c548a48e5a73390a8b612aca2bd71a6b97",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/MAT/16.json",
       "verses": 28,
       "verses_sha256": "4173c952c3211842a96be5388b9e4dbf5729c8cc54533a7dff13c7f02a5ca051"
@@ -661,7 +661,7 @@
       "first_verse": 1,
       "last_verse": 26,
       "licence": "CC0-1.0",
-      "sha256": "247977c01ca02650f8ffa35d12a8eb0564e555c50ff09937e1f4edbb11206ede",
+      "sha256": "693146df49f150d34f666cd9e4b65be1a97aa8065ecefb569cf01815ab94625e",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/MAT/17.json",
       "verses": 26,
       "verses_sha256": "64c01100b0641094776abb4abefe706a93eed95d7c63e61f8fe0fdd63abe3724"
@@ -673,7 +673,7 @@
       "first_verse": 1,
       "last_verse": 35,
       "licence": "CC0-1.0",
-      "sha256": "c23a93a967fa46fb2599bc23156fa7c98cd4da083ae090b7588c69e03fe4be55",
+      "sha256": "68fbd93b85c0a6a635fa0a9bbaa5ad615dd94fe98c6cfd017155d4d77f0b388e",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/MAT/18.json",
       "verses": 35,
       "verses_sha256": "cc9c06a1c418973ac775dd47c653d055dbdd8422bffa57ae24ef1ed456a4d130"
@@ -685,7 +685,7 @@
       "first_verse": 1,
       "last_verse": 30,
       "licence": "CC0-1.0",
-      "sha256": "30fe3619adfdfeaa88d45270ba0e15d420c001e68dc044467620d269ed332dce",
+      "sha256": "fb91ffe242b84d970cac6e10bcd0a883c5357a8525677169742f37d004c10b83",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/MAT/19.json",
       "verses": 30,
       "verses_sha256": "69f71aa3b29ecb3e1ed26162d17db12bc1de608c1c9fffb4e5d2aad6a582f163"
@@ -697,7 +697,7 @@
       "first_verse": 1,
       "last_verse": 23,
       "licence": "CC0-1.0",
-      "sha256": "69b202829732d77de569607ebbf8c080df415a2a9dec629f1454f79ad4ca1ab2",
+      "sha256": "d5ec6d2215ed7f29b236fe4cd1f8152696363b105a127eeb5cc4d5952a1d2725",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/MAT/2.json",
       "verses": 23,
       "verses_sha256": "4eb656e17280cc483bdd033c3594e23e319cf56a1c7d483a1467b8663c64093b"
@@ -709,7 +709,7 @@
       "first_verse": 1,
       "last_verse": 34,
       "licence": "CC0-1.0",
-      "sha256": "59bcd4127b3c8ffd89d9f7aa6a05cce28f8454f38d6be83c096fe9b3c80ce441",
+      "sha256": "b9314f50aef17664a7c3053d10d8ceaff9ef5485ada071c51138d7a3d393db77",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/MAT/20.json",
       "verses": 34,
       "verses_sha256": "e42753416d650ff3de450ccad22ffedc8f8ec4581c8671215f3666dedded46cf"
@@ -745,7 +745,7 @@
       "first_verse": 1,
       "last_verse": 39,
       "licence": "CC0-1.0",
-      "sha256": "0c3686b8c30852cecfd6a8e41e320df654f43d8bdcd6776675b9fd8b0043ef98",
+      "sha256": "189632e1e5ec1af95af31c2bc3584a95b928c99c9a1b6991cd6377d93a75e62a",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/MAT/23.json",
       "verses": 39,
       "verses_sha256": "4e5cc72169a7a973dfd21fd8d1a5f68b58566673c4723f10136d26d5cfd4bbc1"
@@ -769,7 +769,7 @@
       "first_verse": 1,
       "last_verse": 46,
       "licence": "CC0-1.0",
-      "sha256": "dba38b3c28d79a02b99860df7e45734aceb3b309ed397691a330381bf89025c5",
+      "sha256": "0c288e95efa71a83ceaca12ce6131555469ae7a8748ddb5100a284fe04bba951",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/MAT/25.json",
       "verses": 46,
       "verses_sha256": "69023ec519a092f4eee059315357806cbca24fd1d67bce451acc1fcc8a802991"
@@ -781,7 +781,7 @@
       "first_verse": 1,
       "last_verse": 75,
       "licence": "CC0-1.0",
-      "sha256": "37f05b1ebc6f81a9c085dfd0db5b39a9cabb500dd89cd04437934919dcb87acb",
+      "sha256": "0b8f23703f2ffff0b859648e95c13ef973e1583a1ec0b3cd1c0d33d5001146ed",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/MAT/26.json",
       "verses": 75,
       "verses_sha256": "5896824377b7494d741df46b54a1f5e7580d886a2b246b3c350a88f29f53dd06"
@@ -805,7 +805,7 @@
       "first_verse": 1,
       "last_verse": 20,
       "licence": "CC0-1.0",
-      "sha256": "6248613f961c8d28e283df7480ddac9a232fe402cc3723e57398c21881a35f7a",
+      "sha256": "6acf3c6ac3087266b235c980fb73adb6e851e1fdd1093e9b7750abbd6ebf26db",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/MAT/28.json",
       "verses": 20,
       "verses_sha256": "dc0e9c8ebe2d7312fcbac249a2ccce79d21cc7e7cc799959197ecdb42f08998f"
@@ -829,7 +829,7 @@
       "first_verse": 1,
       "last_verse": 25,
       "licence": "CC0-1.0",
-      "sha256": "618f86e09b9fa67e91bb9e1d772340e19a13fa88c70c4419bf0ee3a8785082da",
+      "sha256": "4eb8ca7876b804c3ab29823a1287de69baad5780d07d7ddf374d2d050cee8e01",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/MAT/4.json",
       "verses": 25,
       "verses_sha256": "59e1b4c3e538a2d383ff605a83da721ede0209699ae9d15a964c3839989859ee"
@@ -841,7 +841,7 @@
       "first_verse": 1,
       "last_verse": 48,
       "licence": "CC0-1.0",
-      "sha256": "8064c2470fd1b0f36e968be7b6f191afa8b16ca2447e55ed246ecd88e6916b72",
+      "sha256": "7e9c4f5b81dc5a3fa1ee76511bf305a45bcd271bbde638ba1fe1c393b3f063f2",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/MAT/5.json",
       "verses": 48,
       "verses_sha256": "0b3a68f301253f84a5bf4fd7e8078255b63a8b7b8e3a086aef7909a5cb036db2"
@@ -853,7 +853,7 @@
       "first_verse": 1,
       "last_verse": 34,
       "licence": "CC0-1.0",
-      "sha256": "cf0b970b654d95ea8502702bbf48ad85333d8d3c447658eb8efa7366d50f3723",
+      "sha256": "576f1c9628a549ece3add38077913d61e134128b6227013ec31c50ebe122a89a",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/MAT/6.json",
       "verses": 34,
       "verses_sha256": "72287acc5a6a139c8024f3da7e4395cda7131334c6fe77fc5e33861d16aea33d"
@@ -865,7 +865,7 @@
       "first_verse": 1,
       "last_verse": 29,
       "licence": "CC0-1.0",
-      "sha256": "9a5c8cededce607865216e8767cd648195fe58a49e660ef56a8395db7a25b833",
+      "sha256": "8dcfd2510e972728c6c722fc2ec7f1bdec42ad7a78a3581407de9046441b36ef",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/MAT/7.json",
       "verses": 29,
       "verses_sha256": "a82f4ebe0f72f69df09abe714abb3ca4fc0864852d5aadea1d0a45a8ece55cb9"
@@ -877,7 +877,7 @@
       "first_verse": 1,
       "last_verse": 34,
       "licence": "CC0-1.0",
-      "sha256": "a402cc5cca845531b5fa35aa347dd8746afdd6779e35c7f57d3533dd8166eba1",
+      "sha256": "665348d22b72636dceaf147114dfb44364ad3706c775f330e9368abdf11a7003",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/MAT/8.json",
       "verses": 34,
       "verses_sha256": "eeee3cbefbd0990ee5a102d29f21711faaa388cea2d560d0b74e14262ef5866b"
@@ -889,7 +889,7 @@
       "first_verse": 1,
       "last_verse": 38,
       "licence": "CC0-1.0",
-      "sha256": "d2b6fb8641fd71cfd53bac13aed09a1319ee8ade6539d093058395789ede7943",
+      "sha256": "b885734a6042cd1c15b084b330994f0cfab051d5fd60e11939d141771d704be2",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/MAT/9.json",
       "verses": 38,
       "verses_sha256": "6c3718e17c76af20e7d006e0c55b5b6efd0667bbd8a1ca2e6e83cbd2a65be42b"
@@ -901,7 +901,7 @@
       "first_verse": 1,
       "last_verse": 45,
       "licence": "CC0-1.0",
-      "sha256": "d42d805e7fcd7b4d1cfc1c21ac628af6f41e5fe2cb3d08a781f72c9f6265e5c0",
+      "sha256": "d381a5f9049f1997971632f664d7e27a79faf6e3214f174e7062fa9ba39036e9",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/MRK/1.json",
       "verses": 45,
       "verses_sha256": "a76aec5c91296c651a3b5990a47651cce1eedadc33882655e426d9008ca33851"
@@ -913,7 +913,7 @@
       "first_verse": 1,
       "last_verse": 52,
       "licence": "CC0-1.0",
-      "sha256": "8e1e2b6c35dd3bd6a0603990cfb3b353b211c67e29219967a80bf3256adc4e53",
+      "sha256": "a3956bcc35e5cc5114361c2ea1e7f2e725587cc51729ab084b6ee100014fd3ae",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/MRK/10.json",
       "verses": 52,
       "verses_sha256": "d957045cfc17cfdb868a3f04ef5bcddf5f86a6da208a2cd678a41642b9eacb8d"
@@ -925,7 +925,7 @@
       "first_verse": 1,
       "last_verse": 33,
       "licence": "CC0-1.0",
-      "sha256": "43d7eb855825becac5cba098aa72f806fab16075da8dacfc9f448f5f723d80ad",
+      "sha256": "1b105430fc97723e814a1cd42efb282fa2e1c2f7e4bf31ff529b5ffac9cb5946",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/MRK/11.json",
       "verses": 33,
       "verses_sha256": "a97664eeec989a7fef42b580f8bf6bf5f2b010d8ff31671a7ade742e2b2cabe9"
@@ -937,7 +937,7 @@
       "first_verse": 1,
       "last_verse": 44,
       "licence": "CC0-1.0",
-      "sha256": "4fd52bab3862d7c0584c31e2df049e2f1d718a90242a8723e26d0d8d3f99f530",
+      "sha256": "19aca503ead70374912594c6e0909a91761829549bb3391f1fd552aa8d5177e6",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/MRK/12.json",
       "verses": 44,
       "verses_sha256": "9802e6d8b65f77d880fc6ab799a191b561ea08f8002e9ecbaae80991c26ad576"
@@ -961,7 +961,7 @@
       "first_verse": 1,
       "last_verse": 72,
       "licence": "CC0-1.0",
-      "sha256": "e3e03dc9446649b0b67395a1fb68c237134128c842e005e932d36ae31c383884",
+      "sha256": "5d4c1abdfb15236747503e1b2f1d2f2025f3f1729677c6ab514f25f7c65816e6",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/MRK/14.json",
       "verses": 72,
       "verses_sha256": "626338db2d90433adbba2fc9c289b8c28815ca63b4a631e8e58051f2d8656a4f"
@@ -985,7 +985,7 @@
       "first_verse": 1,
       "last_verse": 20,
       "licence": "CC0-1.0",
-      "sha256": "4c8c247648212fb83e61d4543cb022b131a3ba0151b83ca3decaf9f0e1adc2bf",
+      "sha256": "0139f6c0e9eb40589160b4c77505440f7e16f341abb1535537c674b8f2d5b8fa",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/MRK/16.json",
       "verses": 20,
       "verses_sha256": "9adb7eedef5dbb984ba14d78c674814ba53aeabed2266525e3cafa7fb0a04b7a"
@@ -997,7 +997,7 @@
       "first_verse": 1,
       "last_verse": 28,
       "licence": "CC0-1.0",
-      "sha256": "9581d469322e544e639806579d2338e789dd114a3ddf1ed549d6261c7b4ed339",
+      "sha256": "681d1579161202f2231dc8447edefc93c98dd72c103e99745758c98f4dfaaed6",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/MRK/2.json",
       "verses": 28,
       "verses_sha256": "2dae2707593418417af1055f8abf88e060f96f0885db7c69b108df18307bb198"
@@ -1009,7 +1009,7 @@
       "first_verse": 1,
       "last_verse": 35,
       "licence": "CC0-1.0",
-      "sha256": "ff81704d5bf401b7f870357d551fbde6fa99f3223b9e717c98f4b33ee0fdbd83",
+      "sha256": "efe66095182d8c955287e2f8b807a5c595c483153ebc95e35f9c1758f873853a",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/MRK/3.json",
       "verses": 35,
       "verses_sha256": "65a9ae83269ac38a65fa3219349341abc4d85b4483aa0de97d6e6dd3f877c535"
@@ -1021,7 +1021,7 @@
       "first_verse": 1,
       "last_verse": 40,
       "licence": "CC0-1.0",
-      "sha256": "56bd14c4fe0f70a28f952a46ac65724cae7c144266382a511400e15a73f388cf",
+      "sha256": "0c7ccb76591899ad5c98d261d93cb3237b90fc4e64e6042d0bfcc30ae00e1426",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/MRK/4.json",
       "verses": 40,
       "verses_sha256": "cbc4471e1a88da94d6dafef53512e23e993bd90aa0c7be549b3cd582f0403e29"
@@ -1033,7 +1033,7 @@
       "first_verse": 1,
       "last_verse": 43,
       "licence": "CC0-1.0",
-      "sha256": "2fd5919cccd1b4453cc1ef062415fa9856887b8f56e0fd3e4b807a23d8695c7a",
+      "sha256": "762a56d8999cb8d47edecf19f198712b7e5f232212e6406c13d62b4ca4ede30e",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/MRK/5.json",
       "verses": 43,
       "verses_sha256": "7ac71157f40fbe4c80075e50633845d75d8d86ab8d8d47e9e3d5e4658f7d199e"
@@ -1045,7 +1045,7 @@
       "first_verse": 1,
       "last_verse": 56,
       "licence": "CC0-1.0",
-      "sha256": "aeaac0318f2979c72adedee9b3f59905a7e67e3cc44bbc252f4c7ef6bdc43bd1",
+      "sha256": "dcb38d764ec01b27a6aa18b08fd0bc65b8223c87520c09ee47378bf62d368323",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/MRK/6.json",
       "verses": 56,
       "verses_sha256": "ab1d4b838b9fcfb118b56957ec0a096ea20625800b0332803c751b1a6078e702"
@@ -1057,7 +1057,7 @@
       "first_verse": 1,
       "last_verse": 37,
       "licence": "CC0-1.0",
-      "sha256": "0a7f3e4c88ec6a30d1132495c6138f13550f865d8bda6d89e41df5cfbda8172c",
+      "sha256": "71b3d356cf2b213556e9ee62b407c23886592b0fc092d5235b251e8856fb3fc8",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/MRK/7.json",
       "verses": 37,
       "verses_sha256": "3442f15eda86a0c66c82b5ec12751ffcbaeb358ec301854ae71ccb367e037cef"
@@ -1081,7 +1081,7 @@
       "first_verse": 1,
       "last_verse": 49,
       "licence": "CC0-1.0",
-      "sha256": "0983744461cb468e9cc1d8e240226da4fe47a8c44d5268efff46d82eee127d4b",
+      "sha256": "5ee62729027a8ee693fbd5f3f4505821ff60b31c51780d27f69fb324ae0dbbf8",
       "source_url": "https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/MRK/9.json",
       "verses": 49,
       "verses_sha256": "55ca429835e4460922e11ad3e6ee3ba16e832a2a391a5afaff9eb32fdbd5ff51"
