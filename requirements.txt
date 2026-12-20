@@ -1,0 +1,2 @@
+# Única dependencia externa en ejecución; el resto usa la biblioteca estándar.
+Pillow==13.0.0

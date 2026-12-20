@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+simulacion/
+simulacion-offline/
+referencias-verificadas.json
+diagnostico-cee.json
+*.tmp
+.DS_Store

@@ -1,44 +1,88 @@
 # San Lorenzo · calendario y Evangelio diario
 
-**Modo actual: simulación.** Los workflows instalados no invocan la publicación real ni requieren credenciales. No configurar la conexión de redes hasta terminar la validación.
+Preparación autónoma de las 80 celebraciones seleccionadas y de un Evangelio diario para San Lorenzo, Sevilla. Python 3.12; zona Europe/Madrid; sin IA durante la ejecución.
 
-## Sistema de preparación autónoma
-- Calendario parroquial: 80 celebraciones seleccionadas, fechas móviles y zona Europe/Madrid.
-- Referencias: Sevilla Siempre Adelante, Dominicos, Lecturas del Día; Vatican News y Opus Dei como respaldo de discrepancias. Se rechazan lecturas incompatibles. Las excepciones CEE documentadas se distinguen en los datos.
-- Reserva móvil: objetivo 365 días; dos renovaciones diarias, lotes de 28 y prioridad a fechas próximas. Se conservan datos ya validados durante cortes de red y se revisan las imágenes del día y de mañana.
-- Texto: frase breve extraída de una sección delimitada del artículo de Sevilla cuando existe y coincide la referencia. Respaldo: versión católica histórica Torres Amat, edición 1883-1884, transcripción CC0 de Emendatio; no equivale literalmente al leccionario actual. Se identifica siempre la procedencia. No hay generación de IA.
-- Imagen: fotografía del artículo actual de Sevilla, validada por dominio, formato, tamaño y resolución, con atribución. Si no está disponible, se genera localmente una tarjeta PNG de 1200×675 con la fecha y cita. No se reutilizan automáticamente fotografías de artículos antiguos ni se garantiza detectar fechas impresas dentro de una fotografía. Confirmar licencia y créditos concretos antes de publicar.
-- Integridad: fecha, referencia, longitud conservadora, identificador estable, hora local, SHA-256 de texto e imagen, ausencia de horarios duplicados. Escrituras coordinadas y reintentos de Git sin force-push.
-- Reserva local de capítulos de los cuatro Evangelios, con licencia e identidad verificadas. Los datos se guardan en `reserva/`.
-- Supervisión: `reserva/estado.json` informa de la cobertura total y consecutiva, referencias, capítulos y huecos. Una cobertura inferior a siete días provoca error visible en Actions. Las notificaciones dependen de la configuración de GitHub.
-- Pruebas: `python -m unittest -v` (requiere Pillow para las imágenes). `python preparar_publicaciones.py --horizon 7 --offline` y `python simular.py --offline` comprueban generación desde la reserva. Los ZIP de previsualizaciones se guardan como artefactos de Actions.
-- El importador anual de la CEE está en diagnóstico: no se usa como referencia automática hasta validar su cobertura y concordancia. Tampoco se ha automatizado todavía la totalidad del calendario particular de Sevilla.
-- El repositorio es público para utilizar ejecutores estándar gratuitos. GitHub puede cambiar condiciones, desactivar programaciones inactivas o retrasar ejecuciones. No se garantiza disponibilidad absoluta ni 365 días completos hasta que el informe lo confirme.
+**Estado: preparación y simulación.** Los workflows no conectan con Buffer ni Twitter, no publican mensajes y no necesitan sus credenciales. El antiguo publicador permanece fuera de la ejecución automática.
 
-Fuente bíblica de respaldo: https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/ (CC0-1.0).
-Fuente oficial nacional: https://www.conferenciaepiscopal.es/calendario-liturgico-pastoral-2026-2027/ .
+## Ver el resultado
 
-## Instrucciones originales (integración futura, no activar todavía)
+- [Estado de la reserva](reserva/estado.json): fechas cubiertas, días seguidos, capítulos, huecos y fecha de auditoría.
+- [Ejecuciones automáticas](https://github.com/quiquemachado5/sanlorenzo-twitter/actions/workflows/preparar-publicaciones.yml): abrir una ejecución terminada y descargar **plan-y-tarjetas**. Su archivo `simulacion/index.html` muestra textos, imágenes y horarios sin conexión; `plan.json` conserva el detalle verificable.
+- [Calendario de 2027](calendario-2027.json): las 80 entradas y sus traslados. Otros años se recalculan.
+- [Reglas y fuentes litúrgicas](docs/reglas-liturgicas.md).
+- [Concordancia de numeración bíblica](docs/versificacion.md).
 
-# San Lorenzo · calendario automático de X
+## Cómo se prepara cada día
 
-80 celebraciones seleccionadas. Python 3.12, sin dependencias externas. Por defecto solo simula, no publica. Las publicaciones son textos devocionales originales; no se incluyen fotografías sin autorización.
+1. Se comprueba la referencia con instituciones distintas. Sevilla Siempre Adelante tiene preferencia para la frase y foto de la fecha. Dominicos y Lecturas del Día aportan contraste; Vatican News y Opus Dei actúan como respaldo. Dos etiquetas CEE no cuentan como dos instituciones.
+2. El calendario anual CEE aporta fecha, lectura y contexto de la misa. Se contrasta antes de aceptarlo. Distingue procesión, Pasión, crismal, Cena del Señor, vigilia y misa del día. Una discrepancia publicada queda registrada.
+3. Las referencias aceptadas se guardan en una reserva móvil de **365 días**. Cada intento revisa hoy y mañana y avanza por los huecos futuros. Si una web falla, se conserva lo que ya estaba verificado.
+4. Se selecciona una frase literal y breve del Evangelio de Sevilla. Si no está disponible, se usa la edición católica histórica **Torres Amat 1883–1884**, transcrita por Emendatio bajo CC0. Se conservan los **89 capítulos completos** de los cuatro Evangelios. Esta traducción se identifica; no es el texto literal del leccionario español actual.
+5. Una concordancia entre numeración Vulgata y moderna controla capítulos, segmentos discontinuos, versículos unidos y límites parciales. No se inventan frases ni se recomponen versículos. Se comprueba el origen de la cita, además de su huella.
+6. La foto se valida y guarda con fecha, pasaje, origen, dimensiones y huella. Siempre se genera también una tarjeta propia de 1200×675. Si falla la foto, se usa la tarjeta. La caché permite reutilizar la foto correcta sin Internet y tiene retención y límite de tamaño.
+7. El plan combina Evangelio y celebraciones, comprueba identificadores, horarios y zona de Sevilla, y mantiene **280 caracteres como máximo, incluido el crédito de imagen**. Añade texto alternativo y una vista HTML autónoma.
 
-## Instalación
-1. Crear un repositorio privado vacío en https://github.com/new, llamado `sanlorenzo-twitter`. Extraer este ZIP y subir todos los archivos, incluida la carpeta oculta `.github`. Con Git desde la carpeta: `git init -b main`, `git add .`, `git commit -m "Calendario inicial"`, `git remote add origin URL_DEL_REPOSITORIO`, `git push -u origin main`.
-2. En Actions, ejecutar manualmente `Calendario parroquial`. Sin variables se limita a mostrar las próximas fechas.
-3. Crear cuenta gratuita en Buffer y conectar exclusivamente la cuenta @PqSanLorenzo. En Settings > API crear una clave con permisos de lectura de cuenta/canales/publicaciones y escritura de publicaciones.
-4. En Settings > Secrets and variables > Actions > Secrets del repositorio crear `BUFFER_API_KEY` con la clave. Nunca introducirla en el código ni compartirla por chat.
-5. Obtener el identificador de canal en el explorador API de Buffer: `query { account { organizations { id } } }`, después `query { channels(input: {organizationId: "ID"}) { id name service } }`. También se puede ejecutar `python publicar.py --channels` con la clave en una variable de entorno local. Crear variable de Actions `BUFFER_CHANNEL_ID` con el ID de X. El código exige que el nombre devuelto sea pqsanlorenzo; si Buffer devuelve un nombre visible distinto, verificar identidad antes de adaptar esa comprobación.
-6. Revisar calendario y textos. Crear variable `PUBLISH_ENABLED` con valor `true` para activar, y ejecutar manualmente el workflow. Verificar los resultados en la cola de Buffer. Para detener nuevas programaciones cambiarla a `false`; esto NO cancela publicaciones ya programadas en Buffer.
+La estructura habitual es:
 
-## Operación
-Cada día a las 04:17 UTC se buscan los próximos 10 días, se consulta la cola existente y se rellena hasta un máximo de 10 publicaciones, con horas locales 09:00, 12:00, 18:00 y 20:00. No se publica retroactivamente. La ejecución serializada y la comparación de fecha/texto reducen duplicados. Si hay error de red durante una mutación, el proceso falla y la siguiente ejecución consulta la cola antes de intentar de nuevo. Configurar notificaciones de fallos de Actions en GitHub. Revisar también los fallos de entrega en Buffer: este código no verifica la entrega final ni reprograma publicaciones fallidas. El cron puede sufrir retrasos o interrupciones. No se garantiza gratuidad permanente.
+```text
+📖 EVANGELIO DEL DÍA | DD/MM/AAAA
 
-## Calendario y excepciones
-`python calendario.py 2027` genera el calendario completo; `python -m unittest -v` verifica fechas y consistencia. `celebraciones.json` contiene las 80 entradas. `excepciones.json` admite correcciones por año e ID, por ejemplo `{"2028":{"inmaculada":"2028-12-08","corazon_maria":null}}` (solo ejemplo de formato, no calendario oficial). Null omite la publicación.
-Las fechas son de publicación devocional, no un ordo litúrgico completo: las memorias impedidas conservan un texto de recuerdo sin afirmar que sean la liturgia del día. San José, Anunciación, Inmaculada y Natividad de Juan Bautista tienen reglas de traslado aproximadas; comprobar disposiciones particulares de España y Sevilla, precedencias y dispensas extraordinarias. La coincidencia del Inmaculado Corazón con otra memoria y cambios de cultos locales requieren revisión. Corpus sevillano y Rocío siguen fechas tradicionales; no se afirman horarios concretos. Revisar anualmente el calendario CEE y archidiocesano. No hay un verificador remoto automático de dispensas.
+«Cita literal breve»
 
-Fuentes: https://www.conferenciaepiscopal.es/calendario-jornadas-colectas-iglesia-espana-2027/ ; https://developers.buffer.com/examples/create-scheduled-post.html ; https://developers.buffer.com/guides/posts-and-scheduling.html .
+Referencia bíblica
 
-La integración real no se ha probado con credenciales. Las tres variantes de texto alternan cabecera y cierre; la reflexión es estable. No hay generación de IA en ejecución ni uso de API de pago. 
+Procedencia del texto
+#EvangelioDelDía #PalabraViva
+Imagen: procedencia de la imagen
+```
+
+La hora habitual del Evangelio es 08:00 de Sevilla. La Vigilia Pascual se identifica en los datos y se sitúa a las 21:00; el Sábado Santo no tiene misa diurna. Son horarios editoriales, no anuncios del horario real de cultos.
+
+## Mantenimiento y recuperación
+
+El workflow principal se ejecuta a las **03:43, 05:43, 06:43, 07:43 y 14:43 UTC**, ante cambios de código y tras actualizar el calendario. Las horas sevillanas dependen del horario de verano.
+
+- Ejecuta pruebas, actualiza referencias, completa capítulos y prepara textos, imágenes y vista de siete días.
+- Regenera **31 días** en una copia temporal con la red aislada en Linux. Bloquea también sockets y procesos de red desde Python. El informe indica si el aislamiento del sistema operativo se aplicó.
+- Audita la reserva completa y guarda JSON, fotos y una copia `.bak` válida de cada almacén. Las escrituras son atómicas. Un archivo dañado se recupera del respaldo; dos copias dañadas producen un error, nunca una reserva vacía falsa.
+- Guarda avances con concurrencia única y reintentos, sin forzar main. Conserva los artefactos durante 14 días.
+
+La CEE se revisa semanalmente y se busca la siguiente edición cuando el horizonte la necesita. Una descarga fallida conserva la última edición válida. Las pruebas de los pull requests son de solo lectura.
+
+**Una ejecución verde acredita las comprobaciones necesarias de esa ejecución.** La reserva puede seguir ampliándose y aparecer como `building`; `ready` requiere todos los textos del horizonte. `texts_ready` y `posts_ready` cuentan textos preparados, nunca mensajes enviados. Un fallo de simulación, prueba sin red, salud o persistencia hace fallar el workflow. Las notificaciones dependen de la configuración habitual de GitHub; no se envían correos ni mensajes adicionales.
+
+## Comprobación local
+
+```bash
+python3 -m pip install -r requirements.txt
+python3 -m unittest -v
+python3 precargar_biblia.py --offline
+python3 preparar_publicaciones.py --horizon 365 --offline
+python3 simular.py --horizon 7
+python3 verificar_offline.py --horizon 31 --out simulacion-offline
+python3 salud.py
+python3 calendario.py 2027
+```
+
+El verificador sin conexión trabaja en una copia temporal y no recorta la reserva original. La prueba local con sockets bloqueados no afirma aislamiento Linux salvo que se ejecute en un espacio de red separado con `--require-netns`.
+
+## Calendario y límites
+
+Las 80 entradas son un calendario **editorial y devocional**: una memoria impedida puede conservar un recuerdo sin afirmar que sea la liturgia de la misa del día. Las lecturas se verifican por separado. Se calculan Pascua, Cuaresma, Semana Santa, Pentecostés, Corpus, Adviento y demás fechas móviles.
+
+Para San José, Anunciación, Natividad de san Juan Bautista e Inmaculada, una cabecera oficial anual inequívoca puede confirmar o corregir el cálculo y deja trazabilidad en `fuente_fecha`. Esto permite aplicar una dispensa publicada sin presuponer que se repita todos los años. `excepciones.json` tiene siempre la última prioridad; `null` omite una entrada expresamente. Los identificadores y fechas se validan.
+
+No se ha incorporado la totalidad del calendario propio de cada parroquia de Sevilla ni se puede anticipar una decisión eclesial futura todavía no publicada. Tampoco se determina el horario real de cultos, procesiones o romerías. Las fotografías siguen la autorización indicada por el responsable del proyecto y conservan sus créditos; no se garantiza detectar fechas impresas dentro de una foto.
+
+La reserva y las tarjetas permiten seguir preparando contenido durante una caída de las webs. No garantizan que GitHub ejecute siempre a una hora exacta, que una futura red social acepte todos los envíos o que las condiciones externas permanezcan gratuitas para siempre. GitHub documenta [retrasos y desactivación por inactividad](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule).
+
+## Procedencia
+
+- [Sevilla Siempre Adelante](https://www.archisevillasiempreadelante.org/).
+- [Calendario CEE 2026–2027](https://www.conferenciaepiscopal.es/calendario-liturgico-pastoral-2026-2027/).
+- [Jornadas CEE 2027](https://www.conferenciaepiscopal.es/calendario-jornadas-colectas-iglesia-espana-2027/).
+- [Torres Amat / Emendatio, CC0](https://emendatio.reverdin.eu/es/bibles/es-torres-amat-1884/).
+- La concordancia adaptada de STEP Bible/TVTMS lleva atribución y fuentes en [docs/versificacion.md](docs/versificacion.md).
+
+Las referencias, alternativas y discrepancias permanecen en `reserva/evangelios.json`; la edición nacional conserva también las páginas y cabeceras que dieron origen a cada dato.
+

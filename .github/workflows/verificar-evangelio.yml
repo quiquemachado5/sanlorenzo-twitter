@@ -1,24 +1,55 @@
-name: Verificar respaldo del Evangelio
+name: Verificar proyecto sin red
 on:
   workflow_dispatch:
-  push:
+  pull_request:
     paths:
-      - '.github/workflows/verificar-evangelio.yml'
-      - 'evangelio_referencias.py'
+      - '*.py'
+      - 'requirements.txt'
+      - 'celebraciones.json'
+      - 'excepciones.json'
+      - 'scripts/**'
+      - '.github/workflows/**'
+  push:
+    branches: [main]
+    paths:
+      - '*.py'
+      - 'requirements.txt'
+      - 'celebraciones.json'
+      - 'excepciones.json'
+      - 'scripts/**'
+      - '.github/workflows/**'
 permissions:
   contents: read
+concurrency:
+  group: verificacion-${{ github.ref }}
+  cancel-in-progress: true
+env:
+  PUBLISH_ENABLED: 'false'
+  PYTHONDONTWRITEBYTECODE: '1'
 jobs:
   comprobar:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           persist-credentials: false
-      - run: python3 evangelio_referencias.py 2026-12-12 7
-      - name: Guardar diagnóstico
-        if: always()
-        uses: actions/upload-artifact@v4
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
         with:
-          name: referencias-verificadas
-          path: referencias-verificadas.json
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install --retries 2 --timeout 20 -r requirements.txt
+      - name: Pruebas unitarias
+        run: python -m unittest -v
+      - name: Verificar reserva y plan sin acceso a red
+        run: |
+          TASK_PYTHON=$(command -v python)
+          sudo unshare --net --setgid "$(id -g)" --setuid "$(id -u)" -- "$TASK_PYTHON" verificar_offline.py --horizon 7 --out verificacion-offline --require-netns
+      - name: Guardar evidencia de la comprobación
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: verificacion-offline
+          path: verificacion-offline/
+          if-no-files-found: warn
+          retention-days: 14

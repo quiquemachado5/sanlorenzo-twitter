@@ -3,480 +3,1008 @@
     "id": "maria",
     "fecha": "2027-01-01",
     "hora": "2027-01-01T09:00:00+01:00",
-    "texto": "Santa María, Madre de Dios (2027)\n\nEncomendamos a María el nuevo año y pedimos que nos conduzca siempre a su Hijo.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Santa María, Madre de Dios (2027)\n\nEncomendamos a María el nuevo año y pedimos que nos conduzca siempre a su Hijo.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-01-01",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "paz",
     "fecha": "2027-01-01",
     "hora": "2027-01-01T12:00:00+01:00",
-    "texto": "Jornada Mundial de la Paz (2027)\n\nOremos por la paz, especialmente allí donde la guerra y la violencia causan sufrimiento.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Jornada Mundial de la Paz (2027)\n\nOremos por la paz, especialmente allí donde la guerra y la violencia causan sufrimiento.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-01-01",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "jornada",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "epifania",
     "fecha": "2027-01-06",
     "hora": "2027-01-06T09:00:00+01:00",
-    "texto": "Epifanía del Señor (2027)\n\nComo los Magos, salgamos al encuentro de Cristo y ofrezcámosle nuestra vida.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Epifanía del Señor (2027)\n\nComo los Magos, salgamos al encuentro de Cristo y ofrezcámosle nuestra vida.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-01-06",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "bautismo",
     "fecha": "2027-01-10",
     "hora": "2027-01-10T09:00:00+01:00",
-    "texto": "Bautismo del Señor (2027)\n\nRecordamos nuestro bautismo y renovamos el compromiso de vivir como hijos de Dios.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Bautismo del Señor (2027)\n\nRecordamos nuestro bautismo y renovamos el compromiso de vivir como hijos de Dios.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-01-10",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "spinola",
     "fecha": "2027-01-19",
     "hora": "2027-01-19T09:00:00+01:00",
-    "texto": "Beato Marcelo Spínola (2027)\n\nRecordamos al cardenal de los pobres y su ejemplo de servicio a la Iglesia de Sevilla.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Beato Marcelo Spínola (2027)\n\nRecordamos al cardenal de los pobres y su ejemplo de servicio a la Iglesia de Sevilla.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-01-19",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "palabra",
     "fecha": "2027-01-24",
     "hora": "2027-01-24T09:00:00+01:00",
-    "texto": "Domingo de la Palabra de Dios (2027)\n\nAbramos el corazón a la Escritura y dejemos que ilumine nuestra vida.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Domingo de la Palabra de Dios (2027)\n\nAbramos el corazón a la Escritura y dejemos que ilumine nuestra vida.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-01-24",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "jornada",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "candelaria",
     "fecha": "2027-02-02",
     "hora": "2027-02-02T09:00:00+01:00",
-    "texto": "Presentación del Señor y Candelaria (2027)\n\nCristo es luz para las naciones. Que su luz ilumine nuestros hogares.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Presentación del Señor y Candelaria (2027)\n\nCristo es luz para las naciones. Que su luz ilumine nuestros hogares.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-02-02",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "ceniza",
     "fecha": "2027-02-10",
     "hora": "2027-02-10T09:00:00+01:00",
-    "texto": "Miércoles de Ceniza (2027)\n\nComenzamos la Cuaresma con una llamada a la conversión, la oración y la caridad.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Miércoles de Ceniza (2027)\n\nComenzamos la Cuaresma con una llamada a la conversión, la oración y la caridad.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-02-10",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "enfermo",
     "fecha": "2027-02-11",
     "hora": "2027-02-11T09:00:00+01:00",
-    "texto": "Jornada Mundial del Enfermo (2027)\n\nRezamos por los enfermos, sus familias y quienes los cuidan.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Jornada Mundial del Enfermo (2027)\n\nRezamos por los enfermos, sus familias y quienes los cuidan.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-02-11",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "jornada",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "cuaresma1",
     "fecha": "2027-02-14",
     "hora": "2027-02-14T09:00:00+01:00",
-    "texto": "I Domingo de Cuaresma (2027)\n\nIniciamos el camino cuaresmal confiando en Dios ante las tentaciones.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "I Domingo de Cuaresma (2027)\n\nIniciamos el camino cuaresmal confiando en Dios ante las tentaciones.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-02-14",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "cuaresma2",
     "fecha": "2027-02-21",
     "hora": "2027-02-21T09:00:00+01:00",
-    "texto": "II Domingo de Cuaresma (2027)\n\nEscuchemos al Señor y caminemos con esperanza hacia la Pascua.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "II Domingo de Cuaresma (2027)\n\nEscuchemos al Señor y caminemos con esperanza hacia la Pascua.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-02-21",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "cuaresma3",
     "fecha": "2027-02-28",
     "hora": "2027-02-28T09:00:00+01:00",
-    "texto": "III Domingo de Cuaresma (2027)\n\nRenovemos nuestra conversión y nuestra entrega al prójimo.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "III Domingo de Cuaresma (2027)\n\nRenovemos nuestra conversión y nuestra entrega al prójimo.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-02-28",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "cuaresma4",
     "fecha": "2027-03-07",
     "hora": "2027-03-07T09:00:00+01:00",
-    "texto": "IV Domingo de Cuaresma (Laetare) (2027)\n\nLa alegría de la Pascua que se acerca sostiene nuestro camino de conversión.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "IV Domingo de Cuaresma (Laetare) (2027)\n\nLa alegría de la Pascua que se acerca sostiene nuestro camino de conversión.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-03-07",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "cuaresma5",
     "fecha": "2027-03-14",
     "hora": "2027-03-14T09:00:00+01:00",
-    "texto": "V Domingo de Cuaresma (2027)\n\nNos acercamos a la Pasión del Señor. Preparemos el corazón para acompañarlo.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "V Domingo de Cuaresma (2027)\n\nNos acercamos a la Pasión del Señor. Preparemos el corazón para acompañarlo.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-03-14",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "jose",
     "fecha": "2027-03-19",
     "hora": "2027-03-19T09:00:00+01:00",
-    "texto": "San José (2027)\n\nPedimos la intercesión del esposo de María, custodio de Jesús y ejemplo de fidelidad.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "San José (2027)\n\nPedimos la intercesión del esposo de María, custodio de Jesús y ejemplo de fidelidad.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-03-19",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": {
+      "tipo": "calendario_cee",
+      "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf",
+      "pagina_pdf": 129,
+      "paginas_pdf": [
+        129
+      ],
+      "url_pagina": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf#page=129",
+      "edicion": 2026,
+      "sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+      "cabecera": "19 0 VIERNES. SAN JOSÉ, ESPOSO DE LA BIENAVENTURADA"
+    }
   },
   {
     "id": "viernes_dolores",
     "fecha": "2027-03-19",
     "hora": "2027-03-19T12:00:00+01:00",
-    "texto": "Viernes de Dolores (2027)\n\nAcompañamos a María en su dolor y encomendamos a quienes atraviesan dificultades.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Viernes de Dolores (2027)\n\nAcompañamos a María en su dolor y encomendamos a quienes atraviesan dificultades.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-03-19",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "tradicion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "sabado_pasion",
     "fecha": "2027-03-20",
     "hora": "2027-03-20T09:00:00+01:00",
-    "texto": "Sábado de Pasión (2027)\n\nEn vísperas de Semana Santa, dispongamos el corazón para vivir los misterios de Cristo.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Sábado de Pasión (2027)\n\nEn vísperas de Semana Santa, dispongamos el corazón para vivir los misterios de Cristo.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-03-20",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "tradicion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "ramos",
     "fecha": "2027-03-21",
     "hora": "2027-03-21T09:00:00+01:00",
-    "texto": "Domingo de Ramos (2027)\n\nAclamamos a Cristo que entra en Jerusalén e iniciamos la Semana Santa.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Domingo de Ramos (2027)\n\nAclamamos a Cristo que entra en Jerusalén e iniciamos la Semana Santa.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-03-21",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "lunes_santo",
     "fecha": "2027-03-22",
     "hora": "2027-03-22T09:00:00+01:00",
-    "texto": "Lunes Santo (2027)\n\nAcompañemos al Señor en estos días de oración y recogimiento.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Lunes Santo (2027)\n\nAcompañemos al Señor en estos días de oración y recogimiento.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-03-22",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "martes_santo",
     "fecha": "2027-03-23",
     "hora": "2027-03-23T09:00:00+01:00",
-    "texto": "Martes Santo (2027)\n\nCaminamos con Cristo y encomendamos a la Hermandad del Dulce Nombre.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Martes Santo (2027)\n\nCaminamos con Cristo y encomendamos a la Hermandad del Dulce Nombre.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-03-23",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "miercoles_santo",
     "fecha": "2027-03-24",
     "hora": "2027-03-24T09:00:00+01:00",
-    "texto": "Miércoles Santo (2027)\n\nPreparemos el corazón para celebrar el misterio pascual con fe.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Miércoles Santo (2027)\n\nPreparemos el corazón para celebrar el misterio pascual con fe.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-03-24",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "jueves_santo",
     "fecha": "2027-03-25",
     "hora": "2027-03-25T09:00:00+01:00",
-    "texto": "Jueves Santo (2027)\n\nDamos gracias por la Eucaristía, el sacerdocio y el mandamiento del amor.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Jueves Santo (2027)\n\nDamos gracias por la Eucaristía, el sacerdocio y el mandamiento del amor.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-03-25",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "viernes_santo",
     "fecha": "2027-03-26",
     "hora": "2027-03-26T09:00:00+01:00",
-    "texto": "Viernes Santo (2027)\n\nContemplamos la cruz del Señor en silencio, oración y gratitud.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Viernes Santo (2027)\n\nContemplamos la cruz del Señor en silencio, oración y gratitud.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-03-26",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "sabado_santo",
     "fecha": "2027-03-27",
     "hora": "2027-03-27T09:00:00+01:00",
-    "texto": "Sábado Santo (2027)\n\nAcompañamos a María en la espera y confiamos en la promesa de la Resurrección.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Sábado Santo (2027)\n\nAcompañamos a María en la espera y confiamos en la promesa de la Resurrección.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-03-27",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "pascua",
     "fecha": "2027-03-28",
     "hora": "2027-03-28T09:00:00+02:00",
-    "texto": "Domingo de Resurrección (2027)\n\n¡Cristo ha resucitado! Aleluya. Su victoria sobre la muerte renueva nuestra esperanza.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Domingo de Resurrección (2027)\n\n¡Cristo ha resucitado! Aleluya. Su victoria sobre la muerte renueva nuestra esperanza.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-03-28",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "misericordia",
     "fecha": "2027-04-04",
     "hora": "2027-04-04T09:00:00+02:00",
-    "texto": "Domingo de la Divina Misericordia (2027)\n\nConfiemos en la misericordia de Cristo y practiquémosla con nuestros hermanos.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Domingo de la Divina Misericordia (2027)\n\nConfiemos en la misericordia de Cristo y practiquémosla con nuestros hermanos.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-04-04",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "anunciacion",
     "fecha": "2027-04-05",
     "hora": "2027-04-05T09:00:00+02:00",
-    "texto": "Anunciación del Señor (2027)\n\nEl sí de María nos invita a acoger con confianza la voluntad de Dios.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Anunciación del Señor (2027)\n\nEl sí de María nos invita a acoger con confianza la voluntad de Dios.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-03-25",
+    "trasladada": true,
+    "motivo_traslado": "Fecha de celebración confirmada en el calendario anual de la CEE.",
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": {
+      "tipo": "calendario_cee",
+      "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf",
+      "pagina_pdf": 159,
+      "paginas_pdf": [
+        159
+      ],
+      "url_pagina": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf#page=159",
+      "edicion": 2026,
+      "sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+      "cabecera": "5 LUNES. ANUNCIACIÓN DEL SEÑOR, solemnidad trasladada"
+    }
   },
   {
     "id": "pastor",
     "fecha": "2027-04-18",
     "hora": "2027-04-18T09:00:00+02:00",
-    "texto": "Domingo del Buen Pastor (2027)\n\nCristo conoce a sus ovejas. Rezamos por las vocaciones y por quienes sirven a la Iglesia.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Domingo del Buen Pastor (2027)\n\nCristo conoce a sus ovejas. Rezamos por las vocaciones y por quienes sirven a la Iglesia.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-04-18",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "jose_obrero",
     "fecha": "2027-05-01",
     "hora": "2027-05-01T09:00:00+02:00",
-    "texto": "San José Obrero (2027)\n\nEncomendamos a quienes trabajan y a quienes buscan empleo. Que el trabajo sea digno y fuente de servicio.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "San José Obrero (2027)\n\nEncomendamos a quienes trabajan y a quienes buscan empleo. Que el trabajo sea digno y fuente de servicio.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-05-01",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "mes_maria",
     "fecha": "2027-05-01",
     "hora": "2027-05-01T12:00:00+02:00",
-    "texto": "Mes de María (2027)\n\nComenzamos mayo poniendo nuestras familias bajo el amparo de la Virgen.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Mes de María (2027)\n\nComenzamos mayo poniendo nuestras familias bajo el amparo de la Virgen.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-05-01",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "devocion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "ascension",
     "fecha": "2027-05-09",
     "hora": "2027-05-09T09:00:00+02:00",
-    "texto": "Ascensión del Señor (2027)\n\nCristo asciende al Padre y nos envía a anunciar el Evangelio.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Ascensión del Señor (2027)\n\nCristo asciende al Padre y nos envía a anunciar el Evangelio.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-05-09",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "pentecostes",
     "fecha": "2027-05-16",
     "hora": "2027-05-16T09:00:00+02:00",
-    "texto": "Pentecostés (2027)\n\nVen, Espíritu Santo, y renueva los corazones de tu Iglesia.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Pentecostés (2027)\n\nVen, Espíritu Santo, y renueva los corazones de tu Iglesia.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-05-16",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "rocio",
     "fecha": "2027-05-16",
     "hora": "2027-05-16T12:00:00+02:00",
-    "texto": "Romería del Rocío (2027)\n\nEn Pentecostés encomendamos a la Virgen del Rocío a los peregrinos y a sus familias.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Romería del Rocío (2027)\n\nEn Pentecostés encomendamos a la Virgen del Rocío a los peregrinos y a sus familias.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-05-16",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "tradicion",
+    "advertencias": [
+      "Recuerdo de la romería el domingo de Pentecostés; no fija horarios ni día de salida de la procesión."
+    ],
+    "fuente_fecha": null
   },
   {
     "id": "madre_iglesia",
     "fecha": "2027-05-17",
     "hora": "2027-05-17T09:00:00+02:00",
-    "texto": "María, Madre de la Iglesia (2027)\n\nEncomendamos a María toda la comunidad cristiana.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "María, Madre de la Iglesia (2027)\n\nEncomendamos a María toda la comunidad cristiana.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-05-17",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "sacerdote",
     "fecha": "2027-05-20",
     "hora": "2027-05-20T09:00:00+02:00",
-    "texto": "Jesucristo, Sumo y Eterno Sacerdote (2027)\n\nDamos gracias por el sacerdocio de Cristo y rezamos por nuestros sacerdotes.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Jesucristo, Sumo y Eterno Sacerdote (2027)\n\nDamos gracias por el sacerdocio de Cristo y rezamos por nuestros sacerdotes.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-05-20",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "trinidad",
     "fecha": "2027-05-23",
     "hora": "2027-05-23T09:00:00+02:00",
-    "texto": "Santísima Trinidad (2027)\n\nGloria al Padre, al Hijo y al Espíritu Santo, un solo Dios en tres personas.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Santísima Trinidad (2027)\n\nGloria al Padre, al Hijo y al Espíritu Santo, un solo Dios en tres personas.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-05-23",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "auxiliadora",
     "fecha": "2027-05-24",
     "hora": "2027-05-24T09:00:00+02:00",
-    "texto": "María Auxiliadora (2027)\n\nAcudimos a María, auxilio de los cristianos, con confianza filial.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "María Auxiliadora (2027)\n\nAcudimos a María, auxilio de los cristianos, con confianza filial.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-05-24",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "devocion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "corpus_sevilla",
     "fecha": "2027-05-27",
     "hora": "2027-05-27T09:00:00+02:00",
-    "texto": "Corpus Christi en Sevilla (2027)\n\nSevilla honra tradicionalmente a Jesús Sacramentado en este jueves. Adoremos al Señor.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Corpus Christi en Sevilla (2027)\n\nSevilla honra tradicionalmente a Jesús Sacramentado en este jueves. Adoremos al Señor.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-05-27",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "tradicion",
+    "advertencias": [
+      "Jueves tradicional sevillano; la fecha del Corpus del calendario nacional se conserva por separado."
+    ],
+    "fuente_fecha": null
   },
   {
     "id": "corpus",
     "fecha": "2027-05-30",
     "hora": "2027-05-30T09:00:00+02:00",
-    "texto": "Corpus Christi (2027)\n\nDamos gracias por el don de Cristo presente en la Eucaristía.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Corpus Christi (2027)\n\nDamos gracias por el don de Cristo presente en la Eucaristía.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-05-30",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "caridad",
     "fecha": "2027-05-30",
     "hora": "2027-05-30T12:00:00+02:00",
-    "texto": "Día de la Caridad (2027)\n\nLa Eucaristía nos compromete con los pobres. Vivamos la caridad con hechos concretos.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Día de la Caridad (2027)\n\nLa Eucaristía nos compromete con los pobres. Vivamos la caridad con hechos concretos.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-05-30",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "jornada",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "visitacion",
     "fecha": "2027-05-31",
     "hora": "2027-05-31T09:00:00+02:00",
-    "texto": "Visitación de la Virgen María (2027)\n\nMaría sale al encuentro de Isabel. Aprendamos de ella a servir con alegría.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Visitación de la Virgen María (2027)\n\nMaría sale al encuentro de Isabel. Aprendamos de ella a servir con alegría.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-05-31",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "mes_corazon",
     "fecha": "2027-06-01",
     "hora": "2027-06-01T09:00:00+02:00",
-    "texto": "Mes del Sagrado Corazón de Jesús (2027)\n\nDediquemos este mes a contemplar el amor misericordioso de Cristo.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Mes del Sagrado Corazón de Jesús (2027)\n\nDediquemos este mes a contemplar el amor misericordioso de Cristo.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-06-01",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "devocion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "corazon",
     "fecha": "2027-06-04",
     "hora": "2027-06-04T09:00:00+02:00",
-    "texto": "Sagrado Corazón de Jesús (2027)\n\nEn el Corazón de Cristo encontramos amor, consuelo y misericordia.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Sagrado Corazón de Jesús (2027)\n\nEn el Corazón de Cristo encontramos amor, consuelo y misericordia.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-06-04",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "corazon_maria",
     "fecha": "2027-06-05",
     "hora": "2027-06-05T09:00:00+02:00",
-    "texto": "Inmaculado Corazón de María (2027)\n\nQue el corazón de María nos enseñe a guardar la palabra de Dios.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Inmaculado Corazón de María (2027)\n\nQue el corazón de María nos enseñe a guardar la palabra de Dios.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-06-05",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "antonio",
     "fecha": "2027-06-13",
     "hora": "2027-06-13T09:00:00+02:00",
-    "texto": "San Antonio de Padua (2027)\n\nQue su ejemplo de predicación y caridad nos acerque a los más necesitados.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "San Antonio de Padua (2027)\n\nQue su ejemplo de predicación y caridad nos acerque a los más necesitados.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-06-13",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "juan_bautista",
     "fecha": "2027-06-24",
     "hora": "2027-06-24T09:00:00+02:00",
-    "texto": "Natividad de San Juan Bautista (2027)\n\nQue sepamos preparar los caminos del Señor con humildad y conversión.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Natividad de San Juan Bautista (2027)\n\nQue sepamos preparar los caminos del Señor con humildad y conversión.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-06-24",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": {
+      "tipo": "calendario_cee",
+      "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf",
+      "pagina_pdf": 228,
+      "paginas_pdf": [
+        228
+      ],
+      "url_pagina": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf#page=228",
+      "edicion": 2026,
+      "sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+      "cabecera": "24 JUEVES. NATIVIDAD DE SAN JUAN BAUTISTA, solemnidad"
+    }
   },
   {
     "id": "pedro_pablo",
     "fecha": "2027-06-29",
     "hora": "2027-06-29T09:00:00+02:00",
-    "texto": "Santos Pedro y Pablo (2027)\n\nDamos gracias por el testimonio de los apóstoles y rezamos por la unidad de la Iglesia.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Santos Pedro y Pablo (2027)\n\nDamos gracias por el testimonio de los apóstoles y rezamos por la unidad de la Iglesia.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-06-29",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "carmen",
     "fecha": "2027-07-16",
     "hora": "2027-07-16T09:00:00+02:00",
-    "texto": "Nuestra Señora del Carmen (2027)\n\nEncomendamos a la Virgen del Carmen a las familias y a quienes viven del mar.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Nuestra Señora del Carmen (2027)\n\nEncomendamos a la Virgen del Carmen a las familias y a quienes viven del mar.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-07-16",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "santiago",
     "fecha": "2027-07-25",
     "hora": "2027-07-25T09:00:00+02:00",
-    "texto": "Santiago Apóstol (2027)\n\nPedimos la intercesión del patrón de España para caminar con firmeza en la fe.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Santiago Apóstol (2027)\n\nPedimos la intercesión del patrón de España para caminar con firmeza en la fe.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-07-25",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "ana_joaquin",
     "fecha": "2027-07-26",
     "hora": "2027-07-26T09:00:00+02:00",
-    "texto": "San Joaquín y Santa Ana (2027)\n\nRecordamos a los padres de María y rezamos especialmente por nuestros abuelos.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "San Joaquín y Santa Ana (2027)\n\nRecordamos a los padres de María y rezamos especialmente por nuestros abuelos.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-07-26",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "angeles",
     "fecha": "2027-08-02",
     "hora": "2027-08-02T09:00:00+02:00",
-    "texto": "Nuestra Señora de los Ángeles (2027)\n\nAcudimos a María y pedimos la gracia de vivir en paz y reconciliación.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Nuestra Señora de los Ángeles (2027)\n\nAcudimos a María y pedimos la gracia de vivir en paz y reconciliación.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-08-02",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "devocion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "transfiguracion",
     "fecha": "2027-08-06",
     "hora": "2027-08-06T09:00:00+02:00",
-    "texto": "Transfiguración del Señor (2027)\n\nContemplemos la gloria de Cristo y escuchemos su palabra.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Transfiguración del Señor (2027)\n\nContemplemos la gloria de Cristo y escuchemos su palabra.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-08-06",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "lorenzo",
     "fecha": "2027-08-10",
     "hora": "2027-08-10T09:00:00+02:00",
-    "texto": "San Lorenzo Mártir (2027)\n\nNuestro titular nos recuerda que la verdadera riqueza de la Iglesia está en los pobres. San Lorenzo, ruega por nosotros.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "San Lorenzo Mártir (2027)\n\nNuestro titular nos recuerda que la verdadera riqueza de la Iglesia está en los pobres. San Lorenzo, ruega por nosotros.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-08-10",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "asuncion",
     "fecha": "2027-08-15",
     "hora": "2027-08-15T09:00:00+02:00",
-    "texto": "Asunción de la Virgen María (2027)\n\nMaría elevada al cielo nos invita a vivir con esperanza en la resurrección.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Asunción de la Virgen María (2027)\n\nMaría elevada al cielo nos invita a vivir con esperanza en la resurrección.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-08-15",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "reyes",
     "fecha": "2027-08-15",
     "hora": "2027-08-15T12:00:00+02:00",
-    "texto": "Nuestra Señora de los Reyes (2027)\n\nEncomendamos Sevilla a nuestra patrona y pedimos su amparo maternal.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Nuestra Señora de los Reyes (2027)\n\nEncomendamos Sevilla a nuestra patrona y pedimos su amparo maternal.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-08-15",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "devocion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "reina",
     "fecha": "2027-08-22",
     "hora": "2027-08-22T09:00:00+02:00",
-    "texto": "Santa María Reina (2027)\n\nQue María nos enseñe a servir a Cristo con humildad y entrega.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Santa María Reina (2027)\n\nQue María nos enseñe a servir a Cristo con humildad y entrega.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-08-22",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "natividad_maria",
     "fecha": "2027-09-08",
     "hora": "2027-09-08T09:00:00+02:00",
-    "texto": "Natividad de la Virgen María (2027)\n\nDamos gracias por el nacimiento de aquella que sería Madre del Salvador.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Natividad de la Virgen María (2027)\n\nDamos gracias por el nacimiento de aquella que sería Madre del Salvador.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-09-08",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "dulce_nombre",
     "fecha": "2027-09-12",
     "hora": "2027-09-12T09:00:00+02:00",
-    "texto": "Dulce Nombre de María (2027)\n\nInvocamos con cariño el nombre de nuestra Madre y pedimos su intercesión.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Dulce Nombre de María (2027)\n\nInvocamos con cariño el nombre de nuestra Madre y pedimos su intercesión.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-09-12",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "cruz",
     "fecha": "2027-09-14",
     "hora": "2027-09-14T09:00:00+02:00",
-    "texto": "Exaltación de la Santa Cruz (2027)\n\nEn la cruz de Cristo encontramos el signo de su amor y nuestra esperanza.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Exaltación de la Santa Cruz (2027)\n\nEn la cruz de Cristo encontramos el signo de su amor y nuestra esperanza.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-09-14",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "dolores",
     "fecha": "2027-09-15",
     "hora": "2027-09-15T09:00:00+02:00",
-    "texto": "Nuestra Señora de los Dolores (2027)\n\nAcompañamos a María junto a la cruz y rezamos por quienes sufren.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Nuestra Señora de los Dolores (2027)\n\nAcompañamos a María junto a la cruz y rezamos por quienes sufren.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-09-15",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "arcangeles",
     "fecha": "2027-09-29",
     "hora": "2027-09-29T09:00:00+02:00",
-    "texto": "Santos Miguel, Gabriel y Rafael (2027)\n\nPedimos la protección de los santos arcángeles en nuestro camino de fe.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Santos Miguel, Gabriel y Rafael (2027)\n\nPedimos la protección de los santos arcángeles en nuestro camino de fe.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-09-29",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "pilar",
     "fecha": "2027-10-12",
     "hora": "2027-10-12T09:00:00+02:00",
-    "texto": "Nuestra Señora del Pilar (2027)\n\nQue la Virgen del Pilar sostenga nuestra fe y acompañe a los pueblos de España.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Nuestra Señora del Pilar (2027)\n\nQue la Virgen del Pilar sostenga nuestra fe y acompañe a los pueblos de España.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-10-12",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "domund",
     "fecha": "2027-10-24",
     "hora": "2027-10-24T09:00:00+02:00",
-    "texto": "DOMUND (2027)\n\nRezamos por los misioneros y por el anuncio del Evangelio en todos los pueblos.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "DOMUND (2027)\n\nRezamos por los misioneros y por el anuncio del Evangelio en todos los pueblos.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-10-24",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "jornada",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "santos",
     "fecha": "2027-11-01",
     "hora": "2027-11-01T09:00:00+01:00",
-    "texto": "Todos los Santos (2027)\n\nDamos gracias por quienes nos precedieron en la santidad y nos invitan a seguir a Cristo.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Todos los Santos (2027)\n\nDamos gracias por quienes nos precedieron en la santidad y nos invitan a seguir a Cristo.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-11-01",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "difuntos",
     "fecha": "2027-11-02",
     "hora": "2027-11-02T09:00:00+01:00",
-    "texto": "Fieles Difuntos (2027)\n\nElevamos nuestra oración por todos los difuntos, confiando en la misericordia del Señor.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Fieles Difuntos (2027)\n\nElevamos nuestra oración por todos los difuntos, confiando en la misericordia del Señor.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-11-02",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "diocesana",
     "fecha": "2027-11-07",
     "hora": "2027-11-07T09:00:00+01:00",
-    "texto": "Día de la Iglesia Diocesana (2027)\n\nDamos gracias por nuestra Iglesia de Sevilla y por quienes colaboran en su misión.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Día de la Iglesia Diocesana (2027)\n\nDamos gracias por nuestra Iglesia de Sevilla y por quienes colaboran en su misión.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-11-07",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "jornada",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "cristo_rey",
     "fecha": "2027-11-21",
     "hora": "2027-11-21T09:00:00+01:00",
-    "texto": "Cristo Rey del Universo (2027)\n\nReconocemos a Cristo como Rey y pedimos que su reino de justicia y paz crezca entre nosotros.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Cristo Rey del Universo (2027)\n\nReconocemos a Cristo como Rey y pedimos que su reino de justicia y paz crezca entre nosotros.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-11-21",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "presentacion_maria",
     "fecha": "2027-11-21",
     "hora": "2027-11-21T12:00:00+01:00",
-    "texto": "Presentación de la Virgen María (2027)\n\nAprendamos de María a entregar nuestra vida al Señor.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Presentación de la Virgen María (2027)\n\nAprendamos de María a entregar nuestra vida al Señor.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-11-21",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "adv1",
     "fecha": "2027-11-28",
     "hora": "2027-11-28T09:00:00+01:00",
-    "texto": "I Domingo de Adviento (2027)\n\nComenzamos el Adviento en vigilancia y esperanza. Ven, Señor Jesús.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "I Domingo de Adviento (2027)\n\nComenzamos el Adviento en vigilancia y esperanza. Ven, Señor Jesús.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-11-28",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "javier",
     "fecha": "2027-12-03",
     "hora": "2027-12-03T09:00:00+01:00",
-    "texto": "San Francisco Javier (2027)\n\nSu entrega misionera nos invita a anunciar el Evangelio con alegría.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "San Francisco Javier (2027)\n\nSu entrega misionera nos invita a anunciar el Evangelio con alegría.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-12-03",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "adv2",
     "fecha": "2027-12-05",
     "hora": "2027-12-05T09:00:00+01:00",
-    "texto": "II Domingo de Adviento (2027)\n\nPreparemos los caminos del Señor con gestos concretos de conversión.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "II Domingo de Adviento (2027)\n\nPreparemos los caminos del Señor con gestos concretos de conversión.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-12-05",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "inmaculada",
     "fecha": "2027-12-08",
     "hora": "2027-12-08T09:00:00+01:00",
-    "texto": "Inmaculada Concepción (2027)\n\nDamos gracias por María, llena de gracia, y pedimos que nos acerque a Jesús.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Inmaculada Concepción (2027)\n\nDamos gracias por María, llena de gracia, y pedimos que nos acerque a Jesús.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-12-08",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": {
+      "tipo": "calendario_cee",
+      "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf",
+      "pagina_pdf": 372,
+      "paginas_pdf": [
+        372
+      ],
+      "url_pagina": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf#page=372",
+      "edicion": 2026,
+      "sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+      "cabecera": "8 0 MIÉRCOLES. INMACULADA CONCEPCIÓN DE LA"
+    }
   },
   {
     "id": "adv3",
     "fecha": "2027-12-12",
     "hora": "2027-12-12T09:00:00+01:00",
-    "texto": "III Domingo de Adviento (Gaudete) (2027)\n\nAlegraos: el Señor está cerca. Compartamos esa alegría con los demás.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "III Domingo de Adviento (Gaudete) (2027)\n\nAlegraos: el Señor está cerca. Compartamos esa alegría con los demás.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-12-12",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "esperanza",
     "fecha": "2027-12-18",
     "hora": "2027-12-18T09:00:00+01:00",
-    "texto": "Nuestra Señora de la Esperanza (2027)\n\nEn la espera del nacimiento de Cristo, acudimos a María con esperanza.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Nuestra Señora de la Esperanza (2027)\n\nEn la espera del nacimiento de Cristo, acudimos a María con esperanza.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-12-18",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "devocion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "adv4",
     "fecha": "2027-12-19",
     "hora": "2027-12-19T09:00:00+01:00",
-    "texto": "IV Domingo de Adviento (2027)\n\nCon María, preparemos el corazón para acoger el nacimiento de Jesús.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "IV Domingo de Adviento (2027)\n\nCon María, preparemos el corazón para acoger el nacimiento de Jesús.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-12-19",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "nochebuena",
     "fecha": "2027-12-24",
     "hora": "2027-12-24T09:00:00+01:00",
-    "texto": "Nochebuena (2027)\n\nQue esta noche nuestros hogares acojan con alegría al Señor que viene.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Nochebuena (2027)\n\nQue esta noche nuestros hogares acojan con alegría al Señor que viene.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-12-24",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "tradicion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "navidad",
     "fecha": "2027-12-25",
     "hora": "2027-12-25T09:00:00+01:00",
-    "texto": "Natividad del Señor (2027)\n\nCristo ha nacido. Que la paz y la alegría de Belén lleguen a todos los hogares.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Natividad del Señor (2027)\n\nCristo ha nacido. Que la paz y la alegría de Belén lleguen a todos los hogares.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-12-25",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "familia",
     "fecha": "2027-12-26",
     "hora": "2027-12-26T09:00:00+01:00",
-    "texto": "Sagrada Familia (2027)\n\nEncomendamos a Jesús, María y José nuestras familias y nuestros hogares.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Sagrada Familia (2027)\n\nEncomendamos a Jesús, María y José nuestras familias y nuestros hogares.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-12-26",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "evangelista",
     "fecha": "2027-12-27",
     "hora": "2027-12-27T09:00:00+01:00",
-    "texto": "San Juan Evangelista (2027)\n\nQue el testimonio del discípulo amado nos enseñe a permanecer en el amor de Cristo.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "San Juan Evangelista (2027)\n\nQue el testimonio del discípulo amado nos enseñe a permanecer en el amor de Cristo.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-12-27",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   },
   {
     "id": "inocentes",
     "fecha": "2027-12-28",
     "hora": "2027-12-28T09:00:00+01:00",
-    "texto": "Santos Inocentes (2027)\n\nRezamos por los niños que sufren violencia, abandono o injusticia.\n\nParroquia de San Lorenzo Mártir."
+    "texto": "Santos Inocentes (2027)\n\nRezamos por los niños que sufren violencia, abandono o injusticia.\n\nParroquia de San Lorenzo Mártir.",
+    "fecha_original": "2027-12-28",
+    "trasladada": false,
+    "motivo_traslado": null,
+    "naturaleza": "celebracion",
+    "advertencias": [],
+    "fuente_fecha": null
   }
 ]

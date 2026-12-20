@@ -4,49 +4,80 @@ on:
   schedule:
     - cron: '15 2 * * 1'
   push:
+    branches: [main]
     paths:
       - '.github/workflows/calendario-cee.yml'
+      - 'cee_calendario.py'
+      - 'test_cee_calendario.py'
 permissions:
   contents: write
 concurrency:
   group: reserva-parroquial-escritura
   cancel-in-progress: false
+env:
+  PUBLISH_ENABLED: 'false'
 jobs:
   calendario:
+    if: github.repository == 'quiquemachado5/sanlorenzo-twitter' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           ref: main
           fetch-depth: 0
-      - name: Validar edición vigente
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --retries 2 --timeout 20 -r requirements.txt
+      - run: python -m unittest test_cee_calendario -v
+      - name: Extraer ediciones disponibles sin perder la última válida
         run: |
-          command -v pdftotext || (sudo apt-get update -qq && sudo apt-get install -y poppler-utils)
-          year=$(python3 -c 'from datetime import datetime; from zoneinfo import ZoneInfo; from cee_calendario import advent; d=datetime.now(ZoneInfo("Europe/Madrid")).date(); print(d.year if d>=advent(d.year) else d.year-1)')
-          python3 cee_calendario.py --year "$year" --output /tmp/cee-validado.json
-          python3 - <<'PY'
-          from pathlib import Path
-          from reserva_evangelios import load,save
-          p=Path('reserva/calendario-cee.json')
-          new=load(Path('/tmp/cee-validado.json'))
-          if not new or not all(v.get('validated') for v in new.values()):
-              raise SystemExit('No modificar la última edición válida')
-          old=load(p)
-          old.update(new)
-          save(old,p)
-          PY
-      - name: Persistir solo edición validada
-        run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add reserva/calendario-cee.json
-          if ! git diff --cached --quiet; then
-            git commit -m 'Actualizar calendario anual CEE contrastado'
-            for intento in 1 2 3 4; do
-              git pull --rebase
-              if git push; then exit 0; fi
-              sleep $((intento * 3))
-            done
-            exit 1
+          if ! command -v pdftotext >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y poppler-utils
           fi
+          python - <<'PY'
+          import datetime as dt
+          import os
+          from pathlib import Path
+          from zoneinfo import ZoneInfo
+          from urllib.error import HTTPError
+          from cee_calendario import advent, import_year
+          from reserva_evangelios import load, save
+          today = dt.datetime.now(ZoneInfo('Europe/Madrid')).date()
+          year = today.year if today >= advent(today.year) else today.year - 1
+          path = Path('reserva/calendario-cee.json')
+          data = load(path)
+          notes = []
+          wanted = [year]
+          covered = {key for edition in data.values() if isinstance(edition,dict) and edition.get('validated')
+                     for key in edition.get('rows',{})}
+          end = today + dt.timedelta(days=364)
+          if end.isoformat() not in covered:
+              wanted.append(year+1)
+          for edition_year in wanted:
+              try:
+                  result = import_year(edition_year)
+                  if not result.get('validated') or result.get('schema_version') != 2:
+                      raise ValueError('Edición sin validación independiente completa')
+                  data[str(edition_year)] = result
+                  save(data,path)
+                  notes.append(f'- Edición {edition_year}–{edition_year+1}: validada; {result["detected"]} fechas.')
+              except HTTPError as error:
+                  if error.code == 404 and edition_year > year:
+                      notes.append(f'- Edición {edition_year}–{edition_year+1}: todavía no publicada; se comprobará la próxima semana.')
+                  else:
+                      notes.append(f'- Edición {edition_year}: HTTP {error.code}; se mantiene la copia anterior.')
+              except Exception as error:
+                  notes.append(f'- Edición {edition_year}: {type(error).__name__}; se mantiene la copia anterior.')
+          message = '## Actualización oficial CEE\n\n' + '\n'.join(notes) + '\n'
+          print(message)
+          with Path(os.environ['GITHUB_STEP_SUMMARY']).open('a') as output:
+              output.write(message)
+          if not data.get(str(year),{}).get('validated'):
+              raise SystemExit('No hay edición vigente validada en la reserva')
+          PY
+      - name: Persistir ediciones contrastadas
+        if: always()
+        run: bash scripts/persistir_reserva.sh

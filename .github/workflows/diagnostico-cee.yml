@@ -1,38 +1,32 @@
 name: Diagnóstico calendario oficial CEE
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - '.github/workflows/diagnostico-cee.yml'
-      - 'cee_calendario.py'
 permissions:
   contents: read
 jobs:
   calendario:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           persist-credentials: false
-      - name: Extraer y contrastar calendario anual
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - name: Extraer edición vigente en un diagnóstico separado
         run: |
-          command -v pdftotext || (sudo apt-get update -qq && sudo apt-get install -y poppler-utils)
-          curl -fL --retry 2 --max-time 90 'https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf' -o calendario.pdf
-          pdftotext -layout calendario.pdf calendario.txt
-          python3 - <<'PY'
-          import re
-          from pathlib import Path
-          for n,p in enumerate(Path('calendario.txt').read_text(encoding='utf-8').split('\f')[:45],1):
-              for line in p.splitlines():
-                  if re.search(r'29.{0,30}(?:DOMINGO|ADVIENTO)|^\s*\d{1,2}.{0,12}(?:LUNES|DOMINGO|MARTES)|(?:NOVIEMBRE|DICIEMBRE).{0,6}\d',line,re.I):
-                      print(n,repr(line[:130]))
-          PY
-          python3 cee_calendario.py --year 2026 --output diagnostico-cee.json
-      - name: Conservar diagnóstico sin modificar la reserva
+          if ! command -v pdftotext >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y poppler-utils
+          fi
+          TASK_YEAR=$(python -c 'from datetime import datetime; from zoneinfo import ZoneInfo; from cee_calendario import advent; d=datetime.now(ZoneInfo("Europe/Madrid")).date(); print(d.year if d>=advent(d.year) else d.year-1)')
+          python cee_calendario.py --year "$TASK_YEAR" --output diagnostico-cee.json
+      - name: Guardar diagnóstico
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: calendario-cee
           path: diagnostico-cee.json
-          retention-days: 7
+          if-no-files-found: warn
+          retention-days: 14

@@ -1,29 +1,24 @@
 name: Calendario parroquial (simulación)
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - '.github/workflows/publicar.yml'
-      - 'calendario.py'
-      - 'test_calendario.py'
-      - 'celebraciones.json'
-      - 'excepciones.json'
-  schedule:
-    - cron: '17 4 * * *'
 permissions:
   contents: read
-concurrency:
-  group: calendario-parroquial
-  cancel-in-progress: false
 jobs:
   validar:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           persist-credentials: false
-      - run: python3 -m unittest test_calendario test_reserva -v
-      - run: python3 publicar.py --dry-run
-        env:
-          PUBLISH_ENABLED: 'false'
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - run: python -m unittest test_calendario -v
+      - name: Exportar las ochenta efemérides del año actual
+        run: python calendario.py > calendario.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: calendario-parroquial
+          path: calendario.json
+          retention-days: 14

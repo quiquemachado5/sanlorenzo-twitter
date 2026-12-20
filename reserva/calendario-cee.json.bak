@@ -1,0 +1,3662 @@
+{
+  "2026": {
+    "agree": 128,
+    "checked": 128,
+    "detected": 364,
+    "disagreements": [],
+    "expected": 364,
+    "populated": 361,
+    "rows": {
+      "2026-11-29": {
+        "candidates": [
+          "Mc 13, 33-37"
+        ],
+        "date": "2026-11-29",
+        "pages": [
+          30
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2026-11-30": {
+        "candidates": [
+          "Mt 4, 18-22"
+        ],
+        "date": "2026-11-30",
+        "pages": [
+          31
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2026-12-01": {
+        "candidates": [
+          "Lc 10, 21-24"
+        ],
+        "date": "2026-12-01",
+        "pages": [
+          32
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2026-12-02": {
+        "candidates": [
+          "Mt 15, 29-37"
+        ],
+        "date": "2026-12-02",
+        "pages": [
+          32
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2026-12-03": {
+        "candidates": [
+          "Mt 7, 21.24-27"
+        ],
+        "date": "2026-12-03",
+        "pages": [
+          33
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2026-12-04": {
+        "candidates": [
+          "Mt 9, 27-31"
+        ],
+        "date": "2026-12-04",
+        "pages": [
+          33
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2026-12-05": {
+        "candidates": [
+          "Mt 9, 35-10,1.5a.6-8"
+        ],
+        "date": "2026-12-05",
+        "pages": [
+          34
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2026-12-06": {
+        "candidates": [
+          "Mc 1, 1-8"
+        ],
+        "date": "2026-12-06",
+        "pages": [
+          35
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2026-12-07": {
+        "candidates": [
+          "Lc 5, 17-26"
+        ],
+        "date": "2026-12-07",
+        "pages": [
+          36
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2026-12-08": {
+        "candidates": [
+          "Lc 1, 26-38"
+        ],
+        "date": "2026-12-08",
+        "pages": [
+          37
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2026-12-09": {
+        "candidates": [
+          "Mt 11, 28-30"
+        ],
+        "date": "2026-12-09",
+        "pages": [
+          38
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2026-12-10": {
+        "candidates": [
+          "Mt 11, 11-15"
+        ],
+        "date": "2026-12-10",
+        "pages": [
+          39
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2026-12-11": {
+        "candidates": [
+          "Mt 11, 16-19"
+        ],
+        "date": "2026-12-11",
+        "pages": [
+          39
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2026-12-12": {
+        "candidates": [
+          "Mt 17, 10-13"
+        ],
+        "date": "2026-12-12",
+        "pages": [
+          40
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2026-12-13": {
+        "candidates": [
+          "Jn 1, 6-8.19-28"
+        ],
+        "date": "2026-12-13",
+        "pages": [
+          41
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2026-12-14": {
+        "candidates": [
+          "Mt 21, 23-27"
+        ],
+        "date": "2026-12-14",
+        "pages": [
+          42
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2026-12-15": {
+        "candidates": [
+          "Mt 21, 28-32"
+        ],
+        "date": "2026-12-15",
+        "pages": [
+          42
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2026-12-16": {
+        "candidates": [
+          "Lc 7, 19-23"
+        ],
+        "date": "2026-12-16",
+        "pages": [
+          43
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2026-12-17": {
+        "candidates": [
+          "Mt 1, 1-17"
+        ],
+        "date": "2026-12-17",
+        "pages": [
+          43
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2026-12-18": {
+        "candidates": [
+          "Mt 1, 18-24"
+        ],
+        "date": "2026-12-18",
+        "pages": [
+          44
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2026-12-19": {
+        "candidates": [
+          "Lc 1, 5-25"
+        ],
+        "date": "2026-12-19",
+        "pages": [
+          44
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2026-12-20": {
+        "candidates": [
+          "Lc 1, 26-38"
+        ],
+        "date": "2026-12-20",
+        "pages": [
+          45
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2026-12-21": {
+        "candidates": [
+          "Lc 1, 39-45"
+        ],
+        "date": "2026-12-21",
+        "pages": [
+          46
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2026-12-22": {
+        "candidates": [
+          "Lc 1, 46-56"
+        ],
+        "date": "2026-12-22",
+        "pages": [
+          46
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2026-12-23": {
+        "candidates": [
+          "Lc 1, 57-66"
+        ],
+        "date": "2026-12-23",
+        "pages": [
+          47
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2026-12-24": {
+        "candidates": [
+          "Lc 1, 67-79",
+          "Mt 1, 1-25"
+        ],
+        "date": "2026-12-24",
+        "pages": [
+          47,
+          51
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2026-12-25": {
+        "candidates": [
+          "Lc 2, 1-14",
+          "Lc 2, 15-20",
+          "Jn 1, 1-18"
+        ],
+        "date": "2026-12-25",
+        "pages": [
+          52,
+          53
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2026-12-26": {
+        "candidates": [
+          "Mt 10, 17-22"
+        ],
+        "date": "2026-12-26",
+        "pages": [
+          54
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2026-12-27": {
+        "candidates": [
+          "Lc 2, 22-40"
+        ],
+        "date": "2026-12-27",
+        "pages": [
+          55
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2026-12-28": {
+        "candidates": [
+          "Mt 2, 13-18"
+        ],
+        "date": "2026-12-28",
+        "pages": [
+          56
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2026-12-29": {
+        "candidates": [
+          "Lc 2, 22-35"
+        ],
+        "date": "2026-12-29",
+        "pages": [
+          57
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2026-12-30": {
+        "candidates": [
+          "Lc 2, 36-40"
+        ],
+        "date": "2026-12-30",
+        "pages": [
+          57
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2026-12-31": {
+        "candidates": [
+          "Jn 1, 1-18"
+        ],
+        "date": "2026-12-31",
+        "pages": [
+          58
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-01-01": {
+        "candidates": [
+          "Lc 2, 16-21"
+        ],
+        "date": "2027-01-01",
+        "pages": [
+          59
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-01-02": {
+        "candidates": [
+          "Jn 1, 19-28"
+        ],
+        "date": "2027-01-02",
+        "pages": [
+          60
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-01-03": {
+        "candidates": [
+          "Jn 1, 1-18"
+        ],
+        "date": "2027-01-03",
+        "pages": [
+          61
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-01-04": {
+        "candidates": [
+          "Jn 1, 35-42"
+        ],
+        "date": "2027-01-04",
+        "pages": [
+          62
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-01-05": {
+        "candidates": [
+          "Jn 1, 43-51"
+        ],
+        "date": "2027-01-05",
+        "pages": [
+          62
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-01-06": {
+        "candidates": [
+          "Mt 2, 1-12"
+        ],
+        "date": "2027-01-06",
+        "pages": [
+          63
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-01-07": {
+        "candidates": [
+          "Mt 4, 12-17.23-25"
+        ],
+        "date": "2027-01-07",
+        "pages": [
+          64
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-01-08": {
+        "candidates": [
+          "Mc 6, 34-44"
+        ],
+        "date": "2027-01-08",
+        "pages": [
+          65
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-01-09": {
+        "candidates": [
+          "Mc 6, 45-52"
+        ],
+        "date": "2027-01-09",
+        "pages": [
+          65
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-01-10": {
+        "candidates": [
+          "Mc 1, 7-11"
+        ],
+        "date": "2027-01-10",
+        "pages": [
+          66
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-01-11": {
+        "candidates": [
+          "Mc 1, 14-20"
+        ],
+        "date": "2027-01-11",
+        "pages": [
+          71
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-01-12": {
+        "candidates": [
+          "Mc 1, 21b-28"
+        ],
+        "date": "2027-01-12",
+        "pages": [
+          72
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-01-13": {
+        "candidates": [
+          "Mc 1, 29-39"
+        ],
+        "date": "2027-01-13",
+        "pages": [
+          73
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-01-14": {
+        "candidates": [
+          "Mc 1, 40-45"
+        ],
+        "date": "2027-01-14",
+        "pages": [
+          73
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-01-15": {
+        "candidates": [
+          "Mc 2, 1-12"
+        ],
+        "date": "2027-01-15",
+        "pages": [
+          74
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-01-16": {
+        "candidates": [
+          "Mc 2, 13-17"
+        ],
+        "date": "2027-01-16",
+        "pages": [
+          75
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-01-17": {
+        "candidates": [
+          "Jn 1, 35-42"
+        ],
+        "date": "2027-01-17",
+        "pages": [
+          76
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-01-18": {
+        "candidates": [
+          "Mc 2, 18-22"
+        ],
+        "date": "2027-01-18",
+        "pages": [
+          77
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-01-19": {
+        "candidates": [
+          "Mc 2, 23-28"
+        ],
+        "date": "2027-01-19",
+        "pages": [
+          78
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-01-20": {
+        "candidates": [
+          "Mc 3, 1-6"
+        ],
+        "date": "2027-01-20",
+        "pages": [
+          79
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-01-21": {
+        "candidates": [
+          "Mc 3, 7-12"
+        ],
+        "date": "2027-01-21",
+        "pages": [
+          80
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-01-22": {
+        "candidates": [
+          "Mc 3, 13-19"
+        ],
+        "date": "2027-01-22",
+        "pages": [
+          80
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-01-23": {
+        "candidates": [
+          "Mc 3, 20-21"
+        ],
+        "date": "2027-01-23",
+        "pages": [
+          81
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-01-24": {
+        "candidates": [
+          "Mc 1, 14-20"
+        ],
+        "date": "2027-01-24",
+        "pages": [
+          82
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-01-25": {
+        "candidates": [
+          "Mc 16, 15-18"
+        ],
+        "date": "2027-01-25",
+        "pages": [
+          83
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-01-26": {
+        "candidates": [
+          "Mc 3, 31-35"
+        ],
+        "date": "2027-01-26",
+        "pages": [
+          84
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-01-27": {
+        "candidates": [
+          "Mc 4, 1-20"
+        ],
+        "date": "2027-01-27",
+        "pages": [
+          84
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-01-28": {
+        "candidates": [
+          "Mc 4, 21-25"
+        ],
+        "date": "2027-01-28",
+        "pages": [
+          85
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-01-29": {
+        "candidates": [
+          "Mc 4, 26-34"
+        ],
+        "date": "2027-01-29",
+        "pages": [
+          86
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-01-30": {
+        "candidates": [
+          "Mc 4, 35-41"
+        ],
+        "date": "2027-01-30",
+        "pages": [
+          87
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-01-31": {
+        "candidates": [
+          "Mc 1, 21b-28"
+        ],
+        "date": "2027-01-31",
+        "pages": [
+          88
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-02-01": {
+        "candidates": [
+          "Mc 5, 1-20"
+        ],
+        "date": "2027-02-01",
+        "pages": [
+          89
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-02-02": {
+        "candidates": [
+          "Lc 2, 22-40"
+        ],
+        "date": "2027-02-02",
+        "pages": [
+          90
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-02-03": {
+        "candidates": [
+          "Mc 6, 1-6"
+        ],
+        "date": "2027-02-03",
+        "pages": [
+          91
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-02-04": {
+        "candidates": [
+          "Mc 6, 7-13"
+        ],
+        "date": "2027-02-04",
+        "pages": [
+          92
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-02-05": {
+        "candidates": [
+          "Mc 6, 14-29"
+        ],
+        "date": "2027-02-05",
+        "pages": [
+          92
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-02-06": {
+        "candidates": [
+          "Mc 6, 30-34"
+        ],
+        "date": "2027-02-06",
+        "pages": [
+          93
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-02-07": {
+        "candidates": [
+          "Mc 1, 29-39"
+        ],
+        "date": "2027-02-07",
+        "pages": [
+          94
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-02-08": {
+        "candidates": [
+          "Mc 6, 53-56"
+        ],
+        "date": "2027-02-08",
+        "pages": [
+          95
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-02-09": {
+        "candidates": [
+          "Mc 7, 1-13"
+        ],
+        "date": "2027-02-09",
+        "pages": [
+          96
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-02-10": {
+        "candidates": [
+          "Mt 6, 1-6.16-18"
+        ],
+        "date": "2027-02-10",
+        "pages": [
+          101
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-02-11": {
+        "candidates": [
+          "Lc 9, 22-25"
+        ],
+        "date": "2027-02-11",
+        "pages": [
+          102
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-02-12": {
+        "candidates": [
+          "Mt 9, 14-15"
+        ],
+        "date": "2027-02-12",
+        "pages": [
+          103
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-02-13": {
+        "candidates": [
+          "Lc 5, 27-32"
+        ],
+        "date": "2027-02-13",
+        "pages": [
+          104
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-02-14": {
+        "candidates": [
+          "Mc 1, 12-15"
+        ],
+        "date": "2027-02-14",
+        "pages": [
+          105
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-02-15": {
+        "candidates": [
+          "Mt 25, 31-46"
+        ],
+        "date": "2027-02-15",
+        "pages": [
+          106
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-02-16": {
+        "candidates": [
+          "Mt 6, 7-15"
+        ],
+        "date": "2027-02-16",
+        "pages": [
+          106
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-02-17": {
+        "candidates": [
+          "Lc 11, 29-32"
+        ],
+        "date": "2027-02-17",
+        "pages": [
+          107
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-02-18": {
+        "candidates": [
+          "Mt 7, 7-12"
+        ],
+        "date": "2027-02-18",
+        "pages": [
+          108
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-02-19": {
+        "candidates": [
+          "Mt 5, 20-26"
+        ],
+        "date": "2027-02-19",
+        "pages": [
+          108
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-02-20": {
+        "candidates": [
+          "Mt 5, 43-48"
+        ],
+        "date": "2027-02-20",
+        "pages": [
+          109
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-02-21": {
+        "candidates": [
+          "Mc 9, 2-10"
+        ],
+        "date": "2027-02-21",
+        "pages": [
+          110
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-02-22": {
+        "candidates": [
+          "Mt 16, 13-19"
+        ],
+        "date": "2027-02-22",
+        "pages": [
+          111
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-02-23": {
+        "candidates": [
+          "Mt 23, 1-12"
+        ],
+        "date": "2027-02-23",
+        "pages": [
+          112
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-02-24": {
+        "candidates": [
+          "Mt 20, 17-28"
+        ],
+        "date": "2027-02-24",
+        "pages": [
+          112
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-02-25": {
+        "candidates": [
+          "Lc 16, 19-31"
+        ],
+        "date": "2027-02-25",
+        "pages": [
+          113
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-02-26": {
+        "candidates": [
+          "Mt 21, 33-43.45-46"
+        ],
+        "date": "2027-02-26",
+        "pages": [
+          114
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-02-27": {
+        "candidates": [
+          "Lc 15, 1-3.11-32"
+        ],
+        "date": "2027-02-27",
+        "pages": [
+          115
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-02-28": {
+        "candidates": [
+          "Jn 2, 13-25"
+        ],
+        "date": "2027-02-28",
+        "pages": [
+          116
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-03-01": {
+        "candidates": [
+          "Lc 4, 24-30"
+        ],
+        "date": "2027-03-01",
+        "pages": [
+          117
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-03-02": {
+        "candidates": [
+          "Mt 18, 21-35"
+        ],
+        "date": "2027-03-02",
+        "pages": [
+          117
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-03-03": {
+        "candidates": [
+          "Mt 5, 17-19"
+        ],
+        "date": "2027-03-03",
+        "pages": [
+          118
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-03-04": {
+        "candidates": [
+          "Lc 11, 14-23"
+        ],
+        "date": "2027-03-04",
+        "pages": [
+          118
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-03-05": {
+        "candidates": [
+          "Mc 12, 28b-34"
+        ],
+        "date": "2027-03-05",
+        "pages": [
+          119
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-03-06": {
+        "candidates": [
+          "Lc 18, 9-14"
+        ],
+        "date": "2027-03-06",
+        "pages": [
+          119
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-03-07": {
+        "candidates": [
+          "Jn 3, 14-21"
+        ],
+        "date": "2027-03-07",
+        "pages": [
+          120
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-03-08": {
+        "candidates": [
+          "Jn 4, 43-54"
+        ],
+        "date": "2027-03-08",
+        "pages": [
+          121
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-03-09": {
+        "candidates": [
+          "Jn 5, 1-16"
+        ],
+        "date": "2027-03-09",
+        "pages": [
+          122
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-03-10": {
+        "candidates": [
+          "Jn 5, 17-30"
+        ],
+        "date": "2027-03-10",
+        "pages": [
+          122
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-03-11": {
+        "candidates": [
+          "Jn 5, 31-47"
+        ],
+        "date": "2027-03-11",
+        "pages": [
+          123
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-03-12": {
+        "candidates": [
+          "Jn 7, 1-2.10.25-30"
+        ],
+        "date": "2027-03-12",
+        "pages": [
+          123
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-03-13": {
+        "candidates": [
+          "Jn 7, 40-53"
+        ],
+        "date": "2027-03-13",
+        "pages": [
+          124
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-03-14": {
+        "candidates": [
+          "Jn 12, 20-33"
+        ],
+        "date": "2027-03-14",
+        "pages": [
+          125
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-03-15": {
+        "candidates": [
+          "Jn 8, 1-11"
+        ],
+        "date": "2027-03-15",
+        "pages": [
+          126
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-03-16": {
+        "candidates": [
+          "Jn 8, 21-30"
+        ],
+        "date": "2027-03-16",
+        "pages": [
+          126
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-03-17": {
+        "candidates": [
+          "Jn 8, 31-42"
+        ],
+        "date": "2027-03-17",
+        "pages": [
+          127
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-03-18": {
+        "candidates": [
+          "Jn 8, 51-59"
+        ],
+        "date": "2027-03-18",
+        "pages": [
+          128
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-03-19": {
+        "candidates": [
+          "Mt 1, 16.18-21.24a"
+        ],
+        "date": "2027-03-19",
+        "pages": [
+          129
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-03-20": {
+        "candidates": [
+          "Jn 11, 45-57"
+        ],
+        "date": "2027-03-20",
+        "pages": [
+          130
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-03-21": {
+        "candidates": [
+          "Mc 11, 1-10",
+          "Mc 14, 1-15,47"
+        ],
+        "date": "2027-03-21",
+        "pages": [
+          135
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-03-22": {
+        "candidates": [
+          "Jn 12, 1-11"
+        ],
+        "date": "2027-03-22",
+        "pages": [
+          137
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-03-23": {
+        "candidates": [
+          "Jn 13, 21-33.36-38"
+        ],
+        "date": "2027-03-23",
+        "pages": [
+          137
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-03-24": {
+        "candidates": [
+          "Mt 26, 14-25"
+        ],
+        "date": "2027-03-24",
+        "pages": [
+          138
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-03-25": {
+        "candidates": [
+          "Lc 4, 16-21",
+          "Jn 13, 1-15"
+        ],
+        "date": "2027-03-25",
+        "pages": [
+          138,
+          140
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-03-26": {
+        "candidates": [
+          "Jn 18, 1-19,42"
+        ],
+        "date": "2027-03-26",
+        "pages": [
+          142
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-03-27": {
+        "candidates": [
+          "Mt 28, 1-10"
+        ],
+        "date": "2027-03-27",
+        "pages": [
+          151
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-03-28": {
+        "candidates": [
+          "Jn 20, 1-9"
+        ],
+        "date": "2027-03-28",
+        "pages": [
+          153
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-03-29": {
+        "candidates": [
+          "Mt 28, 8-15"
+        ],
+        "date": "2027-03-29",
+        "pages": [
+          155
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-03-30": {
+        "candidates": [
+          "Jn 20, 11-18"
+        ],
+        "date": "2027-03-30",
+        "pages": [
+          155
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-03-31": {
+        "candidates": [
+          "Lc 24, 13-35"
+        ],
+        "date": "2027-03-31",
+        "pages": [
+          156
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-04-01": {
+        "candidates": [
+          "Lc 24, 35-48"
+        ],
+        "date": "2027-04-01",
+        "pages": [
+          156
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-04-02": {
+        "candidates": [
+          "Jn 21, 1-14"
+        ],
+        "date": "2027-04-02",
+        "pages": [
+          157
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-04-03": {
+        "candidates": [
+          "Mc 16, 9-15"
+        ],
+        "date": "2027-04-03",
+        "pages": [
+          157
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-04-04": {
+        "candidates": [
+          "Jn 20, 19-31"
+        ],
+        "date": "2027-04-04",
+        "pages": [
+          158
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-04-05": {
+        "candidates": [
+          "Lc 1, 26-38"
+        ],
+        "date": "2027-04-05",
+        "pages": [
+          159
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-04-06": {
+        "candidates": [
+          "Jn 3, 7b-15"
+        ],
+        "date": "2027-04-06",
+        "pages": [
+          160
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-04-07": {
+        "candidates": [
+          "Jn 3, 16-21"
+        ],
+        "date": "2027-04-07",
+        "pages": [
+          160
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-04-08": {
+        "candidates": [
+          "Jn 3, 31-36"
+        ],
+        "date": "2027-04-08",
+        "pages": [
+          161
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-04-09": {
+        "candidates": [
+          "Jn 6, 1-15"
+        ],
+        "date": "2027-04-09",
+        "pages": [
+          161
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-04-10": {
+        "candidates": [
+          "Jn 6, 16-21"
+        ],
+        "date": "2027-04-10",
+        "pages": [
+          162
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-04-11": {
+        "candidates": [
+          "Lc 24, 35-48"
+        ],
+        "date": "2027-04-11",
+        "pages": [
+          163
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-04-12": {
+        "candidates": [
+          "Jn 6, 22-29"
+        ],
+        "date": "2027-04-12",
+        "pages": [
+          164
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-04-13": {
+        "candidates": [
+          "Jn 6, 30-35"
+        ],
+        "date": "2027-04-13",
+        "pages": [
+          164
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-04-14": {
+        "candidates": [
+          "Jn 6, 35-40"
+        ],
+        "date": "2027-04-14",
+        "pages": [
+          165
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-04-15": {
+        "candidates": [
+          "Jn 6, 44-51"
+        ],
+        "date": "2027-04-15",
+        "pages": [
+          165
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-04-16": {
+        "candidates": [
+          "Jn 6, 52-59"
+        ],
+        "date": "2027-04-16",
+        "pages": [
+          166
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-04-17": {
+        "candidates": [
+          "Jn 6, 60-69"
+        ],
+        "date": "2027-04-17",
+        "pages": [
+          166
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-04-18": {
+        "candidates": [
+          "Jn 10, 11-18"
+        ],
+        "date": "2027-04-18",
+        "pages": [
+          167
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-04-19": {
+        "candidates": [
+          "Jn 10, 1-10"
+        ],
+        "date": "2027-04-19",
+        "pages": [
+          168
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-04-20": {
+        "candidates": [
+          "Jn 10, 22-30"
+        ],
+        "date": "2027-04-20",
+        "pages": [
+          168
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-04-21": {
+        "candidates": [
+          "Jn 12, 44-50"
+        ],
+        "date": "2027-04-21",
+        "pages": [
+          169
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-04-22": {
+        "candidates": [
+          "Jn 13, 16-20"
+        ],
+        "date": "2027-04-22",
+        "pages": [
+          170
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-04-23": {
+        "candidates": [
+          "Jn 14, 1-6"
+        ],
+        "date": "2027-04-23",
+        "pages": [
+          171
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-04-24": {
+        "candidates": [
+          "Jn 14, 7-14"
+        ],
+        "date": "2027-04-24",
+        "pages": [
+          172
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-04-25": {
+        "candidates": [
+          "Jn 15, 1-8"
+        ],
+        "date": "2027-04-25",
+        "pages": [
+          173
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-04-26": {
+        "candidates": [
+          "Mt 5, 13-16"
+        ],
+        "date": "2027-04-26",
+        "pages": [
+          174
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-04-27": {
+        "candidates": [
+          "Jn 14, 27-31a"
+        ],
+        "date": "2027-04-27",
+        "pages": [
+          175
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-04-28": {
+        "candidates": [
+          "Jn 15, 1-8"
+        ],
+        "date": "2027-04-28",
+        "pages": [
+          176
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-04-29": {
+        "candidates": [
+          "Mt 11, 25-30"
+        ],
+        "date": "2027-04-29",
+        "pages": [
+          177
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-04-30": {
+        "candidates": [
+          "Jn 15, 12-17"
+        ],
+        "date": "2027-04-30",
+        "pages": [
+          178
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-05-01": {
+        "candidates": [
+          "Jn 15, 18-21",
+          "Mt 13, 54-58"
+        ],
+        "date": "2027-05-01",
+        "pages": [
+          179
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-05-02": {
+        "candidates": [
+          "Jn 15, 9-17"
+        ],
+        "date": "2027-05-02",
+        "pages": [
+          180
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-05-03": {
+        "candidates": [
+          "Jn 14, 6-14"
+        ],
+        "date": "2027-05-03",
+        "pages": [
+          181
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-05-04": {
+        "candidates": [
+          "Jn 16, 5-11"
+        ],
+        "date": "2027-05-04",
+        "pages": [
+          182
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-05-05": {
+        "candidates": [
+          "Jn 16, 12-15"
+        ],
+        "date": "2027-05-05",
+        "pages": [
+          182
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-05-06": {
+        "candidates": [
+          "Jn 16, 16-20"
+        ],
+        "date": "2027-05-06",
+        "pages": [
+          183
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-05-07": {
+        "candidates": [
+          "Jn 16, 20-23a"
+        ],
+        "date": "2027-05-07",
+        "pages": [
+          184
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-05-08": {
+        "candidates": [
+          "Jn 16, 23b-28"
+        ],
+        "date": "2027-05-08",
+        "pages": [
+          184
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-05-09": {
+        "candidates": [
+          "Mc 16, 15-20"
+        ],
+        "date": "2027-05-09",
+        "pages": [
+          186
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-05-10": {
+        "candidates": [
+          "Jn 16, 29-33"
+        ],
+        "date": "2027-05-10",
+        "pages": [
+          187
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-05-11": {
+        "candidates": [
+          "Jn 17, 1-11a"
+        ],
+        "date": "2027-05-11",
+        "pages": [
+          188
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-05-12": {
+        "candidates": [
+          "Jn 17, 11b-19"
+        ],
+        "date": "2027-05-12",
+        "pages": [
+          189
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-05-13": {
+        "candidates": [
+          "Jn 17, 20-26"
+        ],
+        "date": "2027-05-13",
+        "pages": [
+          190
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-05-14": {
+        "candidates": [
+          "Jn 15, 9-17"
+        ],
+        "date": "2027-05-14",
+        "pages": [
+          191
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-05-15": {
+        "candidates": [
+          "Jn 21, 20-25",
+          "Jn 7, 37-39"
+        ],
+        "date": "2027-05-15",
+        "pages": [
+          192,
+          193
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-05-16": {
+        "candidates": [
+          "Jn 20, 19-23"
+        ],
+        "date": "2027-05-16",
+        "pages": [
+          194
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-05-17": {
+        "candidates": [
+          "Jn 19, 25-34"
+        ],
+        "date": "2027-05-17",
+        "pages": [
+          195
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-05-18": {
+        "candidates": [
+          "Mc 9, 30-37"
+        ],
+        "date": "2027-05-18",
+        "pages": [
+          196
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-05-19": {
+        "candidates": [
+          "Mc 9, 38-40"
+        ],
+        "date": "2027-05-19",
+        "pages": [
+          197
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-05-20": {
+        "candidates": [
+          "Mc 14, 12a.22-25"
+        ],
+        "date": "2027-05-20",
+        "pages": [
+          198
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-05-21": {
+        "candidates": [
+          "Mc 10, 1-12"
+        ],
+        "date": "2027-05-21",
+        "pages": [
+          199
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-05-22": {
+        "candidates": [
+          "Mc 10, 13-16"
+        ],
+        "date": "2027-05-22",
+        "pages": [
+          200
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-05-23": {
+        "candidates": [
+          "Mt 28, 16-20"
+        ],
+        "date": "2027-05-23",
+        "pages": [
+          201
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-05-24": {
+        "candidates": [
+          "Mc 10, 17-27"
+        ],
+        "date": "2027-05-24",
+        "pages": [
+          202
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-05-25": {
+        "candidates": [
+          "Mc 10, 28-31"
+        ],
+        "date": "2027-05-25",
+        "pages": [
+          203
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-05-26": {
+        "candidates": [
+          "Mc 10, 32-45"
+        ],
+        "date": "2027-05-26",
+        "pages": [
+          204
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-05-27": {
+        "candidates": [
+          "Mc 10, 46-52"
+        ],
+        "date": "2027-05-27",
+        "pages": [
+          204
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-05-28": {
+        "candidates": [
+          "Mc 11, 11-25"
+        ],
+        "date": "2027-05-28",
+        "pages": [
+          205
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-05-29": {
+        "candidates": [
+          "Mc 11, 27-33"
+        ],
+        "date": "2027-05-29",
+        "pages": [
+          206
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-05-30": {
+        "candidates": [
+          "Mc 14, 12-16.22-26"
+        ],
+        "date": "2027-05-30",
+        "pages": [
+          207
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-05-31": {
+        "candidates": [
+          "Lc 1, 39-56"
+        ],
+        "date": "2027-05-31",
+        "pages": [
+          209
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-06-01": {
+        "candidates": [
+          "Mc 12, 13-17"
+        ],
+        "date": "2027-06-01",
+        "pages": [
+          210
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-06-02": {
+        "candidates": [
+          "Mc 12, 18-27"
+        ],
+        "date": "2027-06-02",
+        "pages": [
+          211
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-06-03": {
+        "candidates": [
+          "Mc 12, 28b-34"
+        ],
+        "date": "2027-06-03",
+        "pages": [
+          212
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-06-04": {
+        "candidates": [
+          "Jn 19, 31-37"
+        ],
+        "date": "2027-06-04",
+        "pages": [
+          213
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-06-05": {
+        "candidates": [
+          "Lc 2, 41-51"
+        ],
+        "date": "2027-06-05",
+        "pages": [
+          214
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-06-06": {
+        "candidates": [
+          "Mc 3, 20-35"
+        ],
+        "date": "2027-06-06",
+        "pages": [
+          215
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-06-07": {
+        "candidates": [
+          "Mt 5, 1-12"
+        ],
+        "date": "2027-06-07",
+        "pages": [
+          216
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-06-08": {
+        "candidates": [
+          "Mt 5, 13-16"
+        ],
+        "date": "2027-06-08",
+        "pages": [
+          216
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-06-09": {
+        "candidates": [
+          "Mt 5, 17-19"
+        ],
+        "date": "2027-06-09",
+        "pages": [
+          217
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-06-10": {
+        "candidates": [
+          "Mt 5, 20-26"
+        ],
+        "date": "2027-06-10",
+        "pages": [
+          218
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-06-11": {
+        "candidates": [
+          "Mt 5, 27-32"
+        ],
+        "date": "2027-06-11",
+        "pages": [
+          218
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-06-12": {
+        "candidates": [
+          "Mt 5, 33-37"
+        ],
+        "date": "2027-06-12",
+        "pages": [
+          219
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-06-13": {
+        "candidates": [
+          "Mc 4, 26-34"
+        ],
+        "date": "2027-06-13",
+        "pages": [
+          220
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-06-14": {
+        "candidates": [
+          "Mt 5, 38-42"
+        ],
+        "date": "2027-06-14",
+        "pages": [
+          221
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-06-15": {
+        "candidates": [
+          "Mt 5, 43-48"
+        ],
+        "date": "2027-06-15",
+        "pages": [
+          221
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-06-16": {
+        "candidates": [
+          "Mt 6, 1-6.16-18"
+        ],
+        "date": "2027-06-16",
+        "pages": [
+          222
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-06-17": {
+        "candidates": [
+          "Mt 6, 7-15"
+        ],
+        "date": "2027-06-17",
+        "pages": [
+          223
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-06-18": {
+        "candidates": [
+          "Mt 6, 19-23"
+        ],
+        "date": "2027-06-18",
+        "pages": [
+          223
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-06-19": {
+        "candidates": [
+          "Mt 6, 24-34"
+        ],
+        "date": "2027-06-19",
+        "pages": [
+          224
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-06-20": {
+        "candidates": [
+          "Mc 4, 35-41"
+        ],
+        "date": "2027-06-20",
+        "pages": [
+          225
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-06-21": {
+        "candidates": [
+          "Mt 7, 1-5"
+        ],
+        "date": "2027-06-21",
+        "pages": [
+          226
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-06-22": {
+        "candidates": [
+          "Mt 7, 6.12-14"
+        ],
+        "date": "2027-06-22",
+        "pages": [
+          226
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-06-23": {
+        "candidates": [
+          "Mt 7, 15-20",
+          "Lc 1, 5-17"
+        ],
+        "date": "2027-06-23",
+        "pages": [
+          227,
+          228
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-06-24": {
+        "candidates": [
+          "Lc 1, 57-66.80"
+        ],
+        "date": "2027-06-24",
+        "pages": [
+          228
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-06-25": {
+        "candidates": [
+          "Mt 8, 1-4"
+        ],
+        "date": "2027-06-25",
+        "pages": [
+          229
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-06-26": {
+        "candidates": [
+          "Mt 8, 5-17"
+        ],
+        "date": "2027-06-26",
+        "pages": [
+          230
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-06-27": {
+        "candidates": [
+          "Mc 5, 21-43"
+        ],
+        "date": "2027-06-27",
+        "pages": [
+          231
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-06-28": {
+        "candidates": [
+          "Mt 8, 18-22",
+          "Jn 21, 15-19"
+        ],
+        "date": "2027-06-28",
+        "pages": [
+          232
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-06-29": {
+        "candidates": [
+          "Mt 16, 13-19"
+        ],
+        "date": "2027-06-29",
+        "pages": [
+          233
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-06-30": {
+        "candidates": [
+          "Mt 8, 28-34"
+        ],
+        "date": "2027-06-30",
+        "pages": [
+          234
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-07-01": {
+        "candidates": [
+          "Mt 9, 1-8"
+        ],
+        "date": "2027-07-01",
+        "pages": [
+          235
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-07-02": {
+        "candidates": [
+          "Mt 9, 9-13"
+        ],
+        "date": "2027-07-02",
+        "pages": [
+          235
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-07-03": {
+        "candidates": [
+          "Jn 20, 24-29"
+        ],
+        "date": "2027-07-03",
+        "pages": [
+          236
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-07-04": {
+        "candidates": [
+          "Mc 6, 1-6"
+        ],
+        "date": "2027-07-04",
+        "pages": [
+          237
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-07-05": {
+        "candidates": [
+          "Mt 9, 18-26"
+        ],
+        "date": "2027-07-05",
+        "pages": [
+          238
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-07-06": {
+        "candidates": [
+          "Mt 9, 32-38"
+        ],
+        "date": "2027-07-06",
+        "pages": [
+          239
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-07-07": {
+        "candidates": [
+          "Mt 10, 1-7"
+        ],
+        "date": "2027-07-07",
+        "pages": [
+          239
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-07-08": {
+        "candidates": [
+          "Mt 10, 7-15"
+        ],
+        "date": "2027-07-08",
+        "pages": [
+          240
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-07-09": {
+        "candidates": [
+          "Mt 10, 16-23"
+        ],
+        "date": "2027-07-09",
+        "pages": [
+          241
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-07-10": {
+        "candidates": [
+          "Mt 10, 24-33"
+        ],
+        "date": "2027-07-10",
+        "pages": [
+          242
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-07-11": {
+        "candidates": [
+          "Mc 6, 7-13"
+        ],
+        "date": "2027-07-11",
+        "pages": [
+          243
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-07-12": {
+        "candidates": [
+          "Mt 10, 34-11,1"
+        ],
+        "date": "2027-07-12",
+        "pages": [
+          244
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-07-13": {
+        "candidates": [
+          "Mt 11, 20-24"
+        ],
+        "date": "2027-07-13",
+        "pages": [
+          244
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-07-14": {
+        "candidates": [
+          "Mt 11, 25-27"
+        ],
+        "date": "2027-07-14",
+        "pages": [
+          245
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-07-15": {
+        "candidates": [
+          "Mt 11, 28-30"
+        ],
+        "date": "2027-07-15",
+        "pages": [
+          246
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-07-16": {
+        "candidates": [
+          "Mt 12, 1-8"
+        ],
+        "date": "2027-07-16",
+        "pages": [
+          247
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-07-17": {
+        "candidates": [
+          "Mt 12, 14-21"
+        ],
+        "date": "2027-07-17",
+        "pages": [
+          248
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-07-18": {
+        "candidates": [
+          "Mc 6, 30-34"
+        ],
+        "date": "2027-07-18",
+        "pages": [
+          249
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-07-19": {
+        "candidates": [
+          "Mt 12, 38-42"
+        ],
+        "date": "2027-07-19",
+        "pages": [
+          250
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-07-20": {
+        "candidates": [],
+        "date": "2027-07-20",
+        "pages": [],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-07-21": {
+        "candidates": [
+          "Mt 13, 1-9"
+        ],
+        "date": "2027-07-21",
+        "pages": [
+          251
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-07-22": {
+        "candidates": [
+          "Jn 20, 1-2.11-18"
+        ],
+        "date": "2027-07-22",
+        "pages": [
+          252
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-07-23": {
+        "candidates": [
+          "Jn 15, 1-8"
+        ],
+        "date": "2027-07-23",
+        "pages": [
+          253
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-07-24": {
+        "candidates": [
+          "Mt 13, 24-30"
+        ],
+        "date": "2027-07-24",
+        "pages": [
+          254
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-07-25": {
+        "candidates": [
+          "Mt 20, 20-28"
+        ],
+        "date": "2027-07-25",
+        "pages": [
+          255
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-07-26": {
+        "candidates": [
+          "Mt 13, 31-35"
+        ],
+        "date": "2027-07-26",
+        "pages": [
+          256
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-07-27": {
+        "candidates": [
+          "Mt 13, 36-43"
+        ],
+        "date": "2027-07-27",
+        "pages": [
+          257
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-07-28": {
+        "candidates": [
+          "Mt 13, 44-46"
+        ],
+        "date": "2027-07-28",
+        "pages": [
+          257
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-07-29": {
+        "candidates": [
+          "Jn 11, 19-27"
+        ],
+        "date": "2027-07-29",
+        "pages": [
+          258
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-07-30": {
+        "candidates": [
+          "Mt 13, 54-58"
+        ],
+        "date": "2027-07-30",
+        "pages": [
+          259
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-07-31": {
+        "candidates": [
+          "Mt 14, 1-12"
+        ],
+        "date": "2027-07-31",
+        "pages": [
+          260
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-08-01": {
+        "candidates": [
+          "Jn 6, 24-35"
+        ],
+        "date": "2027-08-01",
+        "pages": [
+          261
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-08-02": {
+        "candidates": [
+          "Mt 14, 13-21"
+        ],
+        "date": "2027-08-02",
+        "pages": [
+          262
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-08-03": {
+        "candidates": [
+          "Mt 14, 22-36"
+        ],
+        "date": "2027-08-03",
+        "pages": [
+          263
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-08-04": {
+        "candidates": [
+          "Mt 15, 21-28"
+        ],
+        "date": "2027-08-04",
+        "pages": [
+          263
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-08-05": {
+        "candidates": [
+          "Mt 16, 13-23"
+        ],
+        "date": "2027-08-05",
+        "pages": [
+          264
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-08-06": {
+        "candidates": [
+          "Mc 9, 2-10"
+        ],
+        "date": "2027-08-06",
+        "pages": [
+          265
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-08-07": {
+        "candidates": [
+          "Mt 17, 14-20"
+        ],
+        "date": "2027-08-07",
+        "pages": [
+          266
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-08-08": {
+        "candidates": [
+          "Jn 6, 41-51"
+        ],
+        "date": "2027-08-08",
+        "pages": [
+          267
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-08-09": {
+        "candidates": [
+          "Mt 25, 1-13"
+        ],
+        "date": "2027-08-09",
+        "pages": [
+          268
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-08-10": {
+        "candidates": [
+          "Jn 12, 24-26"
+        ],
+        "date": "2027-08-10",
+        "pages": [
+          269
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-08-11": {
+        "candidates": [
+          "Mt 18, 15-20"
+        ],
+        "date": "2027-08-11",
+        "pages": [
+          269
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-08-12": {
+        "candidates": [
+          "Mt 18, 21-19,1"
+        ],
+        "date": "2027-08-12",
+        "pages": [
+          270
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-08-13": {
+        "candidates": [
+          "Mt 19, 3-12"
+        ],
+        "date": "2027-08-13",
+        "pages": [
+          271
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-08-14": {
+        "candidates": [
+          "Mt 19, 13-15",
+          "Lc 11, 27-28"
+        ],
+        "date": "2027-08-14",
+        "pages": [
+          272
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-08-15": {
+        "candidates": [
+          "Lc 1, 39-56"
+        ],
+        "date": "2027-08-15",
+        "pages": [
+          273
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-08-16": {
+        "candidates": [
+          "Mt 19, 16-22"
+        ],
+        "date": "2027-08-16",
+        "pages": [
+          274
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-08-17": {
+        "candidates": [
+          "Mt 19, 23-30"
+        ],
+        "date": "2027-08-17",
+        "pages": [
+          274
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-08-18": {
+        "candidates": [
+          "Mt 20, 1-16"
+        ],
+        "date": "2027-08-18",
+        "pages": [
+          275
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-08-19": {
+        "candidates": [
+          "Mt 22, 1-14"
+        ],
+        "date": "2027-08-19",
+        "pages": [
+          276
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-08-20": {
+        "candidates": [
+          "Mt 22, 34-40"
+        ],
+        "date": "2027-08-20",
+        "pages": [
+          277
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-08-21": {
+        "candidates": [
+          "Mt 23, 1-12"
+        ],
+        "date": "2027-08-21",
+        "pages": [
+          277
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-08-22": {
+        "candidates": [
+          "Jn 6, 60-69"
+        ],
+        "date": "2027-08-22",
+        "pages": [
+          278
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-08-23": {
+        "candidates": [
+          "Mt 23, 13-22"
+        ],
+        "date": "2027-08-23",
+        "pages": [
+          279
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-08-24": {
+        "candidates": [
+          "Jn 1, 45-51"
+        ],
+        "date": "2027-08-24",
+        "pages": [
+          280
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-08-25": {
+        "candidates": [
+          "Mt 23, 27-32"
+        ],
+        "date": "2027-08-25",
+        "pages": [
+          280
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-08-26": {
+        "candidates": [
+          "Mt 24, 42-51"
+        ],
+        "date": "2027-08-26",
+        "pages": [
+          281
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-08-27": {
+        "candidates": [
+          "Mt 25, 1-13"
+        ],
+        "date": "2027-08-27",
+        "pages": [
+          282
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-08-28": {
+        "candidates": [
+          "Mt 25, 14-30"
+        ],
+        "date": "2027-08-28",
+        "pages": [
+          283
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-08-29": {
+        "candidates": [
+          "Mc 7, 1-8.14-15.21-23"
+        ],
+        "date": "2027-08-29",
+        "pages": [
+          284
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-08-30": {
+        "candidates": [
+          "Lc 4, 16-30"
+        ],
+        "date": "2027-08-30",
+        "pages": [
+          285
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-08-31": {
+        "candidates": [
+          "Lc 4, 31-37"
+        ],
+        "date": "2027-08-31",
+        "pages": [
+          286
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-09-01": {
+        "candidates": [
+          "Lc 4, 38-44"
+        ],
+        "date": "2027-09-01",
+        "pages": [
+          286
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-09-02": {
+        "candidates": [
+          "Lc 5, 1-11"
+        ],
+        "date": "2027-09-02",
+        "pages": [
+          287
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-09-03": {
+        "candidates": [
+          "Lc 5, 33-39"
+        ],
+        "date": "2027-09-03",
+        "pages": [
+          288
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-09-04": {
+        "candidates": [
+          "Lc 6, 1-5"
+        ],
+        "date": "2027-09-04",
+        "pages": [
+          289
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-09-05": {
+        "candidates": [
+          "Mc 7, 31-37"
+        ],
+        "date": "2027-09-05",
+        "pages": [
+          290
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-09-06": {
+        "candidates": [
+          "Lc 6, 6-11"
+        ],
+        "date": "2027-09-06",
+        "pages": [
+          291
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-09-07": {
+        "candidates": [
+          "Lc 6, 12-19"
+        ],
+        "date": "2027-09-07",
+        "pages": [
+          292
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-09-08": {
+        "candidates": [
+          "Mt 1, 1-16.18-23"
+        ],
+        "date": "2027-09-08",
+        "pages": [
+          292
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-09-09": {
+        "candidates": [
+          "Lc 6, 27-38"
+        ],
+        "date": "2027-09-09",
+        "pages": [
+          294
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-09-10": {
+        "candidates": [
+          "Lc 6, 39-42"
+        ],
+        "date": "2027-09-10",
+        "pages": [
+          295
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-09-11": {
+        "candidates": [
+          "Lc 6, 43-49"
+        ],
+        "date": "2027-09-11",
+        "pages": [
+          296
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-09-12": {
+        "candidates": [
+          "Mc 8, 27-35"
+        ],
+        "date": "2027-09-12",
+        "pages": [
+          297
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-09-13": {
+        "candidates": [
+          "Lc 7, 1-10"
+        ],
+        "date": "2027-09-13",
+        "pages": [
+          298
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-09-14": {
+        "candidates": [
+          "Jn 3, 13-17"
+        ],
+        "date": "2027-09-14",
+        "pages": [
+          298
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-09-15": {
+        "candidates": [
+          "Jn 19, 25-27"
+        ],
+        "date": "2027-09-15",
+        "pages": [
+          299
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-09-16": {
+        "candidates": [
+          "Lc 7, 36-50"
+        ],
+        "date": "2027-09-16",
+        "pages": [
+          300
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-09-17": {
+        "candidates": [
+          "Lc 8, 1-3"
+        ],
+        "date": "2027-09-17",
+        "pages": [
+          301
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-09-18": {
+        "candidates": [
+          "Lc 8, 4-15"
+        ],
+        "date": "2027-09-18",
+        "pages": [
+          302
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-09-19": {
+        "candidates": [
+          "Mc 9, 30-37"
+        ],
+        "date": "2027-09-19",
+        "pages": [
+          303
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-09-20": {
+        "candidates": [
+          "Lc 8, 16-18"
+        ],
+        "date": "2027-09-20",
+        "pages": [
+          304
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-09-21": {
+        "candidates": [
+          "Mt 9, 9-13"
+        ],
+        "date": "2027-09-21",
+        "pages": [
+          305
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-09-22": {
+        "candidates": [
+          "Lc 9, 1-6"
+        ],
+        "date": "2027-09-22",
+        "pages": [
+          306
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-09-23": {
+        "candidates": [
+          "Lc 9, 7-9"
+        ],
+        "date": "2027-09-23",
+        "pages": [
+          307
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-09-24": {
+        "candidates": [
+          "Lc 9, 18-22"
+        ],
+        "date": "2027-09-24",
+        "pages": [
+          308
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-09-25": {
+        "candidates": [
+          "Lc 9, 43b-45"
+        ],
+        "date": "2027-09-25",
+        "pages": [
+          309
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-09-26": {
+        "candidates": [
+          "Mc 9, 38-43.45.47-48"
+        ],
+        "date": "2027-09-26",
+        "pages": [
+          310
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-09-27": {
+        "candidates": [
+          "Lc 9, 46-50"
+        ],
+        "date": "2027-09-27",
+        "pages": [
+          311
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-09-28": {
+        "candidates": [
+          "Lc 9, 51-56"
+        ],
+        "date": "2027-09-28",
+        "pages": [
+          312
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-09-29": {
+        "candidates": [
+          "Jn 1, 47-51"
+        ],
+        "date": "2027-09-29",
+        "pages": [
+          313
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-09-30": {
+        "candidates": [
+          "Lc 10, 1-12"
+        ],
+        "date": "2027-09-30",
+        "pages": [
+          314
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-10-01": {
+        "candidates": [
+          "Lc 10, 13-16"
+        ],
+        "date": "2027-10-01",
+        "pages": [
+          314
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-10-02": {
+        "candidates": [
+          "Mt 18, 1-5.10"
+        ],
+        "date": "2027-10-02",
+        "pages": [
+          315
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-10-03": {
+        "candidates": [
+          "Mc 10, 2-16"
+        ],
+        "date": "2027-10-03",
+        "pages": [
+          316
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-10-04": {
+        "candidates": [
+          "Lc 10, 25-37"
+        ],
+        "date": "2027-10-04",
+        "pages": [
+          317
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-10-05": {
+        "candidates": [
+          "Mt 7, 7-11"
+        ],
+        "date": "2027-10-05",
+        "pages": [
+          317
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-10-06": {
+        "candidates": [
+          "Lc 11, 1-4"
+        ],
+        "date": "2027-10-06",
+        "pages": [
+          318
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-10-07": {
+        "candidates": [
+          "Lc 11, 5-13"
+        ],
+        "date": "2027-10-07",
+        "pages": [
+          319
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-10-08": {
+        "candidates": [
+          "Lc 11, 15-26"
+        ],
+        "date": "2027-10-08",
+        "pages": [
+          320
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-10-09": {
+        "candidates": [
+          "Lc 11, 27-28"
+        ],
+        "date": "2027-10-09",
+        "pages": [
+          321
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-10-10": {
+        "candidates": [
+          "Mc 10, 17-30"
+        ],
+        "date": "2027-10-10",
+        "pages": [
+          322
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-10-11": {
+        "candidates": [
+          "Lc 11, 29-32"
+        ],
+        "date": "2027-10-11",
+        "pages": [
+          323
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-10-12": {
+        "candidates": [
+          "Lc 11, 27-28"
+        ],
+        "date": "2027-10-12",
+        "pages": [
+          324
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-10-13": {
+        "candidates": [],
+        "date": "2027-10-13",
+        "pages": [],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-10-14": {
+        "candidates": [
+          "Lc 11, 47-54"
+        ],
+        "date": "2027-10-14",
+        "pages": [
+          326
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-10-15": {
+        "candidates": [
+          "Mt 11, 25-30"
+        ],
+        "date": "2027-10-15",
+        "pages": [
+          326
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-10-16": {
+        "candidates": [
+          "Lc 12, 8-12"
+        ],
+        "date": "2027-10-16",
+        "pages": [
+          327
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-10-17": {
+        "candidates": [
+          "Mc 10, 35-45"
+        ],
+        "date": "2027-10-17",
+        "pages": [
+          328
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-10-18": {
+        "candidates": [
+          "Lc 10, 1-9"
+        ],
+        "date": "2027-10-18",
+        "pages": [
+          329
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-10-19": {
+        "candidates": [
+          "Lc 12, 35-38"
+        ],
+        "date": "2027-10-19",
+        "pages": [
+          330
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-10-20": {
+        "candidates": [
+          "Lc 12, 39-48"
+        ],
+        "date": "2027-10-20",
+        "pages": [
+          331
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-10-21": {
+        "candidates": [
+          "Lc 12, 49-53"
+        ],
+        "date": "2027-10-21",
+        "pages": [
+          331
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-10-22": {
+        "candidates": [
+          "Lc 12, 54-59"
+        ],
+        "date": "2027-10-22",
+        "pages": [
+          332
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-10-23": {
+        "candidates": [
+          "Lc 13, 1-9"
+        ],
+        "date": "2027-10-23",
+        "pages": [
+          333
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-10-24": {
+        "candidates": [
+          "Mc 10, 46-52"
+        ],
+        "date": "2027-10-24",
+        "pages": [
+          334
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-10-25": {
+        "candidates": [
+          "Lc 13, 10-17"
+        ],
+        "date": "2027-10-25",
+        "pages": [
+          335
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-10-26": {
+        "candidates": [
+          "Lc 13, 18-21"
+        ],
+        "date": "2027-10-26",
+        "pages": [
+          336
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-10-27": {
+        "candidates": [
+          "Lc 13, 22-30"
+        ],
+        "date": "2027-10-27",
+        "pages": [
+          336
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-10-28": {
+        "candidates": [
+          "Lc 6, 12-19"
+        ],
+        "date": "2027-10-28",
+        "pages": [
+          337
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-10-29": {
+        "candidates": [
+          "Lc 14, 1-6"
+        ],
+        "date": "2027-10-29",
+        "pages": [
+          337
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-10-30": {
+        "candidates": [
+          "Lc 14, 1.7-11"
+        ],
+        "date": "2027-10-30",
+        "pages": [
+          338
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-10-31": {
+        "candidates": [
+          "Mc 12, 28b-34"
+        ],
+        "date": "2027-10-31",
+        "pages": [
+          339
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-11-01": {
+        "candidates": [
+          "Mt 5, 1-12a"
+        ],
+        "date": "2027-11-01",
+        "pages": [
+          340
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-11-02": {
+        "candidates": [],
+        "date": "2027-11-02",
+        "pages": [],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-11-03": {
+        "candidates": [
+          "Lc 14, 25-33"
+        ],
+        "date": "2027-11-03",
+        "pages": [
+          342
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-11-04": {
+        "candidates": [
+          "Lc 15, 1-10"
+        ],
+        "date": "2027-11-04",
+        "pages": [
+          342
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-11-05": {
+        "candidates": [
+          "Lc 16, 1-8"
+        ],
+        "date": "2027-11-05",
+        "pages": [
+          343
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-11-06": {
+        "candidates": [
+          "Lc 16, 9-15"
+        ],
+        "date": "2027-11-06",
+        "pages": [
+          344
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-11-07": {
+        "candidates": [
+          "Mc 12, 38-44"
+        ],
+        "date": "2027-11-07",
+        "pages": [
+          346
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-11-08": {
+        "candidates": [
+          "Lc 17, 1-6"
+        ],
+        "date": "2027-11-08",
+        "pages": [
+          347
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-11-09": {
+        "candidates": [
+          "Jn 2, 13-22"
+        ],
+        "date": "2027-11-09",
+        "pages": [
+          348
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-11-10": {
+        "candidates": [
+          "Lc 17, 11-19"
+        ],
+        "date": "2027-11-10",
+        "pages": [
+          349
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-11-11": {
+        "candidates": [
+          "Lc 17, 20-25"
+        ],
+        "date": "2027-11-11",
+        "pages": [
+          349
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-11-12": {
+        "candidates": [
+          "Lc 17, 26-37"
+        ],
+        "date": "2027-11-12",
+        "pages": [
+          350
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-11-13": {
+        "candidates": [
+          "Lc 18, 1-8"
+        ],
+        "date": "2027-11-13",
+        "pages": [
+          351
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-11-14": {
+        "candidates": [
+          "Mc 13, 24-32"
+        ],
+        "date": "2027-11-14",
+        "pages": [
+          352
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-11-15": {
+        "candidates": [
+          "Lc 18, 35-43"
+        ],
+        "date": "2027-11-15",
+        "pages": [
+          353
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-11-16": {
+        "candidates": [
+          "Lc 19, 1-10"
+        ],
+        "date": "2027-11-16",
+        "pages": [
+          354
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-11-17": {
+        "candidates": [
+          "Lc 19, 11-28"
+        ],
+        "date": "2027-11-17",
+        "pages": [
+          355
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-11-18": {
+        "candidates": [
+          "Lc 19, 41-44",
+          "Mt 14, 22-33"
+        ],
+        "date": "2027-11-18",
+        "pages": [
+          355,
+          356
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-11-19": {
+        "candidates": [
+          "Lc 19, 45-48"
+        ],
+        "date": "2027-11-19",
+        "pages": [
+          356
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-11-20": {
+        "candidates": [
+          "Lc 20, 27-40"
+        ],
+        "date": "2027-11-20",
+        "pages": [
+          357
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-11-21": {
+        "candidates": [
+          "Jn 18, 33b-37"
+        ],
+        "date": "2027-11-21",
+        "pages": [
+          358
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-11-22": {
+        "candidates": [
+          "Lc 21, 1-4"
+        ],
+        "date": "2027-11-22",
+        "pages": [
+          359
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-11-23": {
+        "candidates": [
+          "Lc 21, 5-11"
+        ],
+        "date": "2027-11-23",
+        "pages": [
+          359
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-11-24": {
+        "candidates": [
+          "Lc 21, 12-19"
+        ],
+        "date": "2027-11-24",
+        "pages": [
+          360
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-11-25": {
+        "candidates": [
+          "Lc 21, 20-28"
+        ],
+        "date": "2027-11-25",
+        "pages": [
+          361
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-11-26": {
+        "candidates": [
+          "Lc 21, 29-33"
+        ],
+        "date": "2027-11-26",
+        "pages": [
+          361
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "2027-11-27": {
+        "candidates": [
+          "Lc 21, 34-36"
+        ],
+        "date": "2027-11-27",
+        "pages": [
+          362
+        ],
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      }
+    },
+    "sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+    "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf",
+    "validated": true,
+    "year": 2026
+  }
+}
+

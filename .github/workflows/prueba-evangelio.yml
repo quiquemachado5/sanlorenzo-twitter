@@ -1,86 +1,28 @@
-name: Prueba Palabra Viva (sin publicar)
+name: Prueba de fuentes del Evangelio (sin publicar)
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - '.github/workflows/prueba-evangelio.yml'
 permissions:
   contents: read
 jobs:
   prueba:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
-      - name: Validar artículos, imágenes y formato
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - name: Contrastar la semana actual con las fuentes disponibles
         run: |
-          python3 - <<'PY'
-          import urllib.request, urllib.parse, datetime, re, json, html
-          from html.parser import HTMLParser
-          base='https://www.archisevillasiempreadelante.org'
-          def get(url):
-              req=urllib.request.Request(url,headers={'User-Agent':'SanLorenzoCalendar/1.0'})
-              with urllib.request.urlopen(req,timeout=25) as r:
-                  return r.read(10000000),r.url,r.headers.get_content_type()
-          class Parser(HTMLParser):
-              def __init__(self):
-                  super().__init__()
-                  self.meta={}
-                  self.links=[]
-                  self.headings=[]
-                  self.heading=None
-              def handle_starttag(self,tag,attrs):
-                  a=dict(attrs)
-                  if tag=='meta':
-                      self.meta[a.get('property',a.get('name',''))]=a.get('content','')
-                  if tag=='a' and a.get('href'): self.links.append(a['href'])
-                  if tag in ('h1','h2','h3','h4'): self.heading=''
-              def handle_data(self,data):
-                  if self.heading is not None: self.heading+=data
-              def handle_endtag(self,tag):
-                  if tag in ('h1','h2','h3','h4') and self.heading is not None:
-                      self.headings.append(self.heading.strip()); self.heading=None
-          def parse(url):
-              raw,final,_=get(url)
-              p=Parser();p.feed(raw.decode('utf-8','replace'))
-              return p,final
-          def find(day):
-              slug=day.strftime('%d-%m-%y')
-              urls=[base+'/palabraviva-'+slug+'/',base+'/palabra-viva-'+slug+'/']
-              errors=[]
-              for url in urls:
-                  try:
-                      p,final=parse(url)
-                      if slug in final and p.meta.get('og:image') and 'Evangelio' in p.meta.get('og:description',''): return p,final
-                  except Exception as e: errors.append(str(e))
-              for query in ['palabraviva '+slug,slug]:
-                  try:
-                      p,_=parse(base+'/?'+urllib.parse.urlencode({'s':query}))
-                      for link in dict.fromkeys(p.links):
-                          url=urllib.parse.urljoin(base,link)
-                          if urllib.parse.urlparse(url).hostname!=urllib.parse.urlparse(base).hostname or slug not in url: continue
-                          try:
-                              p,final=parse(url)
-                              if slug in final and p.meta.get('og:image') and 'Evangelio' in p.meta.get('og:description',''): return p,final
-                          except Exception as e: errors.append(str(e))
-                  except Exception as e: errors.append(str(e))
-              raise ValueError('No valid article: '+str(errors))
-          failures=0
-          for i in range(7):
-              day=datetime.date(2026,12,18)-datetime.timedelta(days=i)
-              try:
-                  p,url=find(day)
-                  desc=p.meta['og:description']
-                  m=re.search(r'Evangelio según san (Mateo|Marcos|Lucas|Juan)\s*\(([^)]+)\)',desc,re.I)
-                  if not m: raise ValueError('No citation')
-                  citation={'mateo':'Mt','marcos':'Mc','lucas':'Lc','juan':'Jn'}[m[1].lower()]+' '+m[2].strip()
-                  image=p.meta['og:image']
-                  data,_,mime=get(image)
-                  if not mime.startswith('image/') or len(data)<1024: raise ValueError('Invalid image')
-                  # Preview only: reference and link; no invented quotation.
-                  tweet='📖 EVANGELIO DEL DÍA | '+day.strftime('%d/%m/%Y')+'\n\n'+citation+'\n\nFuente: Sevilla Siempre Adelante\n'+url+'\n\n#EvangelioDelDía #PalabraViva'
-                  if len(tweet)>280: raise ValueError('Too long')
-                  print(json.dumps({'date':str(day),'url':url,'citation':citation,'image':image,'image_bytes':len(data),'headings':p.headings[:20],'preview':tweet},ensure_ascii=False))
-              except Exception as e:
-                  failures+=1
-                  print('FAIL',day,repr(e))
-          if failures: raise SystemExit(f'{failures} fechas no verificadas')
-          PY
+          TASK_START=$(python -c 'from datetime import datetime; from zoneinfo import ZoneInfo; print(datetime.now(ZoneInfo("Europe/Madrid")).date())')
+          python evangelio_referencias.py "$TASK_START" 7
+      - name: Conservar resultado sin modificar la reserva
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: referencias-verificadas
+          path: referencias-verificadas.json
+          if-no-files-found: warn
+          retention-days: 14
