@@ -20,7 +20,7 @@ from almacenamiento import read_json as read_store_json
 from calendario import fechas
 from evangelio_referencias import open_checked
 from reserva_evangelios import STORE, load
-from preparar_publicaciones import POSTS, BIBLE, CREDIT, credit_line, validate_post, weighted_length
+from preparar_publicaciones import POSTS, BIBLE, validate_post, weighted_length
 
 ROOT = Path(__file__).parent
 IMAGE_CACHE = ROOT / 'reserva' / 'imagenes'
@@ -85,7 +85,7 @@ def lines(draw, text, selected_font, width):
     return result
 
 
-def original_card(day, reference, quote, path, translation=CREDIT):
+def original_card(day, reference, quote, path):
     image = Image.new('RGB', (1200, 675), '#f8f2e7')
     draw = ImageDraw.Draw(image)
     draw.rectangle((0, 0, 1200, 16), fill='#a17c49')
@@ -108,7 +108,6 @@ def original_card(day, reference, quote, path, translation=CREDIT):
     while ref_size > 16 and draw.textlength(reference, font=font('DejaVuSans-Bold.ttf', ref_size)) > 1040:
         ref_size -= 1
     draw.text((600, 520), reference, font=font('DejaVuSans-Bold.ttf', ref_size), fill='#7b5836', anchor='mm')
-    draw.text((600, 561), credit_line(translation), font=font('DejaVuSans.ttf', 18), fill='#76654f', anchor='mm')
     draw.text((600, 603), 'PARROQUIA DE SAN LORENZO MÁRTIR · SEVILLA', font=font('DejaVuSans.ttf', 18), fill='#5b4b36', anchor='mm')
     output = io.BytesIO()
     image.save(output, 'PNG')
@@ -257,7 +256,7 @@ def prune_cache(start, cache=IMAGE_CACHE, max_bytes=CACHE_MAX_BYTES):
 
 def _alt_text(day, post, primary):
     if primary:
-        return (f"Imagen de Sevilla Siempre Adelante que acompaña al Evangelio del {day:%d/%m/%Y}. "
+        return (f"Imagen que acompaña al Evangelio del {day:%d/%m/%Y}. "
                 f"Lectura: {post['reference']}. Cita del texto: «{post['quote']}».")
     return (f"Tarjeta de fondo crema con una cruz y el Evangelio del {day:%d/%m/%Y}: "
             f"«{post['quote']}». {post['reference']}. Parroquia de San Lorenzo Mártir, Sevilla.")
@@ -285,11 +284,10 @@ def render_preview(plan, out, start, horizon, missing):
                     picture = f'<img src="data:{mime};base64,{encoded}" alt="{escape(post.get("alt_text", "Imagen del Evangelio"), quote=True)}" loading="lazy">'
             hour = post.get('hora', '')[11:16]
             label = 'Evangelio del día' if gospel else post.get('nombre', 'Celebración')
-            origin = post.get('image_origin') or 'Calendario parroquial'
             cards.append('<article class="card"><div class="card-head"><span>' + escape(label) +
                          '</span><time>' + escape(hour) + '</time></div>' + picture +
                          '<div class="body"><pre>' + escape(post.get('texto', '')) +
-                         '</pre><p class="origin">' + escape(origin) + '</p></div></article>')
+                         '</pre></div></article>')
         if day.isoformat() in missing:
             cards.insert(0, '<article class="pending"><strong>Evangelio pendiente</strong><p>Aún no hay un texto o una imagen verificable para este día.</p></article>')
         sections.append('<section><h2>' + escape(day.strftime('%d/%m/%Y')) + '</h2><div class="grid">' + ''.join(cards) + '</div></section>')
@@ -337,7 +335,7 @@ def build(start, horizon, out, offline=False, *, refs_path=STORE, posts_path=POS
             continue
         try:
             fallback = out / (key + '-propia.png')
-            original_card(day, post['reference'], post['quote'], fallback, post['translation'])
+            original_card(day, post['reference'], post['quote'], fallback)
             candidate = post.get('image_candidate')
             photo = cached_image(day, post['reference'], candidate, image_cache)
             if photo:
@@ -355,9 +353,9 @@ def build(start, horizon, out, offline=False, *, refs_path=STORE, posts_path=POS
                 _atomic(image, photo[0].read_bytes())
             origin = 'Sevilla Siempre Adelante' if primary else 'Tarjeta propia'
             image_credit = 'Sevilla Siempre Adelante' if primary else 'Parroquia de San Lorenzo Mártir'
-            final_text = post['texto'] + '\nImagen: ' + image_credit
+            final_text = post['texto']
             if weighted_length(final_text) > 280:
-                raise ValueError('Publicación con crédito supera la longitud permitida')
+                raise ValueError('Publicación supera la longitud permitida')
             result.append(dict(post, texto_base=post['texto'], texto=final_text,
                                sha256=hashlib.sha256(final_text.encode()).hexdigest(),
                                image_file=image.name, image_origin=origin, image_credit=image_credit,

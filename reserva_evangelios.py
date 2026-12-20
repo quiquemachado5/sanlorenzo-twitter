@@ -94,10 +94,9 @@ def _date_key(key):
 
 def preview(row,day):
     if not verified(row,day): raise ValueError('Reserva no validada para esa fecha')
-    url=row['sources'].get('Sevilla',row['sources'].get('Lecturas del Día',next(iter(row['sources'].values()))))['url']
-    text=f"📖 EVANGELIO DEL DÍA | {day:%d/%m/%Y}\n\n{row['reference']}\n\nLectura completa: {url}\n\n#EvangelioDelDía #PalabraViva"
-    if len(text)>280: raise ValueError('Longitud excedida')
-    return text
+    # Import here to reuse the public template without a module import cycle.
+    from preparar_publicaciones import gospel_post
+    return gospel_post(day, row, offline=True)['texto']
 
 def refresh(start,horizon,batch,path=STORE):
     if not 1 <= horizon <= 366 or not 1 <= batch <= 366:

@@ -48,7 +48,7 @@ class Publicaciones(unittest.TestCase):
             p=gospel_post(DAY,row,offline=True)
         self.assertEqual(p['quote'],phrase)
         self.assertEqual(p['translation'],LOCAL_CREDIT)
-        self.assertIn('Sevilla Siempre Adelante',p['texto'])
+        self.assertNotIn('Sevilla Siempre Adelante',p['texto'])
     def test_intervals(self):
         self.assertEqual(verse_candidates('Jn 1, 6-8.19-28')[2],list(range(6,9))+list(range(19,29)))
         self.assertEqual(verse_candidates('Lc 4, 14-22a')[2],list(range(14,22)))

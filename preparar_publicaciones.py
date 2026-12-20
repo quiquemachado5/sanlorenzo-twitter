@@ -1,7 +1,7 @@
 """Preparación autónoma de publicaciones. Sin redes sociales ni IA.
 
 La edición histórica Torres Amat (1883-1884), transcripción Emendatio CC0,
-se utiliza como respaldo textual y se identifica explícitamente.
+se utiliza como respaldo textual y se identifica en los metadatos.
 La numeración litúrgica se verifica por separado; no se usan versículos parciales.
 """
 import argparse
@@ -24,21 +24,12 @@ POSTS = ROOT / 'reserva' / 'publicaciones.json'
 API = 'https://emendatio.reverdin.eu/api/v1/bibles/es-torres-amat-1884/'
 CREDIT = 'Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)'
 LOCAL_CREDIT = 'Sevilla Siempre Adelante · Palabra Viva'
-MAX_IMAGE_CREDIT = 'Parroquia de San Lorenzo Mártir'
-GENERATOR_VERSION = 3
+GENERATOR_VERSION = 4
 
 
 def weighted_length(text):
     """Conservative X length; this format contains no shortened links."""
     return sum(1 if ord(char) <= 0x10ff else 2 for char in text)
-
-
-def credit_line(translation):
-    if translation == CREDIT:
-        return 'Biblia Torres Amat'
-    if translation == LOCAL_CREDIT:
-        return LOCAL_CREDIT
-    raise ValueError('Procedencia no reconocida')
 
 
 def local_quote(row):
@@ -131,13 +122,14 @@ def verse_candidates(ref):
 
 
 def _base_text(day, ref, quote, translation):
-    return (f'📖 EVANGELIO DEL DÍA | {day:%d/%m/%Y}\n\n«{quote}»\n\n{ref}\n\n'
-            f'{credit_line(translation)}\n#EvangelioDelDía #PalabraViva')
+    if translation not in (CREDIT, LOCAL_CREDIT):
+        raise ValueError('Procedencia no reconocida')
+    return f'📖 EVANGELIO DEL DÍA | {day:%d/%m/%Y}\n\n«{quote}»\n\n{ref}'
 
 
 def quote_budget(day, ref, translation=CREDIT):
-    reserved = '\nImagen: ' + MAX_IMAGE_CREDIT
-    return 280 - weighted_length(_base_text(day, ref, '', translation) + reserved)
+    # Keep quotations brief even though the public template has no source footer.
+    return min(112, 280 - weighted_length(_base_text(day, ref, '', translation)))
 
 
 def fit_quote(text, maximum):
@@ -223,8 +215,8 @@ def format_post(day, ref, quote, translation=CREDIT):
         raise ValueError('Cita vacía o inválida')
     parse_reference(ref)
     text = _base_text(day, ref, quote, translation)
-    if weighted_length(text + '\nImagen: ' + MAX_IMAGE_CREDIT) > 280:
-        raise ValueError('Longitud excedida incluyendo crédito de imagen')
+    if weighted_length(text) > 280:
+        raise ValueError('Longitud excedida')
     return text
 
 

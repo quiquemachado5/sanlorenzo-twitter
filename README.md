@@ -17,10 +17,10 @@ Preparación autónoma de las 80 celebraciones seleccionadas y de un Evangelio d
 1. Se comprueba la referencia con instituciones distintas. Sevilla Siempre Adelante tiene preferencia para la frase y foto de la fecha. Dominicos y Lecturas del Día aportan contraste; Vatican News y Opus Dei actúan como respaldo. Dos etiquetas CEE no cuentan como dos instituciones.
 2. El calendario anual CEE aporta fecha, lectura y contexto de la misa. Se contrasta antes de aceptarlo. Distingue procesión, Pasión, crismal, Cena del Señor, vigilia y misa del día. Una discrepancia publicada queda registrada.
 3. Las referencias aceptadas se guardan en una reserva móvil de **365 días**. Cada intento revisa hoy y mañana y avanza por los huecos futuros. Si una web falla, se conserva lo que ya estaba verificado.
-4. Se selecciona una frase literal y breve del Evangelio de Sevilla. Si no está disponible, se usa la edición católica histórica **Torres Amat 1883–1884**, transcrita por Emendatio bajo CC0. Se conservan los **89 capítulos completos** de los cuatro Evangelios. Esta traducción se identifica; no es el texto literal del leccionario español actual.
+4. Se selecciona una frase literal y breve del Evangelio de Sevilla. Si no está disponible, se usa la edición católica histórica **Torres Amat 1883–1884**, transcrita por Emendatio bajo CC0. Se conservan los **89 capítulos completos** de los cuatro Evangelios. Esta traducción se identifica en los metadatos; no es el texto literal del leccionario español actual.
 5. Una concordancia entre numeración Vulgata y moderna controla capítulos, segmentos discontinuos, versículos unidos y límites parciales. No se inventan frases ni se recomponen versículos. Se comprueba el origen de la cita, además de su huella.
 6. La foto se valida y guarda con fecha, pasaje, origen, dimensiones y huella. Siempre se genera también una tarjeta propia de 1200×675. Si falla la foto, se usa la tarjeta. La caché permite reutilizar la foto correcta sin Internet y tiene retención y límite de tamaño.
-7. El plan combina Evangelio y celebraciones, comprueba identificadores, horarios y zona de Sevilla, y mantiene **280 caracteres como máximo, incluido el crédito de imagen**. Añade texto alternativo y una vista HTML autónoma.
+7. El plan combina Evangelio y celebraciones, comprueba identificadores, horarios y zona de Sevilla, y mantiene **280 caracteres como máximo**. El texto público contiene solo encabezado, fecha, cita y referencia bíblica. Añade texto alternativo y una vista HTML autónoma; las fuentes, traducción y créditos se conservan en los metadatos internos.
 
 La estructura habitual es:
 
@@ -30,10 +30,6 @@ La estructura habitual es:
 «Cita literal breve»
 
 Referencia bíblica
-
-Procedencia del texto
-#EvangelioDelDía #PalabraViva
-Imagen: procedencia de la imagen
 ```
 
 La hora habitual del Evangelio es 08:00 de Sevilla. La Vigilia Pascual se identifica en los datos y se sitúa a las 21:00; el Sábado Santo no tiene misa diurna. Son horarios editoriales, no anuncios del horario real de cultos.
@@ -72,7 +68,7 @@ Las 80 entradas son un calendario **editorial y devocional**: una memoria impedi
 
 Para San José, Anunciación, Natividad de san Juan Bautista e Inmaculada, una cabecera oficial anual inequívoca puede confirmar o corregir el cálculo y deja trazabilidad en `fuente_fecha`. Esto permite aplicar una dispensa publicada sin presuponer que se repita todos los años. `excepciones.json` tiene siempre la última prioridad; `null` omite una entrada expresamente. Los identificadores y fechas se validan.
 
-No se ha incorporado la totalidad del calendario propio de cada parroquia de Sevilla ni se puede anticipar una decisión eclesial futura todavía no publicada. Tampoco se determina el horario real de cultos, procesiones o romerías. Las fotografías siguen la autorización indicada por el responsable del proyecto y conservan sus créditos; no se garantiza detectar fechas impresas dentro de una foto.
+No se ha incorporado la totalidad del calendario propio de cada parroquia de Sevilla ni se puede anticipar una decisión eclesial futura todavía no publicada. Tampoco se determina el horario real de cultos, procesiones o romerías. Las fotografías siguen la autorización indicada por el responsable del proyecto y sus créditos se conservan en los metadatos; no se garantiza detectar fechas impresas dentro de una foto.
 
 La reserva y las tarjetas permiten seguir preparando contenido durante una caída de las webs. No garantizan que GitHub ejecute siempre a una hora exacta, que una futura red social acepte todos los envíos o que las condiciones externas permanezcan gratuitas para siempre. GitHub documenta [retrasos y desactivación por inactividad](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule).
 

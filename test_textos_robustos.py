@@ -7,7 +7,7 @@ from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import patch
 from preparar_publicaciones import (
-    CREDIT, LOCAL_CREDIT, MAX_IMAGE_CREDIT, build, chapter, fit_quote,
+    CREDIT, LOCAL_CREDIT, build, chapter, fit_quote,
     format_post, gospel_post, quote_budget, quote_for, validate_post, weighted_length,
 )
 
@@ -48,12 +48,12 @@ class TextIntegrity(unittest.TestCase):
             with self.assertRaises(ValueError):
                 quote_for('Lc 7, 19a', cache, offline=True)
 
-    def test_image_credit_always_fits_for_primary_and_backup(self):
+    def test_clean_template_fits_for_primary_and_backup(self):
         for translation in (CREDIT, LOCAL_CREDIT):
             ref = 'Jn 18, 1-19, 42'
             quote = 'Esta frase sintética larga contiene palabras consecutivas suficientes para probar el ajuste de longitud.'
             chosen = fit_quote(quote, quote_budget(DAY, ref, translation))
-            final = format_post(DAY, ref, chosen, translation) + '\nImagen: ' + MAX_IMAGE_CREDIT
+            final = format_post(DAY, ref, chosen, translation)
             self.assertLessEqual(weighted_length(final), 280)
             if chosen != quote:
                 self.assertTrue(quote.startswith(chosen[:-1]))
@@ -109,7 +109,7 @@ class TextIntegrity(unittest.TestCase):
         post = gospel_post(DAY, row, offline=True)
         self.assertEqual(post['translation'], LOCAL_CREDIT)
         self.assertTrue(validate_post(DAY, row, post))
-        self.assertLessEqual(weighted_length(post['texto'] + '\nImagen: ' + MAX_IMAGE_CREDIT), 280)
+        self.assertLessEqual(weighted_length(post['texto']), 280)
 
     def test_short_offline_preview_does_not_delete_future_reserve(self):
         with TemporaryDirectory() as directory:
