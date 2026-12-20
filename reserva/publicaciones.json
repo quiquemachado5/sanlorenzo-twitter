@@ -43,11 +43,11 @@
     "fecha": "2026-12-20",
     "hora": "2026-12-20T08:00:00+01:00",
     "id": "evangelio-2026-12-20",
-    "image_candidate": null,
+    "image_candidate": "https://www.archisevillasiempreadelante.org/wp-content/uploads/2026/12/20-12-20.jpg",
     "image_fallback": "original-card",
-    "quote": "Y ahí tienes á tu parienta Elisabeth, que en su vejez ha concebido tambien un hijo:",
+    "quote": "He aquí la esclava del Señor; hágase en mí según tu palabra",
     "reference": "Lc 1, 26-38",
-    "sha256": "b5df8b7c2904579b8e50d2621cc1218acf9d713fec8a9baf27cff04958929f66",
+    "sha256": "aa1e9f6d5f085075f2c8a142f1754702530bd5a3f20aa5f74e4a60b293519812",
     "sources": {
       "CEE (calendario anual)": {
         "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
@@ -58,20 +58,21 @@
         "reference": "Lc 1, 26-38",
         "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
       },
-      "Dominicos": {
-        "image": null,
-        "reference": "Lc 1, 26-38",
-        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/20-12-2026/"
-      },
       "Lecturas del Día": {
         "image": null,
         "reference": "Lc 1, 26-38",
         "url": "https://lecturasdeldia.org/2026/12/20/"
+      },
+      "Sevilla": {
+        "image": "https://www.archisevillasiempreadelante.org/wp-content/uploads/2026/12/20-12-20.jpg",
+        "quote": "He aquí la esclava del Señor; hágase en mí según tu palabra",
+        "reference": "Lc 1, 26-38",
+        "url": "https://www.archisevillasiempreadelante.org/palabraviva-20-12-26/"
       }
     },
-    "texto": "📖 EVANGELIO DEL DÍA | 20/12/2026\n\n«Y ahí tienes á tu parienta Elisabeth, que en su vejez ha concebido tambien un hijo:»\n\nLc 1, 26-38\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
-    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
-    "verse": "Lc 1, 36"
+    "texto": "📖 EVANGELIO DEL DÍA | 20/12/2026\n\n«He aquí la esclava del Señor; hágase en mí según tu palabra»\n\nLc 1, 26-38\n\nSevilla Siempre Adelante · Palabra Viva\n#EvangelioDelDía #PalabraViva",
+    "translation": "Sevilla Siempre Adelante · Palabra Viva",
+    "verse": null
   },
   "2026-12-21": {
     "fecha": "2026-12-21",
@@ -83,6 +84,15 @@
     "reference": "Lc 1, 39-45",
     "sha256": "070f3f0d83d508f9a2c807c6e8b2ed2b052e1e4ee69b41759dcbd5063fc97d83",
     "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          46
+        ],
+        "reference": "Lc 1, 39-45",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
       "Dominicos": {
         "image": null,
         "reference": "Lc 1, 39-45",
@@ -5821,5 +5831,827 @@
     "texto": "📖 EVANGELIO DEL DÍA | 19/07/2027\n\n«así el Hijo del hombre estará tres dias, y tres noches en el seno de la tierra.»\n\nMt 12, 38-42\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
     "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
     "verse": "Mt 12, 40"
+  },
+  "2027-07-20": {
+    "fecha": "2027-07-20",
+    "hora": "2027-07-20T08:00:00+02:00",
+    "id": "evangelio-2027-07-20",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Mira que tu madre, y tus hermanos están allí fuera preguntando por tí.",
+    "reference": "Mt 12, 46-50",
+    "sha256": "02e886485a97bd651adbdf967edc1132f71be92be307338f8444c87d4e79dff0",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 12, 46-50",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/20-07-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 12, 46-50",
+        "url": "https://lecturasdeldia.org/2027/07/20/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 20/07/2027\n\n«Mira que tu madre, y tus hermanos están allí fuera preguntando por tí.»\n\nMt 12, 46-50\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 12, 47"
+  },
+  "2027-07-21": {
+    "fecha": "2027-07-21",
+    "hora": "2027-07-21T08:00:00+02:00",
+    "id": "evangelio-2027-07-21",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Otros granos cayeron entre espinas, y crecieron las espinas, y los sofocaron.",
+    "reference": "Mt 13, 1-9",
+    "sha256": "c90c412292cf4e5d39827d82019758f6c5a03fdf87ef767403106c625d6dca8d",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          251
+        ],
+        "reference": "Mt 13, 1-9",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 13, 1-9",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/21-07-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 13, 1-9",
+        "url": "https://lecturasdeldia.org/2027/07/21/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 21/07/2027\n\n«Otros granos cayeron entre espinas, y crecieron las espinas, y los sofocaron.»\n\nMt 13, 1-9\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 13, 7"
+  },
+  "2027-07-22": {
+    "fecha": "2027-07-22",
+    "hora": "2027-07-22T08:00:00+02:00",
+    "id": "evangelio-2027-07-22",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Se han llevado del sepulcro al Señor, y no sabemos dónde le han puesto.",
+    "reference": "Jn 20, 1-2.11-18",
+    "sha256": "cce1f53d499b7b827f6d89d66a547b1c1aee4f44736695881a8c490216364d2b",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          252
+        ],
+        "reference": "Jn 20, 1-2.11-18",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 20, 1-2.11-18",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/22-07-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 20, 1-2.11-18",
+        "url": "https://lecturasdeldia.org/2027/07/22/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 22/07/2027\n\n«Se han llevado del sepulcro al Señor, y no sabemos dónde le han puesto.»\n\nJn 20, 1-2.11-18\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 20, 2"
+  },
+  "2027-07-23": {
+    "fecha": "2027-07-23",
+    "hora": "2027-07-23T08:00:00+02:00",
+    "id": "evangelio-2027-07-23",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Al modo que el sarmiento no puede de suyo producir fruto, si no está unido con la vid:",
+    "reference": "Jn 15, 1-8",
+    "sha256": "9172430c5dcef5142fe0c7d46cdcb5d616bc368656e3f13ccbcc3addc04552f0",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          253
+        ],
+        "reference": "Jn 15, 1-8",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 15, 1-8",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/23-07-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 15, 1-8",
+        "url": "https://lecturasdeldia.org/2027/07/23/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 23/07/2027\n\n«Al modo que el sarmiento no puede de suyo producir fruto, si no está unido con la vid:»\n\nJn 15, 1-8\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 15, 4"
+  },
+  "2027-07-24": {
+    "fecha": "2027-07-24",
+    "hora": "2027-07-24T08:00:00+02:00",
+    "id": "evangelio-2027-07-24",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Estando ya el trigo en yerba, y apuntando la espiga, descubrióse asimismo la zizaña.",
+    "reference": "Mt 13, 24-30",
+    "sha256": "530b571c52fa4d78312c8c5b144ef83f8d00e09e2d28fb74e644eab40a51eb1f",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          254
+        ],
+        "reference": "Mt 13, 24-30",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 13, 24-30",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/24-07-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 13, 24-30",
+        "url": "https://lecturasdeldia.org/2027/07/24/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 24/07/2027\n\n«Estando ya el trigo en yerba, y apuntando la espiga, descubrióse asimismo la zizaña.»\n\nMt 13, 24-30\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 13, 26"
+  },
+  "2027-07-25": {
+    "fecha": "2027-07-25",
+    "hora": "2027-07-25T08:00:00+02:00",
+    "id": "evangelio-2027-07-25",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Entendiendo esto los otros diez Apóstoles, se indignaron contra los dos hermanos.",
+    "reference": "Mt 20, 20-28",
+    "sha256": "bfd876bd238db22ad5d681dcf78cebe93df0144ce3b7e968f9f34c976d63b134",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          255
+        ],
+        "reference": "Mt 20, 20-28",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 20, 20-28",
+        "url": "https://lecturasdeldia.org/2027/07/25/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 25/07/2027\n\n«Entendiendo esto los otros diez Apóstoles, se indignaron contra los dos hermanos.»\n\nMt 20, 20-28\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 20, 24"
+  },
+  "2027-07-26": {
+    "fecha": "2027-07-26",
+    "hora": "2027-07-26T08:00:00+02:00",
+    "id": "evangelio-2027-07-26",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Todas estas cosas dijo Jesus al pueblo por parábolas, sin las cuales no solia predicarles:",
+    "reference": "Mt 13, 31-35",
+    "sha256": "f5d6f8fd2f1b2d60bdfea873992db0d7d8b81d813e6994b0588045064dd469cf",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          256
+        ],
+        "reference": "Mt 13, 31-35",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 13, 31-35",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/26-07-2027/"
+      },
+      "Opus Dei": {
+        "image": null,
+        "reference": "Mt 13, 31-35",
+        "url": "https://opusdei.org/es-es/gospel/2027-07-26/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 26/07/2027\n\n«Todas estas cosas dijo Jesus al pueblo por parábolas, sin las cuales no solia predicarles:»\n\nMt 13, 31-35\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 13, 34"
+  },
+  "2027-07-27": {
+    "fecha": "2027-07-27",
+    "hora": "2027-07-27T08:00:00+02:00",
+    "id": "evangelio-2027-07-27",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Al mismo tiempo los justos resplandecerán como el sol en el reino de su Padre.",
+    "reference": "Mt 13, 36-43",
+    "sha256": "c1dd1f786657a280673e5c910da7c834cb80333776889afc83352ab221123e94",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          257
+        ],
+        "reference": "Mt 13, 36-43",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 13, 36-43",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/27-07-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 13, 36-43",
+        "url": "https://lecturasdeldia.org/2027/07/27/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 27/07/2027\n\n«Al mismo tiempo los justos resplandecerán como el sol en el reino de su Padre.»\n\nMt 13, 36-43\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 13, 43"
+  },
+  "2027-07-28": {
+    "fecha": "2027-07-28",
+    "hora": "2027-07-28T08:00:00+02:00",
+    "id": "evangelio-2027-07-28",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "El reino de los cielos es asimismo semejante á un mercader, que trata en perlas finas.",
+    "reference": "Mt 13, 44-46",
+    "sha256": "d04012fac9478f9d609015ed63b40a62fd263835e316f540e5b01fdb05259c20",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          257
+        ],
+        "reference": "Mt 13, 44-46",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 13, 44-46",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/28-07-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 13, 44-46",
+        "url": "https://lecturasdeldia.org/2027/07/28/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 28/07/2027\n\n«El reino de los cielos es asimismo semejante á un mercader, que trata en perlas finas.»\n\nMt 13, 44-46\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 13, 45"
+  },
+  "2027-07-29": {
+    "fecha": "2027-07-29",
+    "hora": "2027-07-29T08:00:00+02:00",
+    "id": "evangelio-2027-07-29",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Bien sé que resucitará en la resurreccion universal, que será en el último dia.",
+    "reference": "Jn 11, 19-27",
+    "sha256": "d6523f6a7fbd333fd93811eb42dd4a123132bcaab68ee6fe5e944f2a17abc8bb",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          258
+        ],
+        "reference": "Jn 11, 19-27",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 11, 19-27",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/29-07-2027/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 29/07/2027\n\n«Bien sé que resucitará en la resurreccion universal, que será en el último dia.»\n\nJn 11, 19-27\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 11, 24"
+  },
+  "2027-07-30": {
+    "fecha": "2027-07-30",
+    "hora": "2027-07-30T08:00:00+02:00",
+    "id": "evangelio-2027-07-30",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "En consecuencia hizo aquí muy pocos milagros, á causa de su incredulidad.",
+    "reference": "Mt 13, 54-58",
+    "sha256": "6abccedc57ab1d9cd1a9468cb3f807e7a42167976e6d313944ee347d063551bc",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          259
+        ],
+        "reference": "Mt 13, 54-58",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 13, 54-58",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/30-07-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 13, 54-58",
+        "url": "https://lecturasdeldia.org/2027/07/30/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 30/07/2027\n\n«En consecuencia hizo aquí muy pocos milagros, á causa de su incredulidad.»\n\nMt 13, 54-58\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 13, 58"
+  },
+  "2027-07-31": {
+    "fecha": "2027-07-31",
+    "hora": "2027-07-31T08:00:00+02:00",
+    "id": "evangelio-2027-07-31",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Y Herodes bien queria hacerle morir, pero no se atrevia por temor del pueblo:",
+    "reference": "Mt 14, 1-12",
+    "sha256": "0a9022a759b6dfd6b65fb6e2989031849023d65dbec74db09e2a8ace47ddf457",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          260
+        ],
+        "reference": "Mt 14, 1-12",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 14, 1-12",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/31-07-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 14, 1-12",
+        "url": "https://lecturasdeldia.org/2027/07/31/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 31/07/2027\n\n«Y Herodes bien queria hacerle morir, pero no se atrevia por temor del pueblo:»\n\nMt 14, 1-12\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 14, 5"
+  },
+  "2027-08-01": {
+    "fecha": "2027-08-01",
+    "hora": "2027-08-01T08:00:00+02:00",
+    "id": "evangelio-2027-08-01",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Porque pan de Dios es aquel que ha descendido del cielo, y que da la vida al mundo.",
+    "reference": "Jn 6, 24-35",
+    "sha256": "52153c027292c29f2bba57ffb0dc55985561a77690144d84189a0252b240cde4",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          261
+        ],
+        "reference": "Jn 6, 24-35",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 6, 24-35",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/01-08-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 6, 24-35",
+        "url": "https://lecturasdeldia.org/2027/08/01/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 01/08/2027\n\n«Porque pan de Dios es aquel que ha descendido del cielo, y que da la vida al mundo.»\n\nJn 6, 24-35\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 6, 33"
+  },
+  "2027-08-02": {
+    "fecha": "2027-08-02",
+    "hora": "2027-08-02T08:00:00+02:00",
+    "id": "evangelio-2027-08-02",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "El número de los que comieron fué de cinco mil hombres, sin contar mujeres y niños.",
+    "reference": "Mt 14, 13-21",
+    "sha256": "d476f0565746db268a1e2730929858877543d641c3ea1e90a1b3f9fc1412bc5d",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          262
+        ],
+        "reference": "Mt 14, 13-21",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 14, 13-21",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/02-08-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 14, 13-21",
+        "url": "https://lecturasdeldia.org/2027/08/02/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 02/08/2027\n\n«El número de los que comieron fué de cinco mil hombres, sin contar mujeres y niños.»\n\nMt 14, 13-21\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 14, 21"
+  },
+  "2027-08-03": {
+    "fecha": "2027-08-03",
+    "hora": "2027-08-03T08:00:00+02:00",
+    "id": "evangelio-2027-08-03",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Y Pedro bajando de la barca, iba caminando sobre el agua para llegar á Jesus.",
+    "reference": "Mt 14, 22-36",
+    "sha256": "5d9496d8ee5e6a883df160073bf796a45924a34328a07ede1da99e9bf6d0245f",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          263
+        ],
+        "reference": "Mt 14, 22-36",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 14, 22-36",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/03-08-2027/"
+      },
+      "Opus Dei": {
+        "image": null,
+        "reference": "Mt 14, 22-36",
+        "url": "https://opusdei.org/es-es/gospel/2027-08-03/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 03/08/2027\n\n«Y Pedro bajando de la barca, iba caminando sobre el agua para llegar á Jesus.»\n\nMt 14, 22-36\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 14, 29"
+  },
+  "2027-08-04": {
+    "fecha": "2027-08-04",
+    "hora": "2027-08-04T08:00:00+02:00",
+    "id": "evangelio-2027-08-04",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "pero los perritos comen á lo menos de las migajas que caen de la mesa de sus amos.",
+    "reference": "Mt 15, 21-28",
+    "sha256": "831cb57af6b72a08b377f31cf5c902ef9e3f916d53cd301e44799b43bd82c55d",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          263
+        ],
+        "reference": "Mt 15, 21-28",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 15, 21-28",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/04-08-2027/"
+      },
+      "Opus Dei": {
+        "image": null,
+        "reference": "Mt 15, 21-28",
+        "url": "https://opusdei.org/es-es/gospel/2027-08-04/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 04/08/2027\n\n«pero los perritos comen á lo menos de las migajas que caen de la mesa de sus amos.»\n\nMt 15, 21-28\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 15, 27"
+  },
+  "2027-08-05": {
+    "fecha": "2027-08-05",
+    "hora": "2027-08-05T08:00:00+02:00",
+    "id": "evangelio-2027-08-05",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "y todo lo que desatares sobre la tierra, será tambien desatado en los cielos.",
+    "reference": "Mt 16, 13-23",
+    "sha256": "ff4b5197419ff66de7afe2f6a3089f5d7e22c24c71a83dd1438be784f2bbe39c",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          264
+        ],
+        "reference": "Mt 16, 13-23",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 16, 13-23",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/05-08-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 16, 13-23",
+        "url": "https://lecturasdeldia.org/2027/08/05/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 05/08/2027\n\n«y todo lo que desatares sobre la tierra, será tambien desatado en los cielos.»\n\nMt 16, 13-23\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 16, 19"
+  },
+  "2027-08-06": {
+    "fecha": "2027-08-06",
+    "hora": "2027-08-06T08:00:00+02:00",
+    "id": "evangelio-2027-08-06",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Y mirando luego á todas partes, no vieron consigo á nadie mas que á solo Jesus.",
+    "reference": "Mc 9, 2-10",
+    "sha256": "4d11a274d30b222d9586f88a27eefcea758b0df1e1cc2c6b524776024a7498b0",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          265
+        ],
+        "reference": "Mc 9, 2-10",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mc 9, 2-10",
+        "url": "https://lecturasdeldia.org/2027/08/06/"
+      },
+      "Opus Dei": {
+        "image": null,
+        "reference": "Mc 9, 2-10",
+        "url": "https://opusdei.org/es-es/gospel/2027-08-06/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 06/08/2027\n\n«Y mirando luego á todas partes, no vieron consigo á nadie mas que á solo Jesus.»\n\nMc 9, 2-10\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mc 9, 7"
+  },
+  "2027-08-07": {
+    "fecha": "2027-08-07",
+    "hora": "2027-08-07T08:00:00+02:00",
+    "id": "evangelio-2027-08-07",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Y además que esta casta de demonios no se lanza sino mediante la oracion, y el ayuno.",
+    "reference": "Mt 17, 14-20",
+    "sha256": "fb0f42600ec4dbbaa12afcc2f63c7cea42016e3645b2af9583a46f6587d500c1",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          266
+        ],
+        "reference": "Mt 17, 14-20",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 17, 14-20",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/07-08-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 17, 14-20",
+        "url": "https://lecturasdeldia.org/2027/08/07/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 07/08/2027\n\n«Y además que esta casta de demonios no se lanza sino mediante la oracion, y el ayuno.»\n\nMt 17, 14-20\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 17, 20"
+  },
+  "2027-08-08": {
+    "fecha": "2027-08-08",
+    "hora": "2027-08-08T08:00:00+02:00",
+    "id": "evangelio-2027-08-08",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Cualquiera pues que ha escuchado al Padre, y aprendido su doctrina, viene á mí.",
+    "reference": "Jn 6, 41-51",
+    "sha256": "950ed058b6b4abdb29d5708f186ba088156d0439d6e4a5295679a375198544c6",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          267
+        ],
+        "reference": "Jn 6, 41-51",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 6, 41-51",
+        "url": "https://lecturasdeldia.org/2027/08/08/"
+      },
+      "Opus Dei": {
+        "image": null,
+        "reference": "Jn 6, 41-51",
+        "url": "https://opusdei.org/es-es/gospel/2027-08-08/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 08/08/2027\n\n«Cualquiera pues que ha escuchado al Padre, y aprendido su doctrina, viene á mí.»\n\nJn 6, 41-51\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 6, 45"
+  },
+  "2027-08-09": {
+    "fecha": "2027-08-09",
+    "hora": "2027-08-09T08:00:00+02:00",
+    "id": "evangelio-2027-08-09",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Al contrario, las prudentes junto con las lámparas llevaron aceite en sus vasijas.",
+    "reference": "Mt 25, 1-13",
+    "sha256": "cf744dfd969e8f9e642ace0f3a0135c25e6a2cf9c55d875b92089482aac4eb61",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          268
+        ],
+        "reference": "Mt 25, 1-13",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 25, 1-13",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/09-08-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 25, 1-13",
+        "url": "https://lecturasdeldia.org/2027/08/09/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 09/08/2027\n\n«Al contrario, las prudentes junto con las lámparas llevaron aceite en sus vasijas.»\n\nMt 25, 1-13\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 25, 4"
+  },
+  "2027-08-10": {
+    "fecha": "2027-08-10",
+    "hora": "2027-08-10T08:00:00+02:00",
+    "id": "evangelio-2027-08-10",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "mas el que aborrece ó mortifica su alma en este mundo, la conserva para la vida eterna.",
+    "reference": "Jn 12, 24-26",
+    "sha256": "a33f4e8e58c09351b821a20839511ef01d3240f96d37be88e2ad7f4d74e20f6a",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          269
+        ],
+        "reference": "Jn 12, 24-26",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Jn 12, 24-26",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/10-08-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Jn 12, 24-26",
+        "url": "https://lecturasdeldia.org/2027/08/10/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 10/08/2027\n\n«mas el que aborrece ó mortifica su alma en este mundo, la conserva para la vida eterna.»\n\nJn 12, 24-26\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 12, 25"
+  },
+  "2027-08-11": {
+    "fecha": "2027-08-11",
+    "hora": "2027-08-11T08:00:00+02:00",
+    "id": "evangelio-2027-08-11",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "y todo lo que desatareis sobre la tierra, será eso mismo desatado en el cielo.",
+    "reference": "Mt 18, 15-20",
+    "sha256": "429ae32f4fe1a8eba7a192870aa492f2674ea37f191ddf3d18cb123ecb1facb4",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          269
+        ],
+        "reference": "Mt 18, 15-20",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 18, 15-20",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/11-08-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 18, 15-20",
+        "url": "https://lecturasdeldia.org/2027/08/11/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 11/08/2027\n\n«y todo lo que desatareis sobre la tierra, será eso mismo desatado en el cielo.»\n\nMt 18, 15-20\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 18, 18"
+  },
+  "2027-08-13": {
+    "fecha": "2027-08-13",
+    "hora": "2027-08-13T08:00:00+02:00",
+    "id": "evangelio-2027-08-13",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "Pero ¿por qué, replicaron ellos, mandó Moysés dar libelo de repudio y despedirla?",
+    "reference": "Mt 19, 3-12",
+    "sha256": "a910d27c6820fea3a245262d31ea2c5d6917c59181cd22d9b0e29541d4711093",
+    "sources": {
+      "CEE (calendario anual)": {
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "image": null,
+        "pages": [
+          271
+        ],
+        "reference": "Mt 19, 3-12",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 19, 3-12",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/13-08-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 19, 3-12",
+        "url": "https://lecturasdeldia.org/2027/08/13/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 13/08/2027\n\n«Pero ¿por qué, replicaron ellos, mandó Moysés dar libelo de repudio y despedirla?»\n\nMt 19, 3-12\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 19, 7"
+  },
+  "2027-08-14": {
+    "fecha": "2027-08-14",
+    "hora": "2027-08-14T08:00:00+02:00",
+    "id": "evangelio-2027-08-14",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "quote": "En esta sazon le presentaron unos niños para que pusiese sobre ellos las manos, y orase.",
+    "reference": "Mt 19, 13-15",
+    "sha256": "1e6ac771a30b926c9f2b8e6680a7bd5ab392b5cfd0487baaf50864edfe56268a",
+    "sources": {
+      "Dominicos": {
+        "image": null,
+        "reference": "Mt 19, 13-15",
+        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/14-08-2027/"
+      },
+      "Lecturas del Día": {
+        "image": null,
+        "reference": "Mt 19, 13-15",
+        "url": "https://lecturasdeldia.org/2027/08/14/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 14/08/2027\n\n«En esta sazon le presentaron unos niños para que pusiese sobre ellos las manos, y orase.»\n\nMt 19, 13-15\n\nBiblia Torres Amat\n#EvangelioDelDía #PalabraViva",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Mt 19, 13"
   }
 }
