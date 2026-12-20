@@ -65,7 +65,8 @@ jobs:
         continue-on-error: true
         run: |
           TASK_PYTHON=$(command -v python)
-          sudo unshare --net --setgid "$(id -g)" --setuid "$(id -u)" -- "$TASK_PYTHON" verificar_offline.py --horizon 31 --out simulacion-offline --require-netns
+          TASK_NETNS=$(readlink /proc/self/ns/net)
+          sudo unshare --net --setgid "$(id -g)" --setuid "$(id -u)" -- "$TASK_PYTHON" verificar_offline.py --horizon 31 --out simulacion-offline --require-netns --parent-netns "$TASK_NETNS"
       - name: Informe de cobertura e integridad
         id: salud
         if: always() && steps.pruebas.outcome == 'success'

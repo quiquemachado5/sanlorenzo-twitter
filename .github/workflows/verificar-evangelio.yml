@@ -44,7 +44,8 @@ jobs:
       - name: Verificar reserva y plan sin acceso a red
         run: |
           TASK_PYTHON=$(command -v python)
-          sudo unshare --net --setgid "$(id -g)" --setuid "$(id -u)" -- "$TASK_PYTHON" verificar_offline.py --horizon 7 --out verificacion-offline --require-netns
+          TASK_NETNS=$(readlink /proc/self/ns/net)
+          sudo unshare --net --setgid "$(id -g)" --setuid "$(id -u)" -- "$TASK_PYTHON" verificar_offline.py --horizon 7 --out verificacion-offline --require-netns --parent-netns "$TASK_NETNS"
       - name: Guardar evidencia de la comprobación
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4

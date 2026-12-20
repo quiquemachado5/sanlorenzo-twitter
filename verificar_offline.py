@@ -8,6 +8,7 @@ import datetime as dt
 import hashlib
 import json
 import os
+import re
 from pathlib import Path
 import shutil
 import socket
@@ -51,9 +52,13 @@ class NetworkGuard:
         self.active = False
 
 
-def namespace_isolated():
+def namespace_isolated(parent_namespace=None):
     try:
-        return os.readlink('/proc/self/ns/net') != os.readlink('/proc/1/ns/net')
+        current=os.readlink('/proc/self/ns/net')
+        # A non-root runner may not inspect PID 1's namespace. The workflow
+        # records its own namespace before unshare, then passes that identity.
+        original=parent_namespace if parent_namespace is not None else os.readlink('/proc/1/ns/net')
+        return bool(re.fullmatch(r'net:\[\d+\]',original) and current!=original)
     except OSError:
         return False
 
@@ -89,13 +94,13 @@ def _copy_reserve(source, destination):
     return total
 
 
-def verify(start, horizon, out, *, reserve=ROOT / 'reserva', require_netns=False):
+def verify(start, horizon, out, *, reserve=ROOT / 'reserva', require_netns=False,parent_namespace=None):
     if not 1 <= horizon <= 31:
         raise ValueError('El horizonte debe estar entre 1 y 31 días')
     out = Path(out).resolve()
     out.mkdir(parents=True, exist_ok=True)
     report = {'start': start.isoformat(), 'horizon': horizon, 'complete': False,
-              'socket_guard': False, 'network_namespace_isolated': namespace_isolated(),
+              'socket_guard': False, 'network_namespace_isolated': namespace_isolated(parent_namespace),
               'network_attempts': [], 'published': False}
     guard = NetworkGuard()
     try:
@@ -149,10 +154,11 @@ def main():
     parser.add_argument('--out', type=Path, default=Path('simulacion-offline'))
     parser.add_argument('--reserve', type=Path, default=ROOT / 'reserva')
     parser.add_argument('--require-netns', action='store_true')
+    parser.add_argument('--parent-netns',help='Identidad de /proc/self/ns/net capturada antes de unshare')
     args = parser.parse_args()
     if not 1 <= args.horizon <= 31:
         parser.error('Horizonte inválido')
-    report = verify(args.start, args.horizon, args.out, reserve=args.reserve, require_netns=args.require_netns)
+    report = verify(args.start, args.horizon, args.out, reserve=args.reserve, require_netns=args.require_netns,parent_namespace=args.parent_netns)
     print(json.dumps(report, ensure_ascii=False, indent=2))
     if not report['complete']:
         raise SystemExit(1)
