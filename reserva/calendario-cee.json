@@ -1,10 +1,10 @@
 {
   "2026": {
-    "agree": 224,
+    "agree": 314,
     "blocked_dates": [
       "2027-03-27"
     ],
-    "checked": 224,
+    "checked": 314,
     "comparison_method": "two_independent_institutions_excluding_cee",
     "detected": 398,
     "disagreements": [],
