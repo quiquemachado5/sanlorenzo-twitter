@@ -77,8 +77,8 @@
   "2026-12-21": {
     "date": "2026-12-21",
     "disagreements": {},
-    "image": null,
-    "last_checked_at": "2026-12-20T18:52:28.948193+00:00",
+    "image": "https://www.archisevillasiempreadelante.org/wp-content/uploads/2026/12/lunes-de-la-iv-semana-de-adviento-feria.jpg",
+    "last_checked_at": "2026-12-21T08:52:10.434293+00:00",
     "liturgical_context": "day",
     "reference": "Lc 1, 39-45",
     "resolver_version": 2,
@@ -109,27 +109,54 @@
         "image": null,
         "reference": "Lc 1, 39-45",
         "url": "https://lecturasdeldia.org/2026/12/21/"
+      },
+      "Sevilla": {
+        "date": "2026-12-21",
+        "image": "https://www.archisevillasiempreadelante.org/wp-content/uploads/2026/12/lunes-de-la-iv-semana-de-adviento-feria.jpg",
+        "reference": "Lc 1, 39-45",
+        "url": "https://www.archisevillasiempreadelante.org/palabraviva-21-12-26/"
       }
     },
-    "verified_by": 3
+    "verified_by": 4
   },
   "2026-12-22": {
     "date": "2026-12-22",
+    "disagreements": {},
     "image": null,
+    "last_checked_at": "2026-12-21T08:52:11.000444+00:00",
+    "liturgical_context": "day",
     "reference": "Lc 1, 46-56",
+    "resolver_version": 2,
+    "sevilla_quote": null,
     "sources": {
+      "CEE (calendario anual)": {
+        "allowed_alternatives": [
+          "Lc 1, 46-56"
+        ],
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "date": "2026-12-22",
+        "image": null,
+        "liturgical_context": "day",
+        "pages": [
+          46
+        ],
+        "reference": "Lc 1, 46-56",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
       "Dominicos": {
+        "date": "2026-12-22",
         "image": null,
         "reference": "Lc 1, 46-56",
         "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/22-12-2026/"
       },
       "Lecturas del Día": {
+        "date": "2026-12-22",
         "image": null,
         "reference": "Lc 1, 46-56",
         "url": "https://lecturasdeldia.org/2026/12/22/"
       }
     },
-    "verified_by": 2
+    "verified_by": 3
   },
   "2026-12-23": {
     "date": "2026-12-23",
