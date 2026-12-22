@@ -122,8 +122,8 @@
   "2026-12-22": {
     "date": "2026-12-22",
     "disagreements": {},
-    "image": null,
-    "last_checked_at": "2026-12-21T22:15:08.792190+00:00",
+    "image": "https://www.archisevillasiempreadelante.org/wp-content/uploads/2026/12/22-12-22.jpg",
+    "last_checked_at": "2026-12-22T10:49:14.019457+00:00",
     "liturgical_context": "day",
     "reference": "Lc 1, 46-56",
     "resolver_version": 2,
@@ -154,27 +154,54 @@
         "image": null,
         "reference": "Lc 1, 46-56",
         "url": "https://lecturasdeldia.org/2026/12/22/"
+      },
+      "Sevilla": {
+        "date": "2026-12-22",
+        "image": "https://www.archisevillasiempreadelante.org/wp-content/uploads/2026/12/22-12-22.jpg",
+        "reference": "Lc 1, 46-56",
+        "url": "https://www.archisevillasiempreadelante.org/palabraviva-22-12-26/"
       }
     },
-    "verified_by": 3
+    "verified_by": 4
   },
   "2026-12-23": {
     "date": "2026-12-23",
+    "disagreements": {},
     "image": null,
+    "last_checked_at": "2026-12-22T10:49:14.580578+00:00",
+    "liturgical_context": "day",
     "reference": "Lc 1, 57-66",
+    "resolver_version": 2,
+    "sevilla_quote": null,
     "sources": {
+      "CEE (calendario anual)": {
+        "allowed_alternatives": [
+          "Lc 1, 57-66"
+        ],
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "date": "2026-12-23",
+        "image": null,
+        "liturgical_context": "day",
+        "pages": [
+          47
+        ],
+        "reference": "Lc 1, 57-66",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
       "Dominicos": {
+        "date": "2026-12-23",
         "image": null,
         "reference": "Lc 1, 57-66",
         "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/23-12-2026/"
       },
       "Lecturas del Día": {
+        "date": "2026-12-23",
         "image": null,
         "reference": "Lc 1, 57-66",
         "url": "https://lecturasdeldia.org/2026/12/23/"
       }
     },
-    "verified_by": 2
+    "verified_by": 3
   },
   "2026-12-24": {
     "date": "2026-12-24",
@@ -10685,6 +10712,39 @@
         "image": null,
         "reference": "Lc 1, 26-38",
         "url": "https://lecturasdeldia.org/2027/12/20/"
+      }
+    },
+    "verified_by": 2
+  },
+  "2027-12-21": {
+    "date": "2027-12-21",
+    "disagreements": {},
+    "image": null,
+    "last_checked_at": "2026-12-22T10:49:14.992363+00:00",
+    "liturgical_context": "day",
+    "reference": "Lc 1, 39-45",
+    "resolver_version": 2,
+    "sevilla_quote": null,
+    "sources": {
+      "CEE (calendario anual)": {
+        "allowed_alternatives": [
+          "Lc 1, 39-45"
+        ],
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "date": "2027-12-21",
+        "image": null,
+        "liturgical_context": "day",
+        "pages": [
+          381
+        ],
+        "reference": "Lc 1, 39-45",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Lecturas del Día": {
+        "date": "2027-12-21",
+        "image": null,
+        "reference": "Lc 1, 39-45",
+        "url": "https://lecturasdeldia.org/2027/12/21/"
       }
     },
     "verified_by": 2
