@@ -145,7 +145,7 @@
     "generator_version": 4,
     "hora": "2026-12-22T08:00:00+01:00",
     "id": "evangelio-2026-12-22",
-    "image_candidate": null,
+    "image_candidate": "https://www.archisevillasiempreadelante.org/wp-content/uploads/2026/12/22-12-22.jpg",
     "image_fallback": "original-card",
     "lectionary_verses": [
       "Lc 1, 56"
@@ -182,6 +182,12 @@
         "image": null,
         "reference": "Lc 1, 46-56",
         "url": "https://lecturasdeldia.org/2026/12/22/"
+      },
+      "Sevilla": {
+        "date": "2026-12-22",
+        "image": "https://www.archisevillasiempreadelante.org/wp-content/uploads/2026/12/22-12-22.jpg",
+        "reference": "Lc 1, 46-56",
+        "url": "https://www.archisevillasiempreadelante.org/palabraviva-22-12-26/"
       }
     },
     "texto": "📖 EVANGELIO DEL DÍA | 22/12/2026\n\n«Y detúvose María con Elisabeth cosa de tres meses: y despues se volvió á su casa.»\n\nLc 1, 46-56",
@@ -199,19 +205,35 @@
     "lectionary_verses": [
       "Lc 1, 60"
     ],
-    "liturgical_context": null,
+    "liturgical_context": "day",
     "liturgical_label": null,
     "mapping_version": 1,
     "quote": "Pero su madre, oponiéndose, dijo: No por cierto, sino que se ha de llamar Juan.",
     "reference": "Lc 1, 57-66",
     "sha256": "3edc92d32adcc085ff5e2e21eccf61cd5387e8a7ef056d06b25b8682301ad61f",
     "sources": {
+      "CEE (calendario anual)": {
+        "allowed_alternatives": [
+          "Lc 1, 57-66"
+        ],
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "date": "2026-12-23",
+        "image": null,
+        "liturgical_context": "day",
+        "pages": [
+          47
+        ],
+        "reference": "Lc 1, 57-66",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
       "Dominicos": {
+        "date": "2026-12-23",
         "image": null,
         "reference": "Lc 1, 57-66",
         "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/23-12-2026/"
       },
       "Lecturas del Día": {
+        "date": "2026-12-23",
         "image": null,
         "reference": "Lc 1, 57-66",
         "url": "https://lecturasdeldia.org/2026/12/23/"
@@ -14953,6 +14975,49 @@
     "texto": "📖 EVANGELIO DEL DÍA | 20/12/2027\n\n«Sábete que has de concebir en tu seno, y parirás un hijo, á quien pondrás por nombre Jesus.»\n\nLc 1, 26-38",
     "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
     "verse": "Lc 1, 31",
+    "verse_scheme": "torres-amat-1884-vulgate"
+  },
+  "2027-12-21": {
+    "fecha": "2027-12-21",
+    "generator_version": 4,
+    "hora": "2027-12-21T08:00:00+01:00",
+    "id": "evangelio-2027-12-21",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "lectionary_verses": [
+      "Lc 1, 43"
+    ],
+    "liturgical_context": "day",
+    "liturgical_label": null,
+    "mapping_version": 1,
+    "quote": "Y ¿de dónde á mí tanto bien que venga la madre de mi Señor á visitarme?",
+    "reference": "Lc 1, 39-45",
+    "sha256": "4b8dd067da64574ebc892d2b440b3681370d54854667c49d49965458f47eb27d",
+    "sources": {
+      "CEE (calendario anual)": {
+        "allowed_alternatives": [
+          "Lc 1, 39-45"
+        ],
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "date": "2027-12-21",
+        "image": null,
+        "liturgical_context": "day",
+        "pages": [
+          381
+        ],
+        "reference": "Lc 1, 39-45",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Lecturas del Día": {
+        "date": "2027-12-21",
+        "image": null,
+        "reference": "Lc 1, 39-45",
+        "url": "https://lecturasdeldia.org/2027/12/21/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 21/12/2027\n\n«Y ¿de dónde á mí tanto bien que venga la madre de mi Señor á visitarme?»\n\nLc 1, 39-45",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Lc 1, 43",
     "verse_scheme": "torres-amat-1884-vulgate"
   }
 }
