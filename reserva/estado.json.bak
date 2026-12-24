@@ -2,9 +2,9 @@
   "complete_bible_cache": true,
   "consecutive_days_ready": 365,
   "consecutive_reference_days": 365,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "expected_offline_chapters": 89,
-  "generated_at": "2026-12-23T20:13:38.955178+00:00",
+  "generated_at": "2026-12-24T10:56:43.275259+00:00",
   "health": "ready",
   "horizon": 365,
   "invalid_chapters": [],
@@ -17,11 +17,11 @@
     "max_age_hours": 36,
     "stale_or_future_timestamp": [],
     "unknown_timestamp": [
-      "2026-12-25",
       "2026-12-26",
       "2026-12-27",
       "2026-12-28",
-      "2026-12-29"
+      "2026-12-29",
+      "2026-12-30"
     ]
   },
   "offline_chapters": 89,
@@ -30,16 +30,16 @@
   "ready_ranges": [
     {
       "days": 365,
-      "end": "2027-12-22",
-      "start": "2026-12-23"
+      "end": "2027-12-23",
+      "start": "2026-12-24"
     }
   ],
   "references_verified": 365,
   "schema_version": 2,
   "scope": "verified_references_and_literal_texts",
   "source_families": {
-    "CEE": 238,
-    "Dominicos": 295,
+    "CEE": 239,
+    "Dominicos": 293,
     "Lecturas del Día": 349,
     "Opus Dei": 34,
     "Sevilla": 2,
@@ -47,10 +47,10 @@
     "Vatican News": 3
   },
   "sources": {
-    "CEE (calendario anual)": 234,
+    "CEE (calendario anual)": 235,
     "CEE (regla fija)": 4,
     "Catedral de Sevilla (Vigilia Pascual)": 1,
-    "Dominicos": 295,
+    "Dominicos": 293,
     "Lecturas del Día": 349,
     "Opus Dei": 34,
     "Sevilla": 1,
@@ -61,7 +61,6 @@
   "texts_ready": 365,
   "timezone": "Europe/Madrid",
   "translations": {
-    "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)": 364,
-    "Sevilla Siempre Adelante · Palabra Viva": 1
+    "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)": 365
   }
 }
