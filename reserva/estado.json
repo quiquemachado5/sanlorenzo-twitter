@@ -2,9 +2,9 @@
   "complete_bible_cache": true,
   "consecutive_days_ready": 365,
   "consecutive_reference_days": 365,
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "expected_offline_chapters": 89,
-  "generated_at": "2026-12-24T20:16:19.615405+00:00",
+  "generated_at": "2026-12-25T11:07:38.981981+00:00",
   "health": "ready",
   "horizon": 365,
   "invalid_chapters": [],
@@ -17,11 +17,11 @@
     "max_age_hours": 36,
     "stale_or_future_timestamp": [],
     "unknown_timestamp": [
-      "2026-12-26",
       "2026-12-27",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
     ]
   },
   "offline_chapters": 89,
@@ -30,15 +30,15 @@
   "ready_ranges": [
     {
       "days": 365,
-      "end": "2027-12-23",
-      "start": "2026-12-24"
+      "end": "2027-12-24",
+      "start": "2026-12-25"
     }
   ],
   "references_verified": 365,
   "schema_version": 2,
   "scope": "verified_references_and_literal_texts",
   "source_families": {
-    "CEE": 239,
+    "CEE": 240,
     "Dominicos": 293,
     "Lecturas del Día": 349,
     "Opus Dei": 34,
@@ -47,7 +47,7 @@
     "Vatican News": 3
   },
   "sources": {
-    "CEE (calendario anual)": 235,
+    "CEE (calendario anual)": 236,
     "CEE (regla fija)": 4,
     "Catedral de Sevilla (Vigilia Pascual)": 1,
     "Dominicos": 293,

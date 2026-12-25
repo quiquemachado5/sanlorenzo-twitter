@@ -254,7 +254,7 @@
     "generator_version": 4,
     "hora": "2026-12-24T08:00:00+01:00",
     "id": "evangelio-2026-12-24",
-    "image_candidate": null,
+    "image_candidate": "https://www.archisevillasiempreadelante.org/wp-content/uploads/2026/12/24-12-22.jpg",
     "image_fallback": "original-card",
     "lectionary_verses": [
       "Lc 1, 74"
@@ -277,6 +277,12 @@
         "image": null,
         "reference": "Lc 1, 67-79",
         "url": "https://lecturasdeldia.org/2026/12/24/"
+      },
+      "Sevilla": {
+        "date": "2026-12-24",
+        "image": "https://www.archisevillasiempreadelante.org/wp-content/uploads/2026/12/24-12-22.jpg",
+        "reference": "Lc 1, 67-79",
+        "url": "https://www.archisevillasiempreadelante.org/palabraviva-24-12-26/"
       }
     },
     "texto": "📖 EVANGELIO DEL DÍA | 24/12/2026\n\n«De que, libertados de las manos de nuestros enemigos, le sirvamos sin temor,»\n\nLc 1, 67-79",
@@ -294,19 +300,29 @@
     "lectionary_verses": [
       "Jn 1, 1"
     ],
-    "liturgical_context": null,
+    "liturgical_context": "day",
     "liturgical_label": null,
     "mapping_version": 1,
     "quote": "En el principio era ya el Verbo, y el Verbo estaba en Dios, y el Verbo era Dios.",
     "reference": "Jn 1, 1-18",
     "sha256": "d05afb44db9cf231bdd8d741bf4112017f9dd24ff603fe46cd068aa9130e961f",
     "sources": {
-      "Dominicos": {
+      "CEE (calendario anual)": {
+        "allowed_alternatives": [
+          "Jn 1, 1-18"
+        ],
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "date": "2026-12-25",
         "image": null,
+        "liturgical_context": "day",
+        "pages": [
+          53
+        ],
         "reference": "Jn 1, 1-18",
-        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/25-12-2026/"
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
       },
       "Lecturas del Día": {
+        "date": "2026-12-25",
         "image": null,
         "reference": "Jn 1, 1-18",
         "url": "https://lecturasdeldia.org/2026/12/25/"
@@ -15058,6 +15074,49 @@
     "texto": "📖 EVANGELIO DEL DÍA | 22/12/2027\n\n«Y detúvose María con Elisabeth cosa de tres meses: y despues se volvió á su casa.»\n\nLc 1, 46-56",
     "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
     "verse": "Lc 1, 56",
+    "verse_scheme": "torres-amat-1884-vulgate"
+  },
+  "2027-12-23": {
+    "fecha": "2027-12-23",
+    "generator_version": 4,
+    "hora": "2027-12-23T08:00:00+01:00",
+    "id": "evangelio-2027-12-23",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "lectionary_verses": [
+      "Lc 1, 60"
+    ],
+    "liturgical_context": "day",
+    "liturgical_label": null,
+    "mapping_version": 1,
+    "quote": "Pero su madre, oponiéndose, dijo: No por cierto, sino que se ha de llamar Juan.",
+    "reference": "Lc 1, 57-66",
+    "sha256": "2dad30295b82b46d8fddd774e5974854d5d829e60103c9e0ac2b27aba4f4f1ce",
+    "sources": {
+      "CEE (calendario anual)": {
+        "allowed_alternatives": [
+          "Lc 1, 57-66"
+        ],
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "date": "2027-12-23",
+        "image": null,
+        "liturgical_context": "day",
+        "pages": [
+          382
+        ],
+        "reference": "Lc 1, 57-66",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Lecturas del Día": {
+        "date": "2027-12-23",
+        "image": null,
+        "reference": "Lc 1, 57-66",
+        "url": "https://lecturasdeldia.org/2027/12/23/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 23/12/2027\n\n«Pero su madre, oponiéndose, dijo: No por cierto, sino que se ha de llamar Juan.»\n\nLc 1, 57-66",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Lc 1, 60",
     "verse_scheme": "torres-amat-1884-vulgate"
   }
 }

@@ -259,8 +259,8 @@
   "2026-12-25": {
     "date": "2026-12-25",
     "disagreements": {},
-    "image": null,
-    "last_checked_at": "2026-12-24T10:56:41.014009+00:00",
+    "image": "https://www.archisevillasiempreadelante.org/wp-content/uploads/2026/12/25-12-22.jpg",
+    "last_checked_at": "2026-12-25T11:07:35.628850+00:00",
     "liturgical_context": "day",
     "reference": "Jn 1, 1-18",
     "resolver_version": 2,
@@ -285,27 +285,54 @@
         "image": null,
         "reference": "Jn 1, 1-18",
         "url": "https://lecturasdeldia.org/2026/12/25/"
+      },
+      "Sevilla": {
+        "date": "2026-12-25",
+        "image": "https://www.archisevillasiempreadelante.org/wp-content/uploads/2026/12/25-12-22.jpg",
+        "reference": "Jn 1, 1-18",
+        "url": "https://www.archisevillasiempreadelante.org/palabraviva-25-12-26/"
       }
     },
-    "verified_by": 2
+    "verified_by": 3
   },
   "2026-12-26": {
     "date": "2026-12-26",
+    "disagreements": {},
     "image": null,
+    "last_checked_at": "2026-12-25T11:07:35.647749+00:00",
+    "liturgical_context": "day",
     "reference": "Mt 10, 17-22",
+    "resolver_version": 2,
+    "sevilla_quote": null,
     "sources": {
+      "CEE (calendario anual)": {
+        "allowed_alternatives": [
+          "Mt 10, 17-22"
+        ],
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "date": "2026-12-26",
+        "image": null,
+        "liturgical_context": "day",
+        "pages": [
+          54
+        ],
+        "reference": "Mt 10, 17-22",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
       "Dominicos": {
+        "date": "2026-12-26",
         "image": null,
         "reference": "Mt 10, 17-22",
         "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/26-12-2026/"
       },
       "Lecturas del Día": {
+        "date": "2026-12-26",
         "image": null,
         "reference": "Mt 10, 17-22",
         "url": "https://lecturasdeldia.org/2026/12/26/"
       }
     },
-    "verified_by": 2
+    "verified_by": 3
   },
   "2026-12-27": {
     "date": "2026-12-27",
