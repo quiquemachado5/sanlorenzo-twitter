@@ -295,7 +295,7 @@
     "generator_version": 4,
     "hora": "2026-12-25T08:00:00+01:00",
     "id": "evangelio-2026-12-25",
-    "image_candidate": null,
+    "image_candidate": "https://www.archisevillasiempreadelante.org/wp-content/uploads/2026/12/25-12-22.jpg",
     "image_fallback": "original-card",
     "lectionary_verses": [
       "Jn 1, 1"
@@ -326,6 +326,12 @@
         "image": null,
         "reference": "Jn 1, 1-18",
         "url": "https://lecturasdeldia.org/2026/12/25/"
+      },
+      "Sevilla": {
+        "date": "2026-12-25",
+        "image": "https://www.archisevillasiempreadelante.org/wp-content/uploads/2026/12/25-12-22.jpg",
+        "reference": "Jn 1, 1-18",
+        "url": "https://www.archisevillasiempreadelante.org/palabraviva-25-12-26/"
       }
     },
     "texto": "📖 EVANGELIO DEL DÍA | 25/12/2026\n\n«En el principio era ya el Verbo, y el Verbo estaba en Dios, y el Verbo era Dios.»\n\nJn 1, 1-18",
@@ -343,19 +349,35 @@
     "lectionary_verses": [
       "Mt 10, 20"
     ],
-    "liturgical_context": null,
+    "liturgical_context": "day",
     "liturgical_label": null,
     "mapping_version": 1,
     "quote": "Puesto que no sois vosotros quien habla entonces, sino el Espíritu de vuestro Padre, el cual habla por vosotros.",
     "reference": "Mt 10, 17-22",
     "sha256": "70bc6ca4edc9ff071f9c5a974bf71f91c4a90368fa184d468dd311e1905277ac",
     "sources": {
+      "CEE (calendario anual)": {
+        "allowed_alternatives": [
+          "Mt 10, 17-22"
+        ],
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "date": "2026-12-26",
+        "image": null,
+        "liturgical_context": "day",
+        "pages": [
+          54
+        ],
+        "reference": "Mt 10, 17-22",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
       "Dominicos": {
+        "date": "2026-12-26",
         "image": null,
         "reference": "Mt 10, 17-22",
         "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/26-12-2026/"
       },
       "Lecturas del Día": {
+        "date": "2026-12-26",
         "image": null,
         "reference": "Mt 10, 17-22",
         "url": "https://lecturasdeldia.org/2026/12/26/"
@@ -15117,6 +15139,41 @@
     "texto": "📖 EVANGELIO DEL DÍA | 23/12/2027\n\n«Pero su madre, oponiéndose, dijo: No por cierto, sino que se ha de llamar Juan.»\n\nLc 1, 57-66",
     "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
     "verse": "Lc 1, 60",
+    "verse_scheme": "torres-amat-1884-vulgate"
+  },
+  "2027-12-24": {
+    "fecha": "2027-12-24",
+    "generator_version": 4,
+    "hora": "2027-12-24T08:00:00+01:00",
+    "id": "evangelio-2027-12-24",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "lectionary_verses": [
+      "Lc 1, 74"
+    ],
+    "liturgical_context": "day",
+    "liturgical_label": null,
+    "mapping_version": 1,
+    "quote": "De que, libertados de las manos de nuestros enemigos, le sirvamos sin temor,",
+    "reference": "Lc 1, 67-79",
+    "sha256": "ef1c4615ce2cbee4d12d7280fbc1768b8fe4b8211769b5f9bd375ab2b725e02d",
+    "sources": {
+      "CEE (regla fija)": {
+        "date": "2027-12-24",
+        "image": null,
+        "reference": "Lc 1, 67-79",
+        "url": "https://www.conferenciaepiscopal.es/evangelio/24-de-diciembre-misa-de-la-manana/"
+      },
+      "Lecturas del Día": {
+        "date": "2027-12-24",
+        "image": null,
+        "reference": "Lc 1, 67-79",
+        "url": "https://lecturasdeldia.org/2027/12/24/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 24/12/2027\n\n«De que, libertados de las manos de nuestros enemigos, le sirvamos sin temor,»\n\nLc 1, 67-79",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Lc 1, 74",
     "verse_scheme": "torres-amat-1884-vulgate"
   }
 }
