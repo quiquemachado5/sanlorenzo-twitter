@@ -299,7 +299,7 @@
     "date": "2026-12-26",
     "disagreements": {},
     "image": "https://www.archisevillasiempreadelante.org/wp-content/uploads/2026/12/26-12-20.jpg",
-    "last_checked_at": "2026-12-26T10:38:41.292272+00:00",
+    "last_checked_at": "2026-12-26T19:07:10.925130+00:00",
     "liturgical_context": "day",
     "reference": "Mt 10, 17-22",
     "resolver_version": 2,
@@ -10932,6 +10932,39 @@
         "image": null,
         "reference": "Lc 1, 67-79",
         "url": "https://lecturasdeldia.org/2027/12/24/"
+      }
+    },
+    "verified_by": 2
+  },
+  "2027-12-25": {
+    "date": "2027-12-25",
+    "disagreements": {},
+    "image": null,
+    "last_checked_at": "2026-12-26T10:38:42.323170+00:00",
+    "liturgical_context": "day",
+    "reference": "Jn 1, 1-18",
+    "resolver_version": 2,
+    "sevilla_quote": null,
+    "sources": {
+      "CEE (calendario anual)": {
+        "allowed_alternatives": [
+          "Jn 1, 1-18"
+        ],
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "date": "2027-12-25",
+        "image": null,
+        "liturgical_context": "day",
+        "pages": [
+          386
+        ],
+        "reference": "Jn 1, 1-18",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Lecturas del Día": {
+        "date": "2027-12-25",
+        "image": null,
+        "reference": "Jn 1, 1-18",
+        "url": "https://lecturasdeldia.org/2027/12/25/"
       }
     },
     "verified_by": 2
