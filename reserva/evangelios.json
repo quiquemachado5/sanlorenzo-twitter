@@ -343,12 +343,12 @@
   "2026-12-27": {
     "date": "2026-12-27",
     "disagreements": {},
-    "image": null,
-    "last_checked_at": "2026-12-26T19:07:11.579117+00:00",
+    "image": "https://www.archisevillasiempreadelante.org/wp-content/uploads/2026/12/sagrada-familia-jesus-maria-y-jose-fiesta.jpg",
+    "last_checked_at": "2026-12-27T10:44:08.865613+00:00",
     "liturgical_context": "day",
     "reference": "Lc 2, 22-40",
     "resolver_version": 2,
-    "sevilla_quote": null,
+    "sevilla_quote": "Todo varón primogénito será consagrado al Señor",
     "sources": {
       "CEE (calendario anual)": {
         "allowed_alternatives": [
@@ -369,27 +369,55 @@
         "image": null,
         "reference": "Lc 2, 22-40",
         "url": "https://lecturasdeldia.org/2026/12/27/"
+      },
+      "Sevilla": {
+        "date": "2026-12-27",
+        "image": "https://www.archisevillasiempreadelante.org/wp-content/uploads/2026/12/sagrada-familia-jesus-maria-y-jose-fiesta.jpg",
+        "quote": "Todo varón primogénito será consagrado al Señor",
+        "reference": "Lc 2, 22-40",
+        "url": "https://www.archisevillasiempreadelante.org/palabraviva-27-12-26/"
       }
     },
-    "verified_by": 2
+    "verified_by": 3
   },
   "2026-12-28": {
     "date": "2026-12-28",
+    "disagreements": {},
     "image": null,
+    "last_checked_at": "2026-12-27T10:44:08.885234+00:00",
+    "liturgical_context": "day",
     "reference": "Mt 2, 13-18",
+    "resolver_version": 2,
+    "sevilla_quote": null,
     "sources": {
+      "CEE (calendario anual)": {
+        "allowed_alternatives": [
+          "Mt 2, 13-18"
+        ],
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "date": "2026-12-28",
+        "image": null,
+        "liturgical_context": "day",
+        "pages": [
+          56
+        ],
+        "reference": "Mt 2, 13-18",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
       "Dominicos": {
+        "date": "2026-12-28",
         "image": null,
         "reference": "Mt 2, 13-18",
         "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/28-12-2026/"
       },
       "Lecturas del Día": {
+        "date": "2026-12-28",
         "image": null,
         "reference": "Mt 2, 13-18",
         "url": "https://lecturasdeldia.org/2026/12/28/"
       }
     },
-    "verified_by": 2
+    "verified_by": 3
   },
   "2026-12-29": {
     "date": "2026-12-29",
@@ -10965,6 +10993,39 @@
         "image": null,
         "reference": "Jn 1, 1-18",
         "url": "https://lecturasdeldia.org/2027/12/25/"
+      }
+    },
+    "verified_by": 2
+  },
+  "2027-12-26": {
+    "date": "2027-12-26",
+    "disagreements": {},
+    "image": null,
+    "last_checked_at": "2026-12-27T10:44:09.098435+00:00",
+    "liturgical_context": "day",
+    "reference": "Lc 2, 41-52",
+    "resolver_version": 2,
+    "sevilla_quote": null,
+    "sources": {
+      "CEE (calendario anual)": {
+        "allowed_alternatives": [
+          "Lc 2, 41-52"
+        ],
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "date": "2027-12-26",
+        "image": null,
+        "liturgical_context": "day",
+        "pages": [
+          387
+        ],
+        "reference": "Lc 2, 41-52",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Lecturas del Día": {
+        "date": "2027-12-26",
+        "image": null,
+        "reference": "Lc 2, 41-52",
+        "url": "https://lecturasdeldia.org/2027/12/26/"
       }
     },
     "verified_by": 2

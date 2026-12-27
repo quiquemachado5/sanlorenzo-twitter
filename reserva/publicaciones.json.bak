@@ -344,7 +344,7 @@
     "generator_version": 4,
     "hora": "2026-12-26T08:00:00+01:00",
     "id": "evangelio-2026-12-26",
-    "image_candidate": null,
+    "image_candidate": "https://www.archisevillasiempreadelante.org/wp-content/uploads/2026/12/26-12-20.jpg",
     "image_fallback": "original-card",
     "lectionary_verses": [
       "Mt 10, 20"
@@ -381,6 +381,12 @@
         "image": null,
         "reference": "Mt 10, 17-22",
         "url": "https://lecturasdeldia.org/2026/12/26/"
+      },
+      "Sevilla": {
+        "date": "2026-12-26",
+        "image": "https://www.archisevillasiempreadelante.org/wp-content/uploads/2026/12/26-12-20.jpg",
+        "reference": "Mt 10, 17-22",
+        "url": "https://www.archisevillasiempreadelante.org/palabraviva-26-12-26/"
       }
     },
     "texto": "📖 EVANGELIO DEL DÍA | 26/12/2026\n\n«Puesto que no sois vosotros quien habla entonces, sino el Espíritu de vuestro Padre, el cual habla por vosotros.»\n\nMt 10, 17-22",
@@ -398,19 +404,29 @@
     "lectionary_verses": [
       "Lc 2, 32"
     ],
-    "liturgical_context": null,
+    "liturgical_context": "day",
     "liturgical_label": null,
     "mapping_version": 1,
     "quote": "Sea luz brillante que ilumine á los Gentiles, y la gloria de tu pueblo de Israél.",
     "reference": "Lc 2, 22-40",
     "sha256": "2703929e75414a2150551d5e38b36d949b676a585afe03bf43899cce99861041",
     "sources": {
-      "Dominicos": {
+      "CEE (calendario anual)": {
+        "allowed_alternatives": [
+          "Lc 2, 22-40"
+        ],
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "date": "2026-12-27",
         "image": null,
+        "liturgical_context": "day",
+        "pages": [
+          55
+        ],
         "reference": "Lc 2, 22-40",
-        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/27-12-2026/"
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
       },
       "Lecturas del Día": {
+        "date": "2026-12-27",
         "image": null,
         "reference": "Lc 2, 22-40",
         "url": "https://lecturasdeldia.org/2026/12/27/"
@@ -15174,6 +15190,49 @@
     "texto": "📖 EVANGELIO DEL DÍA | 24/12/2027\n\n«De que, libertados de las manos de nuestros enemigos, le sirvamos sin temor,»\n\nLc 1, 67-79",
     "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
     "verse": "Lc 1, 74",
+    "verse_scheme": "torres-amat-1884-vulgate"
+  },
+  "2027-12-25": {
+    "fecha": "2027-12-25",
+    "generator_version": 4,
+    "hora": "2027-12-25T08:00:00+01:00",
+    "id": "evangelio-2027-12-25",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "lectionary_verses": [
+      "Jn 1, 1"
+    ],
+    "liturgical_context": "day",
+    "liturgical_label": null,
+    "mapping_version": 1,
+    "quote": "En el principio era ya el Verbo, y el Verbo estaba en Dios, y el Verbo era Dios.",
+    "reference": "Jn 1, 1-18",
+    "sha256": "06cd3a798262fd11e6a3dec8da586edb58d6d1878569c21ebc88097f66413ca2",
+    "sources": {
+      "CEE (calendario anual)": {
+        "allowed_alternatives": [
+          "Jn 1, 1-18"
+        ],
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "date": "2027-12-25",
+        "image": null,
+        "liturgical_context": "day",
+        "pages": [
+          386
+        ],
+        "reference": "Jn 1, 1-18",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Lecturas del Día": {
+        "date": "2027-12-25",
+        "image": null,
+        "reference": "Jn 1, 1-18",
+        "url": "https://lecturasdeldia.org/2027/12/25/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 25/12/2027\n\n«En el principio era ya el Verbo, y el Verbo estaba en Dios, y el Verbo era Dios.»\n\nJn 1, 1-18",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 1, 1",
     "verse_scheme": "torres-amat-1884-vulgate"
   }
 }

@@ -399,17 +399,15 @@
     "generator_version": 4,
     "hora": "2026-12-27T08:00:00+01:00",
     "id": "evangelio-2026-12-27",
-    "image_candidate": null,
+    "image_candidate": "https://www.archisevillasiempreadelante.org/wp-content/uploads/2026/12/sagrada-familia-jesus-maria-y-jose-fiesta.jpg",
     "image_fallback": "original-card",
-    "lectionary_verses": [
-      "Lc 2, 32"
-    ],
+    "lectionary_verses": [],
     "liturgical_context": "day",
     "liturgical_label": null,
-    "mapping_version": 1,
-    "quote": "Sea luz brillante que ilumine á los Gentiles, y la gloria de tu pueblo de Israél.",
+    "mapping_version": null,
+    "quote": "Todo varón primogénito será consagrado al Señor",
     "reference": "Lc 2, 22-40",
-    "sha256": "2703929e75414a2150551d5e38b36d949b676a585afe03bf43899cce99861041",
+    "sha256": "21a98dae573e1313f8e6c2fd32c447bdd08e0a9a210cab875cc9b16059aa8844",
     "sources": {
       "CEE (calendario anual)": {
         "allowed_alternatives": [
@@ -430,12 +428,19 @@
         "image": null,
         "reference": "Lc 2, 22-40",
         "url": "https://lecturasdeldia.org/2026/12/27/"
+      },
+      "Sevilla": {
+        "date": "2026-12-27",
+        "image": "https://www.archisevillasiempreadelante.org/wp-content/uploads/2026/12/sagrada-familia-jesus-maria-y-jose-fiesta.jpg",
+        "quote": "Todo varón primogénito será consagrado al Señor",
+        "reference": "Lc 2, 22-40",
+        "url": "https://www.archisevillasiempreadelante.org/palabraviva-27-12-26/"
       }
     },
-    "texto": "📖 EVANGELIO DEL DÍA | 27/12/2026\n\n«Sea luz brillante que ilumine á los Gentiles, y la gloria de tu pueblo de Israél.»\n\nLc 2, 22-40",
-    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
-    "verse": "Lc 2, 32",
-    "verse_scheme": "torres-amat-1884-vulgate"
+    "texto": "📖 EVANGELIO DEL DÍA | 27/12/2026\n\n«Todo varón primogénito será consagrado al Señor»\n\nLc 2, 22-40",
+    "translation": "Sevilla Siempre Adelante · Palabra Viva",
+    "verse": null,
+    "verse_scheme": null
   },
   "2026-12-28": {
     "fecha": "2026-12-28",
@@ -447,19 +452,35 @@
     "lectionary_verses": [
       "Mt 2, 14"
     ],
-    "liturgical_context": null,
+    "liturgical_context": "day",
     "liturgical_label": null,
     "mapping_version": 1,
     "quote": "Levantándose Joseph tomó al niño y á su madre de noche: y se retiró á Egypto,",
     "reference": "Mt 2, 13-18",
     "sha256": "0026a11862fe58928f845cd2210b6644d0c262548c3d65a01969fc517e7efcec",
     "sources": {
+      "CEE (calendario anual)": {
+        "allowed_alternatives": [
+          "Mt 2, 13-18"
+        ],
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "date": "2026-12-28",
+        "image": null,
+        "liturgical_context": "day",
+        "pages": [
+          56
+        ],
+        "reference": "Mt 2, 13-18",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
       "Dominicos": {
+        "date": "2026-12-28",
         "image": null,
         "reference": "Mt 2, 13-18",
         "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/28-12-2026/"
       },
       "Lecturas del Día": {
+        "date": "2026-12-28",
         "image": null,
         "reference": "Mt 2, 13-18",
         "url": "https://lecturasdeldia.org/2026/12/28/"
@@ -15233,6 +15254,49 @@
     "texto": "📖 EVANGELIO DEL DÍA | 25/12/2027\n\n«En el principio era ya el Verbo, y el Verbo estaba en Dios, y el Verbo era Dios.»\n\nJn 1, 1-18",
     "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
     "verse": "Jn 1, 1",
+    "verse_scheme": "torres-amat-1884-vulgate"
+  },
+  "2027-12-26": {
+    "fecha": "2027-12-26",
+    "generator_version": 4,
+    "hora": "2027-12-26T08:00:00+01:00",
+    "id": "evangelio-2027-12-26",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "lectionary_verses": [
+      "Lc 2, 41"
+    ],
+    "liturgical_context": "day",
+    "liturgical_label": null,
+    "mapping_version": 1,
+    "quote": "Iban sus padres todos los años á Jerusalem por la fiesta solemne de la Pascua.",
+    "reference": "Lc 2, 41-52",
+    "sha256": "e3d8bf1c458b605762fb1e2aab17ffafc74921442fb2841e8713dcce5c8b15ee",
+    "sources": {
+      "CEE (calendario anual)": {
+        "allowed_alternatives": [
+          "Lc 2, 41-52"
+        ],
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "date": "2027-12-26",
+        "image": null,
+        "liturgical_context": "day",
+        "pages": [
+          387
+        ],
+        "reference": "Lc 2, 41-52",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Lecturas del Día": {
+        "date": "2027-12-26",
+        "image": null,
+        "reference": "Lc 2, 41-52",
+        "url": "https://lecturasdeldia.org/2027/12/26/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 26/12/2027\n\n«Iban sus padres todos los años á Jerusalem por la fiesta solemne de la Pascua.»\n\nLc 2, 41-52",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Lc 2, 41",
     "verse_scheme": "torres-amat-1884-vulgate"
   }
 }
