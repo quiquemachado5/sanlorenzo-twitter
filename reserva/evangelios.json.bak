@@ -384,7 +384,7 @@
     "date": "2026-12-28",
     "disagreements": {},
     "image": "https://www.archisevillasiempreadelante.org/wp-content/uploads/2026/12/lunes-los-santos-inocentes-martires-fiesta.jpg",
-    "last_checked_at": "2026-12-28T09:47:25.476931+00:00",
+    "last_checked_at": "2026-12-28T12:30:39.632241+00:00",
     "liturgical_context": "day",
     "reference": "Mt 2, 13-18",
     "resolver_version": 2,
@@ -11054,6 +11054,39 @@
         "image": null,
         "reference": "Lc 2, 41-52",
         "url": "https://lecturasdeldia.org/2027/12/26/"
+      }
+    },
+    "verified_by": 2
+  },
+  "2027-12-27": {
+    "date": "2027-12-27",
+    "disagreements": {},
+    "image": null,
+    "last_checked_at": "2026-12-28T09:47:26.906110+00:00",
+    "liturgical_context": "day",
+    "reference": "Jn 20, 1a.2-8",
+    "resolver_version": 2,
+    "sevilla_quote": null,
+    "sources": {
+      "CEE (calendario anual)": {
+        "allowed_alternatives": [
+          "Jn 20, 1a.2-8"
+        ],
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "date": "2027-12-27",
+        "image": null,
+        "liturgical_context": "day",
+        "pages": [
+          388
+        ],
+        "reference": "Jn 20, 1a.2-8",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Lecturas del Día": {
+        "date": "2027-12-27",
+        "image": null,
+        "reference": "Jn 20, 1a.2-8",
+        "url": "https://lecturasdeldia.org/2027/12/27/"
       }
     },
     "verified_by": 2
