@@ -447,17 +447,15 @@
     "generator_version": 4,
     "hora": "2026-12-28T08:00:00+01:00",
     "id": "evangelio-2026-12-28",
-    "image_candidate": null,
+    "image_candidate": "https://www.archisevillasiempreadelante.org/wp-content/uploads/2026/12/lunes-los-santos-inocentes-martires-fiesta.jpg",
     "image_fallback": "original-card",
-    "lectionary_verses": [
-      "Mt 2, 14"
-    ],
+    "lectionary_verses": [],
     "liturgical_context": "day",
     "liturgical_label": null,
-    "mapping_version": 1,
-    "quote": "Levantándose Joseph tomó al niño y á su madre de noche: y se retiró á Egypto,",
+    "mapping_version": null,
+    "quote": "De Egipto llamé a mi hijo",
     "reference": "Mt 2, 13-18",
-    "sha256": "0026a11862fe58928f845cd2210b6644d0c262548c3d65a01969fc517e7efcec",
+    "sha256": "cd906357e67a373e5333b69fa107b8535edabc22341cc791a357d462cc6cdc4b",
     "sources": {
       "CEE (calendario anual)": {
         "allowed_alternatives": [
@@ -484,12 +482,19 @@
         "image": null,
         "reference": "Mt 2, 13-18",
         "url": "https://lecturasdeldia.org/2026/12/28/"
+      },
+      "Sevilla": {
+        "date": "2026-12-28",
+        "image": "https://www.archisevillasiempreadelante.org/wp-content/uploads/2026/12/lunes-los-santos-inocentes-martires-fiesta.jpg",
+        "quote": "De Egipto llamé a mi hijo",
+        "reference": "Mt 2, 13-18",
+        "url": "https://www.archisevillasiempreadelante.org/palabraviva-28-12-26/"
       }
     },
-    "texto": "📖 EVANGELIO DEL DÍA | 28/12/2026\n\n«Levantándose Joseph tomó al niño y á su madre de noche: y se retiró á Egypto,»\n\nMt 2, 13-18",
-    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
-    "verse": "Mt 2, 14",
-    "verse_scheme": "torres-amat-1884-vulgate"
+    "texto": "📖 EVANGELIO DEL DÍA | 28/12/2026\n\n«De Egipto llamé a mi hijo»\n\nMt 2, 13-18",
+    "translation": "Sevilla Siempre Adelante · Palabra Viva",
+    "verse": null,
+    "verse_scheme": null
   },
   "2026-12-29": {
     "fecha": "2026-12-29",
@@ -501,19 +506,35 @@
     "lectionary_verses": [
       "Lc 2, 32"
     ],
-    "liturgical_context": null,
+    "liturgical_context": "day",
     "liturgical_label": null,
     "mapping_version": 1,
     "quote": "Sea luz brillante que ilumine á los Gentiles, y la gloria de tu pueblo de Israél.",
     "reference": "Lc 2, 22-35",
     "sha256": "e1407efb7bcad2403b285475b02de804b7d4dcca409c292677d7f5114a43a300",
     "sources": {
+      "CEE (calendario anual)": {
+        "allowed_alternatives": [
+          "Lc 2, 22-35"
+        ],
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "date": "2026-12-29",
+        "image": null,
+        "liturgical_context": "day",
+        "pages": [
+          57
+        ],
+        "reference": "Lc 2, 22-35",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
       "Dominicos": {
+        "date": "2026-12-29",
         "image": null,
         "reference": "Lc 2, 22-35",
         "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/29-12-2026/"
       },
       "Lecturas del Día": {
+        "date": "2026-12-29",
         "image": null,
         "reference": "Lc 2, 22-35",
         "url": "https://lecturasdeldia.org/2026/12/29/"
@@ -15297,6 +15318,49 @@
     "texto": "📖 EVANGELIO DEL DÍA | 26/12/2027\n\n«Iban sus padres todos los años á Jerusalem por la fiesta solemne de la Pascua.»\n\nLc 2, 41-52",
     "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
     "verse": "Lc 2, 41",
+    "verse_scheme": "torres-amat-1884-vulgate"
+  },
+  "2027-12-27": {
+    "fecha": "2027-12-27",
+    "generator_version": 4,
+    "hora": "2027-12-27T08:00:00+01:00",
+    "id": "evangelio-2027-12-27",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "lectionary_verses": [
+      "Jn 20, 6"
+    ],
+    "liturgical_context": "day",
+    "liturgical_label": null,
+    "mapping_version": 1,
+    "quote": "Llegó tras él Simon Pedro, y entró en el sepulcro, y vió los lienzos en el suelo,",
+    "reference": "Jn 20, 1a.2-8",
+    "sha256": "3a999606b2c1d1a8dc95306ec9124f4ba299e89e6a6b30ae8d15fe848bed60df",
+    "sources": {
+      "CEE (calendario anual)": {
+        "allowed_alternatives": [
+          "Jn 20, 1a.2-8"
+        ],
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "date": "2027-12-27",
+        "image": null,
+        "liturgical_context": "day",
+        "pages": [
+          388
+        ],
+        "reference": "Jn 20, 1a.2-8",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Lecturas del Día": {
+        "date": "2027-12-27",
+        "image": null,
+        "reference": "Jn 20, 1a.2-8",
+        "url": "https://lecturasdeldia.org/2027/12/27/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 27/12/2027\n\n«Llegó tras él Simon Pedro, y entró en el sepulcro, y vió los lienzos en el suelo,»\n\nJn 20, 1a.2-8",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 20, 6",
     "verse_scheme": "torres-amat-1884-vulgate"
   }
 }
