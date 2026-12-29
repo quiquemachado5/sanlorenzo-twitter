@@ -429,12 +429,12 @@
   "2026-12-29": {
     "date": "2026-12-29",
     "disagreements": {},
-    "image": null,
-    "last_checked_at": "2026-12-28T23:58:47.025170+00:00",
+    "image": "https://www.archisevillasiempreadelante.org/wp-content/uploads/2026/12/29-12-22.jpg",
+    "last_checked_at": "2026-12-29T11:41:55.861161+00:00",
     "liturgical_context": "day",
     "reference": "Lc 2, 22-35",
     "resolver_version": 2,
-    "sevilla_quote": null,
+    "sevilla_quote": "Todo varón primogénito será consagrado al Señor",
     "sources": {
       "CEE (calendario anual)": {
         "allowed_alternatives": [
@@ -461,15 +461,22 @@
         "image": null,
         "reference": "Lc 2, 22-35",
         "url": "https://lecturasdeldia.org/2026/12/29/"
+      },
+      "Sevilla": {
+        "date": "2026-12-29",
+        "image": "https://www.archisevillasiempreadelante.org/wp-content/uploads/2026/12/29-12-22.jpg",
+        "quote": "Todo varón primogénito será consagrado al Señor",
+        "reference": "Lc 2, 22-35",
+        "url": "https://www.archisevillasiempreadelante.org/palabraviva-29-12-26/"
       }
     },
-    "verified_by": 3
+    "verified_by": 4
   },
   "2026-12-30": {
     "date": "2026-12-30",
     "disagreements": {},
     "image": null,
-    "last_checked_at": "2026-12-28T23:58:47.038190+00:00",
+    "last_checked_at": "2026-12-29T11:41:56.573750+00:00",
     "liturgical_context": "day",
     "reference": "Lc 2, 36-40",
     "resolver_version": 2,
