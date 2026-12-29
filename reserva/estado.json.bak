@@ -4,7 +4,7 @@
   "consecutive_reference_days": 365,
   "date": "2026-12-29",
   "expected_offline_chapters": 89,
-  "generated_at": "2026-12-28T23:58:49.591960+00:00",
+  "generated_at": "2026-12-29T11:41:59.707284+00:00",
   "health": "ready",
   "horizon": 365,
   "invalid_chapters": [],
@@ -42,7 +42,7 @@
     "Dominicos": 290,
     "Lecturas del Día": 349,
     "Opus Dei": 34,
-    "Sevilla": 1,
+    "Sevilla": 2,
     "USCCB": 1,
     "Vatican News": 3
   },
@@ -53,6 +53,7 @@
     "Dominicos": 290,
     "Lecturas del Día": 349,
     "Opus Dei": 34,
+    "Sevilla": 1,
     "USCCB (lecturas de difuntos)": 1,
     "Vatican News": 3
   },
@@ -60,6 +61,7 @@
   "texts_ready": 365,
   "timezone": "Europe/Madrid",
   "translations": {
-    "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)": 365
+    "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)": 364,
+    "Sevilla Siempre Adelante · Palabra Viva": 1
   }
 }
