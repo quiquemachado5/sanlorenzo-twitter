@@ -475,12 +475,12 @@
   "2026-12-30": {
     "date": "2026-12-30",
     "disagreements": {},
-    "image": null,
-    "last_checked_at": "2026-12-29T21:35:24.229616+00:00",
+    "image": "https://www.archisevillasiempreadelante.org/wp-content/uploads/2026/12/30-12-20-1.jpg",
+    "last_checked_at": "2026-12-30T11:17:17.035032+00:00",
     "liturgical_context": "day",
     "reference": "Lc 2, 36-40",
     "resolver_version": 2,
-    "sevilla_quote": null,
+    "sevilla_quote": "El niño iba creciendo y robusteciéndose, lleno de sabiduría; y la gracia de Dios estaba con él",
     "sources": {
       "CEE (calendario anual)": {
         "allowed_alternatives": [
@@ -507,27 +507,55 @@
         "image": null,
         "reference": "Lc 2, 36-40",
         "url": "https://lecturasdeldia.org/2026/12/30/"
+      },
+      "Sevilla": {
+        "date": "2026-12-30",
+        "image": "https://www.archisevillasiempreadelante.org/wp-content/uploads/2026/12/30-12-20-1.jpg",
+        "quote": "El niño iba creciendo y robusteciéndose, lleno de sabiduría; y la gracia de Dios estaba con él",
+        "reference": "Lc 2, 36-40",
+        "url": "https://www.archisevillasiempreadelante.org/palabraviva-30-12-26/"
       }
     },
-    "verified_by": 3
+    "verified_by": 4
   },
   "2026-12-31": {
     "date": "2026-12-31",
+    "disagreements": {},
     "image": null,
+    "last_checked_at": "2026-12-30T11:17:17.577847+00:00",
+    "liturgical_context": "day",
     "reference": "Jn 1, 1-18",
+    "resolver_version": 2,
+    "sevilla_quote": null,
     "sources": {
+      "CEE (calendario anual)": {
+        "allowed_alternatives": [
+          "Jn 1, 1-18"
+        ],
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "date": "2026-12-31",
+        "image": null,
+        "liturgical_context": "day",
+        "pages": [
+          58
+        ],
+        "reference": "Jn 1, 1-18",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
       "Dominicos": {
+        "date": "2026-12-31",
         "image": null,
         "reference": "Jn 1, 1-18",
         "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/31-12-2026/"
       },
       "Lecturas del Día": {
+        "date": "2026-12-31",
         "image": null,
         "reference": "Jn 1, 1-18",
         "url": "https://lecturasdeldia.org/2026/12/31/"
       }
     },
-    "verified_by": 2
+    "verified_by": 3
   },
   "2027-01-01": {
     "date": "2027-01-01",
@@ -11148,6 +11176,39 @@
         "image": null,
         "reference": "Mt 2, 13-18",
         "url": "https://lecturasdeldia.org/2027/12/28/"
+      }
+    },
+    "verified_by": 2
+  },
+  "2027-12-29": {
+    "date": "2027-12-29",
+    "disagreements": {},
+    "image": null,
+    "last_checked_at": "2026-12-30T11:17:17.725474+00:00",
+    "liturgical_context": "day",
+    "reference": "Lc 2, 22-35",
+    "resolver_version": 2,
+    "sevilla_quote": null,
+    "sources": {
+      "CEE (calendario anual)": {
+        "allowed_alternatives": [
+          "Lc 2, 22-35"
+        ],
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "date": "2027-12-29",
+        "image": null,
+        "liturgical_context": "day",
+        "pages": [
+          390
+        ],
+        "reference": "Lc 2, 22-35",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Lecturas del Día": {
+        "date": "2027-12-29",
+        "image": null,
+        "reference": "Lc 2, 22-35",
+        "url": "https://lecturasdeldia.org/2027/12/29/"
       }
     },
     "verified_by": 2
