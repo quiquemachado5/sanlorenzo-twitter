@@ -609,17 +609,15 @@
     "generator_version": 4,
     "hora": "2026-12-31T08:00:00+01:00",
     "id": "evangelio-2026-12-31",
-    "image_candidate": null,
+    "image_candidate": "https://www.archisevillasiempreadelante.org/wp-content/uploads/2026/12/31-12-20.jpg",
     "image_fallback": "original-card",
-    "lectionary_verses": [
-      "Jn 1, 1"
-    ],
+    "lectionary_verses": [],
     "liturgical_context": "day",
     "liturgical_label": null,
-    "mapping_version": 1,
-    "quote": "En el principio era ya el Verbo, y el Verbo estaba en Dios, y el Verbo era Dios.",
+    "mapping_version": null,
+    "quote": "el Verbo se hizo carne",
     "reference": "Jn 1, 1-18",
-    "sha256": "68059cc4b4f1abae7c91bc468d468643169ec306bc132bf3d49decffd300eda0",
+    "sha256": "eab0df2880f584d1504087079be965fc3a4e415e0122705c0e98e973c588f8d9",
     "sources": {
       "CEE (calendario anual)": {
         "allowed_alternatives": [
@@ -646,12 +644,19 @@
         "image": null,
         "reference": "Jn 1, 1-18",
         "url": "https://lecturasdeldia.org/2026/12/31/"
+      },
+      "Sevilla": {
+        "date": "2026-12-31",
+        "image": "https://www.archisevillasiempreadelante.org/wp-content/uploads/2026/12/31-12-20.jpg",
+        "quote": "el Verbo se hizo carne",
+        "reference": "Jn 1, 1-18",
+        "url": "https://www.archisevillasiempreadelante.org/palabraviva-31-12-26/"
       }
     },
-    "texto": "📖 EVANGELIO DEL DÍA | 31/12/2026\n\n«En el principio era ya el Verbo, y el Verbo estaba en Dios, y el Verbo era Dios.»\n\nJn 1, 1-18",
-    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
-    "verse": "Jn 1, 1",
-    "verse_scheme": "torres-amat-1884-vulgate"
+    "texto": "📖 EVANGELIO DEL DÍA | 31/12/2026\n\n«el Verbo se hizo carne»\n\nJn 1, 1-18",
+    "translation": "Sevilla Siempre Adelante · Palabra Viva",
+    "verse": null,
+    "verse_scheme": null
   },
   "2027-01-01": {
     "fecha": "2027-01-01",
@@ -663,19 +668,29 @@
     "lectionary_verses": [
       "Lc 2, 19"
     ],
-    "liturgical_context": null,
+    "liturgical_context": "day",
     "liturgical_label": null,
     "mapping_version": 1,
     "quote": "María empero conservaba todas estas cosas dentro de sí, ponderándolas en su corazon.",
     "reference": "Lc 2, 16-21",
     "sha256": "a4f498a5a851c86f2fa800a31e661bd61cfea4a71f6d506b6bf410fffd23d4f6",
     "sources": {
-      "Dominicos": {
+      "CEE (calendario anual)": {
+        "allowed_alternatives": [
+          "Lc 2, 16-21"
+        ],
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "date": "2027-01-01",
         "image": null,
+        "liturgical_context": "day",
+        "pages": [
+          59
+        ],
         "reference": "Lc 2, 16-21",
-        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/01-01-2027/"
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
       },
       "Lecturas del Día": {
+        "date": "2027-01-01",
         "image": null,
         "reference": "Lc 2, 16-21",
         "url": "https://lecturasdeldia.org/2027/01/01/"
@@ -15489,6 +15504,49 @@
     "texto": "📖 EVANGELIO DEL DÍA | 29/12/2027\n\n«Sea luz brillante que ilumine á los Gentiles, y la gloria de tu pueblo de Israél.»\n\nLc 2, 22-35",
     "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
     "verse": "Lc 2, 32",
+    "verse_scheme": "torres-amat-1884-vulgate"
+  },
+  "2027-12-30": {
+    "fecha": "2027-12-30",
+    "generator_version": 4,
+    "hora": "2027-12-30T08:00:00+01:00",
+    "id": "evangelio-2027-12-30",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "lectionary_verses": [
+      "Lc 2, 40"
+    ],
+    "liturgical_context": "day",
+    "liturgical_label": null,
+    "mapping_version": 1,
+    "quote": "Entre tanto el niño iba creciendo, y fortaleciéndose, lleno de sabiduría: y la gracia de Dios estaba en él.",
+    "reference": "Lc 2, 36-40",
+    "sha256": "03ef30b10eb9f52d8a2860c68c64f81e4d8b4830199f1fdcc4aabdc8141ec22c",
+    "sources": {
+      "CEE (calendario anual)": {
+        "allowed_alternatives": [
+          "Lc 2, 36-40"
+        ],
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "date": "2027-12-30",
+        "image": null,
+        "liturgical_context": "day",
+        "pages": [
+          390
+        ],
+        "reference": "Lc 2, 36-40",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Lecturas del Día": {
+        "date": "2027-12-30",
+        "image": null,
+        "reference": "Lc 2, 36-40",
+        "url": "https://lecturasdeldia.org/2027/12/30/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 30/12/2027\n\n«Entre tanto el niño iba creciendo, y fortaleciéndose, lleno de sabiduría: y la gracia de Dios estaba en él.»\n\nLc 2, 36-40",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Lc 2, 40",
     "verse_scheme": "torres-amat-1884-vulgate"
   }
 }

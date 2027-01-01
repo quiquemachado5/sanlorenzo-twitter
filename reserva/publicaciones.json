@@ -663,7 +663,7 @@
     "generator_version": 4,
     "hora": "2027-01-01T08:00:00+01:00",
     "id": "evangelio-2027-01-01",
-    "image_candidate": null,
+    "image_candidate": "https://www.archisevillasiempreadelante.org/wp-content/uploads/2026/12/1-1-19.jpg",
     "image_fallback": "original-card",
     "lectionary_verses": [
       "Lc 2, 19"
@@ -694,6 +694,12 @@
         "image": null,
         "reference": "Lc 2, 16-21",
         "url": "https://lecturasdeldia.org/2027/01/01/"
+      },
+      "Sevilla": {
+        "date": "2027-01-01",
+        "image": "https://www.archisevillasiempreadelante.org/wp-content/uploads/2026/12/1-1-19.jpg",
+        "reference": "Lc 2, 16-21",
+        "url": "https://www.archisevillasiempreadelante.org/palabraviva-01-01-27/"
       }
     },
     "texto": "📖 EVANGELIO DEL DÍA | 01/01/2027\n\n«María empero conservaba todas estas cosas dentro de sí, ponderándolas en su corazon.»\n\nLc 2, 16-21",
@@ -711,19 +717,35 @@
     "lectionary_verses": [
       "Jn 1, 20"
     ],
-    "liturgical_context": null,
+    "liturgical_context": "day",
     "liturgical_label": null,
     "mapping_version": 1,
     "quote": "Él confesó la verdad, y no la negó: antes protestó claramente: Yo no soy el Christo.",
     "reference": "Jn 1, 19-28",
     "sha256": "5b10591b9f49c2a207e5d7c25d116c1604d086aba13d6d07fd8cff1d0bf998a8",
     "sources": {
+      "CEE (calendario anual)": {
+        "allowed_alternatives": [
+          "Jn 1, 19-28"
+        ],
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "date": "2027-01-02",
+        "image": null,
+        "liturgical_context": "day",
+        "pages": [
+          60
+        ],
+        "reference": "Jn 1, 19-28",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
       "Dominicos": {
+        "date": "2027-01-02",
         "image": null,
         "reference": "Jn 1, 19-28",
         "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/02-01-2027/"
       },
       "Lecturas del Día": {
+        "date": "2027-01-02",
         "image": null,
         "reference": "Jn 1, 19-28",
         "url": "https://lecturasdeldia.org/2027/01/02/"
@@ -15547,6 +15569,49 @@
     "texto": "📖 EVANGELIO DEL DÍA | 30/12/2027\n\n«Entre tanto el niño iba creciendo, y fortaleciéndose, lleno de sabiduría: y la gracia de Dios estaba en él.»\n\nLc 2, 36-40",
     "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
     "verse": "Lc 2, 40",
+    "verse_scheme": "torres-amat-1884-vulgate"
+  },
+  "2027-12-31": {
+    "fecha": "2027-12-31",
+    "generator_version": 4,
+    "hora": "2027-12-31T08:00:00+01:00",
+    "id": "evangelio-2027-12-31",
+    "image_candidate": null,
+    "image_fallback": "original-card",
+    "lectionary_verses": [
+      "Jn 1, 1"
+    ],
+    "liturgical_context": "day",
+    "liturgical_label": null,
+    "mapping_version": 1,
+    "quote": "En el principio era ya el Verbo, y el Verbo estaba en Dios, y el Verbo era Dios.",
+    "reference": "Jn 1, 1-18",
+    "sha256": "a41e07495f693db0b937c17f81cf317b9912fffecbc9b6b8f8985e3e18926f6d",
+    "sources": {
+      "CEE (calendario anual)": {
+        "allowed_alternatives": [
+          "Jn 1, 1-18"
+        ],
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "date": "2027-12-31",
+        "image": null,
+        "liturgical_context": "day",
+        "pages": [
+          391
+        ],
+        "reference": "Jn 1, 1-18",
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
+      },
+      "Lecturas del Día": {
+        "date": "2027-12-31",
+        "image": null,
+        "reference": "Jn 1, 1-18",
+        "url": "https://lecturasdeldia.org/2027/12/31/"
+      }
+    },
+    "texto": "📖 EVANGELIO DEL DÍA | 31/12/2027\n\n«En el principio era ya el Verbo, y el Verbo estaba en Dios, y el Verbo era Dios.»\n\nJn 1, 1-18",
+    "translation": "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)",
+    "verse": "Jn 1, 1",
     "verse_scheme": "torres-amat-1884-vulgate"
   }
 }
