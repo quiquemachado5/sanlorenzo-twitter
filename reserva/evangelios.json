@@ -606,12 +606,12 @@
   "2027-01-02": {
     "date": "2027-01-02",
     "disagreements": {},
-    "image": null,
-    "last_checked_at": "2027-01-01T21:29:02.270945+00:00",
+    "image": "https://www.archisevillasiempreadelante.org/wp-content/uploads/2026/12/santos-basilio-magno-y-gregorio-nacianceno-obispos-y-doctores-de-la-iglesia-memoria-obligatoria.jpg",
+    "last_checked_at": "2027-01-02T10:51:50.808256+00:00",
     "liturgical_context": "day",
     "reference": "Jn 1, 19-28",
     "resolver_version": 2,
-    "sevilla_quote": null,
+    "sevilla_quote": "Entonces, ¿por qué bautizas si tú no eres el Mesías, ni Elías, ni el Profeta?",
     "sources": {
       "CEE (calendario anual)": {
         "allowed_alternatives": [
@@ -638,21 +638,43 @@
         "image": null,
         "reference": "Jn 1, 19-28",
         "url": "https://lecturasdeldia.org/2027/01/02/"
+      },
+      "Sevilla": {
+        "date": "2027-01-02",
+        "image": "https://www.archisevillasiempreadelante.org/wp-content/uploads/2026/12/santos-basilio-magno-y-gregorio-nacianceno-obispos-y-doctores-de-la-iglesia-memoria-obligatoria.jpg",
+        "quote": "Entonces, ¿por qué bautizas si tú no eres el Mesías, ni Elías, ni el Profeta?",
+        "reference": "Jn 1, 19-28",
+        "url": "https://www.archisevillasiempreadelante.org/palabraviva-02-01-27/"
       }
     },
-    "verified_by": 3
+    "verified_by": 4
   },
   "2027-01-03": {
     "date": "2027-01-03",
+    "disagreements": {},
     "image": null,
+    "last_checked_at": "2027-01-02T10:51:52.198489+00:00",
+    "liturgical_context": "day",
     "reference": "Jn 1, 1-18",
+    "resolver_version": 2,
+    "sevilla_quote": null,
     "sources": {
-      "Dominicos": {
+      "CEE (calendario anual)": {
+        "allowed_alternatives": [
+          "Jn 1, 1-18"
+        ],
+        "calendar_sha256": "46794f8e07b8a2cd6219b265657a9e9b2992eba42b5f660cd9ede65f7b083604",
+        "date": "2027-01-03",
         "image": null,
+        "liturgical_context": "day",
+        "pages": [
+          61
+        ],
         "reference": "Jn 1, 1-18",
-        "url": "https://www.dominicos.org/predicacion/evangelio-del-dia/03-01-2027/"
+        "url": "https://www.conferenciaepiscopal.es/wp-content/uploads/2026/11/Calendario%20Liturgico%202026-2027.pdf"
       },
       "Lecturas del Día": {
+        "date": "2027-01-03",
         "image": null,
         "reference": "Jn 1, 1-18",
         "url": "https://lecturasdeldia.org/2027/01/03/"

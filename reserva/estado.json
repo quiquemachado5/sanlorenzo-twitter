@@ -1,46 +1,56 @@
 {
   "complete_bible_cache": true,
-  "consecutive_days_ready": 365,
-  "consecutive_reference_days": 365,
-  "date": "2027-01-01",
+  "consecutive_days_ready": 364,
+  "consecutive_reference_days": 364,
+  "date": "2027-01-02",
   "expected_offline_chapters": 89,
-  "generated_at": "2027-01-01T21:29:03.839359+00:00",
-  "health": "ready",
+  "generated_at": "2027-01-02T10:51:55.005620+00:00",
+  "health": "building",
   "horizon": 365,
   "invalid_chapters": [],
   "invalid_prepared_texts": [],
-  "missing": [],
+  "missing": [
+    "2028-01-01"
+  ],
   "missing_next_7": [],
-  "missing_ranges": [],
-  "missing_references": [],
+  "missing_ranges": [
+    {
+      "days": 1,
+      "end": "2028-01-01",
+      "start": "2028-01-01"
+    }
+  ],
+  "missing_references": [
+    "2028-01-01"
+  ],
   "near_term_refresh": {
     "max_age_hours": 36,
     "stale_or_future_timestamp": [],
     "unknown_timestamp": [
-      "2027-01-03",
       "2027-01-04",
       "2027-01-05",
       "2027-01-06",
-      "2027-01-07"
+      "2027-01-07",
+      "2027-01-08"
     ]
   },
   "offline_chapters": 89,
-  "posts_ready": 365,
+  "posts_ready": 364,
   "published": false,
   "ready_ranges": [
     {
-      "days": 365,
+      "days": 364,
       "end": "2027-12-31",
-      "start": "2027-01-01"
+      "start": "2027-01-02"
     }
   ],
-  "references_verified": 365,
+  "references_verified": 364,
   "schema_version": 2,
   "scope": "verified_references_and_literal_texts",
   "source_families": {
     "CEE": 247,
-    "Dominicos": 286,
-    "Lecturas del Día": 349,
+    "Dominicos": 285,
+    "Lecturas del Día": 348,
     "Opus Dei": 34,
     "Sevilla": 2,
     "USCCB": 1,
@@ -50,17 +60,18 @@
     "CEE (calendario anual)": 243,
     "CEE (regla fija)": 4,
     "Catedral de Sevilla (Vigilia Pascual)": 1,
-    "Dominicos": 286,
-    "Lecturas del Día": 349,
+    "Dominicos": 285,
+    "Lecturas del Día": 348,
     "Opus Dei": 34,
     "Sevilla": 1,
     "USCCB (lecturas de difuntos)": 1,
     "Vatican News": 3
   },
   "storage_errors": [],
-  "texts_ready": 365,
+  "texts_ready": 364,
   "timezone": "Europe/Madrid",
   "translations": {
-    "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)": 365
+    "Biblia Torres Amat, ed. 1883-1884 (Emendatio, CC0)": 363,
+    "Sevilla Siempre Adelante · Palabra Viva": 1
   }
 }

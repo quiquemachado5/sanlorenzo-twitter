@@ -606,12 +606,12 @@
   "2027-01-02": {
     "date": "2027-01-02",
     "disagreements": {},
-    "image": null,
-    "last_checked_at": "2027-01-01T11:52:17.362138+00:00",
+    "image": "https://www.archisevillasiempreadelante.org/wp-content/uploads/2026/12/santos-basilio-magno-y-gregorio-nacianceno-obispos-y-doctores-de-la-iglesia-memoria-obligatoria.jpg",
+    "last_checked_at": "2027-01-02T10:51:50.808256+00:00",
     "liturgical_context": "day",
     "reference": "Jn 1, 19-28",
     "resolver_version": 2,
-    "sevilla_quote": null,
+    "sevilla_quote": "Entonces, ¿por qué bautizas si tú no eres el Mesías, ni Elías, ni el Profeta?",
     "sources": {
       "CEE (calendario anual)": {
         "allowed_alternatives": [
@@ -638,9 +638,16 @@
         "image": null,
         "reference": "Jn 1, 19-28",
         "url": "https://lecturasdeldia.org/2027/01/02/"
+      },
+      "Sevilla": {
+        "date": "2027-01-02",
+        "image": "https://www.archisevillasiempreadelante.org/wp-content/uploads/2026/12/santos-basilio-magno-y-gregorio-nacianceno-obispos-y-doctores-de-la-iglesia-memoria-obligatoria.jpg",
+        "quote": "Entonces, ¿por qué bautizas si tú no eres el Mesías, ni Elías, ni el Profeta?",
+        "reference": "Jn 1, 19-28",
+        "url": "https://www.archisevillasiempreadelante.org/palabraviva-02-01-27/"
       }
     },
-    "verified_by": 3
+    "verified_by": 4
   },
   "2027-01-03": {
     "date": "2027-01-03",
